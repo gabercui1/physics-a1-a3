@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="357" viewBox="0 0 480 357" role="img" aria-labelledby="title desc">
+<title id="title">From glass into air</title>
+<desc id="desc">Three rays in glass of refractive index 1.50 approach a boundary with air. At 30 degrees to the normal a ray refracts away from the normal. At the critical angle 41.8 degrees it skims the surface. At 50 degrees it reflects entirely inside the glass.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="357" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">From glass into air</text>
+<rect x="10" y="157" width="460" height="108" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<path d="M10,157 L470,157" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="60" font-size="17" font-weight="700" text-anchor="middle" fill="#475b63">Air   n = 1.00</text>
+<text x="240" y="253" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">Glass   n = 1.50</text>
+<path d="M158,71 L158,232" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,77 L82,225" fill="none" stroke="#475b63" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42.5,225.42 L79,162.2" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,157 L72.84,163.26 L81.16,168.06Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,185 L80.78,184.97 L79.56,184.89 L78.35,184.76 L77.14,184.57 L75.94,184.34 L74.75,184.05 L73.58,183.7 L72.42,183.31 L71.28,182.87 L70.17,182.38 L69.07,181.84 L68,181.25" fill="none" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,157 L134.8,110.43" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139.75,106.07 L128.01,109.39 L134.99,117.31Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="92" y="205" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">30°</text>
+<text x="82" y="289" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Refraction</text>
+<path d="M311,71 L311,232" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235,77 L235,225" fill="none" stroke="#475b63" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182.33,215.88 L231,161.47" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235,157 L224.76,161.25 L231.91,167.65Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235,185 L233.54,184.96 L232.09,184.85 L230.64,184.66 L229.2,184.39 L227.79,184.05 L226.39,183.64 L225.01,183.16 L223.66,182.6 L222.34,181.98 L221.06,181.28 L219.81,180.52 L218.61,179.7 L217.45,178.81 L216.33,177.87" fill="none" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235,157 L296.4,157" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M303,157 L292,151.72 L292,162.28Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245" y="205" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">41.8°</text>
+<text x="235" y="289" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Critical angle</text>
+<path d="M392,77 L392,225" fill="none" stroke="#475b63" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331.48,207.78 L387.4,160.86" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392,157 L381.25,159.75 L387.42,167.1Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392,185 L390.56,184.96 L389.13,184.85 L387.71,184.67 L386.29,184.41 L384.89,184.08 L383.51,183.68 L382.15,183.21 L380.82,182.67 L379.52,182.06 L378.25,181.39 L377.02,180.65 L375.82,179.85 L374.67,178.99 L373.57,178.08 L372.51,177.1 L371.5,176.07 L370.55,175" fill="none" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M392,157 L445.93,202.25" fill="none" stroke="#a6431e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450.99,206.49 L445.95,195.38 L439.17,203.47Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402" y="221" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">50°</text>
+<text x="392" y="289" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Total reflection</text>
+<rect x="12" y="311" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Critical angle = sin⁻¹(1.00 / 1.50) ≈ 41.8°</text>
+</g>
+</svg>

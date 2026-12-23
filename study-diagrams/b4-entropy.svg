@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="355" viewBox="0 0 480 355" role="img" aria-labelledby="title desc">
+<title id="title">The same heat at different temperatures</title>
+<desc id="desc">The hot reservoir at 600 K releases 1200 J and loses 2 J per kelvin of entropy. The cold reservoir at 300 K absorbs the same energy and gains 4 J per kelvin of entropy.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="355" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">The same heat at different temperatures</text>
+<rect x="18" y="55" width="156" height="107" fill="#faeade" stroke="#a6431e" stroke-width="1.7" rx="8"/>
+<text x="96" y="94" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Hot</text>
+<text x="96" y="131" font-size="23" font-weight="700" text-anchor="middle" fill="#a6431e">600 K</text>
+<text x="96" y="197" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">−1200 / 600</text>
+<rect x="306" y="55" width="156" height="107" fill="#dff3f0" stroke="#006c68" stroke-width="1.7" rx="8"/>
+<text x="384" y="94" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Cold</text>
+<text x="384" y="131" font-size="23" font-weight="700" text-anchor="middle" fill="#006c68">300 K</text>
+<text x="384" y="197" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">+1200 / 300</text>
+<path d="M184,109 L289.4,109" fill="none" stroke="#172128" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M296,109 L285,103.72 L285,114.28Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="93" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">1200 J</text>
+<text x="240" y="230" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Entropy change / J K⁻¹</text>
+<rect x="155" y="246" width="56" height="36" fill="#faeade" stroke="#a6431e" stroke-width="1.6" rx="3"/>
+<rect x="211" y="246" width="112" height="36" fill="#dff3f0" stroke="#006c68" stroke-width="1.6" rx="3"/>
+<path d="M211,239 L211,290" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="270" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">−2</text>
+<text x="267" y="270" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">+4</text>
+<rect x="12" y="309" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="334" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Total entropy increases by 2.0 J K⁻¹</text>
+</g>
+</svg>

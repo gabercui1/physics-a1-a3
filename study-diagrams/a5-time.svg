@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="388" viewBox="0 0 480 388" role="img" aria-labelledby="title desc">
+<title id="title">Why a moving light clock ticks slowly</title>
+<desc id="desc">In the ship frame a pulse travels vertically between two mirrors. In the Earth frame it takes a longer diagonal path during the same half-tick because the ship moves to the right. Both frames measure light speed c.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="388" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Why a moving light clock ticks slowly</text>
+<text x="97" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Ship frame</text>
+<text x="329" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Earth frame</text>
+<path d="M188,51 L188,300" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="119.5" width="52" height="7" fill="#f1f5f6" stroke="#172128" stroke-width="1.9" rx="2"/>
+<rect x="70" y="248.5" width="52" height="7" fill="#f1f5f6" stroke="#172128" stroke-width="1.9" rx="2"/>
+<path d="M96,247 L96,136.2" fill="none" stroke="#006c68" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96,129 L90.24,141 L101.76,141Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="84" y="191" font-size="18" font-weight="700" text-anchor="end" fill="#006c68">cΔτ</text>
+<text x="96" y="287" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">At rest</text>
+<path d="M238,252 L410,252 L410,123Z" fill="#eeeaf7" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,123 L238,252" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,123 L410,123" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="212" y="119.5" width="52" height="7" fill="#f1f5f6" stroke="#94a8ae" stroke-width="1.9" rx="2"/>
+<rect x="212" y="248.5" width="52" height="7" fill="#f1f5f6" stroke="#172128" stroke-width="1.9" rx="2"/>
+<rect x="384" y="119.5" width="52" height="7" fill="#f1f5f6" stroke="#172128" stroke-width="1.9" rx="2"/>
+<rect x="384" y="248.5" width="52" height="7" fill="#f1f5f6" stroke="#94a8ae" stroke-width="1.9" rx="2"/>
+<path d="M410,247 L410,129" fill="none" stroke="#006c68" stroke-width="2.5" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395,252 L395,237 L410,237" fill="none" stroke="#94a8ae" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M242,247 L398.72,131.62" fill="none" stroke="#594d8a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M405,127 L390.83,129.68 L398.23,139.73Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290" y="179" font-size="19" font-weight="700" text-anchor="middle" fill="#594d8a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">cΔt</text>
+<text x="290" y="179" font-size="19" font-weight="700" text-anchor="middle" fill="#594d8a">cΔt</text>
+<text x="420" y="191" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">cΔτ</text>
+<path d="M243.4,274 L404.6,274" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410,274 L401,269.68 L401,278.32Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,274 L247,278.32 L247,269.68Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="324" y="296" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">vΔt</text>
+<path d="M278,94 L359,94" fill="none" stroke="#475b63" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M365,94 L355,89.2 L355,98.8Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="379" y="100" font-size="18" font-weight="700" text-anchor="start" fill="#475b63">v</text>
+<text x="240" y="325" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Each diagram shows one half-tick.</text>
+<rect x="12" y="342" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="367" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">At 0.80c,   Δt = (5/3)Δτ</text>
+</g>
+</svg>

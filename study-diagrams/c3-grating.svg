@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">Why a grating splits white light</title>
+<desc id="desc">Parallel white light strikes a grating at normal incidence. The central transmitted beam is white. In each first order the violet ray is closest to the central direction and the red ray is furthest away.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="360" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Why a grating splits white light</text>
+<rect x="149" y="98" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="110" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="122" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="134" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="146" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="158" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="170" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="182" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="194" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="206" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="218" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="230" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="149" y="242" width="8" height="8" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<text x="153" y="85" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">Grating</text>
+<path d="M18,150 L137,150" fill="none" stroke="#475b63" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,150 L133,145.2 L133,154.8Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18,174 L137,174" fill="none" stroke="#475b63" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,174 L133,169.2 L133,178.8Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18,198 L137,198" fill="none" stroke="#475b63" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,198 L133,193.2 L133,202.8Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="122" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">White light</text>
+<path d="M158,174 L406.4,174" fill="none" stroke="#172128" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413,174 L402,168.72 L402,179.28Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="406" y="199" font-size="17" font-weight="400" text-anchor="end" fill="#172128">Zero order</text>
+<path d="M158,174 L375.79,114.52" fill="none" stroke="#58488d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,113.1 L371.18,111.3 L373.46,119.64Z" fill="#58488d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L375.86,103.12" fill="none" stroke="#225b99" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,101.45 L371.11,100.13 L373.78,108.34Z" fill="#225b99" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L375.97,89.42" fill="none" stroke="#08785d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,87.47 L371.05,86.69 L374.17,94.75Z" fill="#08785d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.02,82.24" fill="none" stroke="#a47e14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,80.15 L371.03,79.66 L374.38,87.62Z" fill="#a47e14" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.09,73.86" fill="none" stroke="#c05519" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,71.61 L371.02,71.44 L374.62,79.29Z" fill="#c05519" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.2,61.07" fill="none" stroke="#ae311d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,58.59 L371.02,58.89 L374.99,66.57Z" fill="#ae311d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="391" y="63.59" font-size="17" font-weight="700" text-anchor="start" fill="#ae311d">Red</text>
+<text x="391" y="118.1" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">Violet</text>
+<text x="239" y="79" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">n = +1</text>
+<path d="M158,174 L375.79,233.48" fill="none" stroke="#58488d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,234.9 L373.46,228.36 L371.18,236.7Z" fill="#58488d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L375.86,244.88" fill="none" stroke="#225b99" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,246.55 L373.78,239.66 L371.11,247.87Z" fill="#225b99" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L375.97,258.58" fill="none" stroke="#08785d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,260.53 L374.17,253.25 L371.05,261.31Z" fill="#08785d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.02,265.76" fill="none" stroke="#a47e14" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,267.85 L374.38,260.38 L371.03,268.34Z" fill="#a47e14" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.09,274.14" fill="none" stroke="#c05519" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,276.39 L374.62,268.71 L371.02,276.56Z" fill="#c05519" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158,174 L376.2,286.93" fill="none" stroke="#ae311d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,289.41 L374.99,281.43 L371.02,289.11Z" fill="#ae311d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="391" y="294.41" font-size="17" font-weight="700" text-anchor="start" fill="#ae311d">Red</text>
+<text x="391" y="239.9" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">Violet</text>
+<text x="239" y="277" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">n = −1</text>
+<rect x="12" y="314" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="339" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">d sin θ = nλ   ·   Measure θ from the normal.</text>
+</g>
+</svg>

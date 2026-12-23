@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="392" viewBox="0 0 480 392" role="img" aria-labelledby="title desc">
+<title id="title">Potential of a charged conductor</title>
+<desc id="desc">A positively charged conducting sphere has uniform, nonzero potential inside its radius R. Outside it falls in proportion to 1/r. The potential is continuous at the surface where the slope changes abruptly.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="392" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Potential of a charged conductor</text>
+<rect x="63" y="88" width="114" height="208" fill="#f1f5f6" stroke="none" stroke-width="1" rx="0"/>
+<path d="M63,296 L451.6,296" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457,296 L448,291.68 L448,300.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63,296 L63,86.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63,81 L58.68,90 L67.32,90Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="457" y="320" font-size="17" font-weight="400" text-anchor="end" fill="#172128">r</text>
+<text x="16" y="62" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Electric potential</text>
+<path d="M177,81 L177,296" fill="none" stroke="#475b63" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63,111 L177,111" fill="none" stroke="#006c68" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177,111 L179.1,114.34 L181.2,117.57 L183.3,120.68 L185.4,123.69 L187.5,126.6 L189.59,129.4 L191.69,132.12 L193.79,134.75 L195.89,137.3 L197.99,139.77 L200.09,142.16 L202.19,144.48 L204.29,146.73 L206.39,148.92 L208.49,151.04 L210.58,153.1 L212.68,155.1 L214.78,157.05 L216.88,158.95 L218.98,160.79 L221.08,162.59 L223.18,164.33 L225.28,166.04 L227.38,167.7 L229.48,169.32 L231.58,170.89 L233.67,172.43 L235.77,173.93 L237.87,175.4 L239.97,176.83 L242.07,178.23 L244.17,179.59 L246.27,180.92 L248.37,182.23 L250.47,183.5 L252.57,184.75 L254.66,185.96 L256.76,187.16 L258.86,188.32 L260.96,189.46 L263.06,190.58 L265.16,191.68 L267.26,192.75 L269.36,193.8 L271.46,194.83 L273.56,195.84 L275.66,196.83 L277.75,197.79 L279.85,198.75 L281.95,199.68 L284.05,200.59 L286.15,201.49 L288.25,202.37 L290.35,203.23 L292.45,204.08 L294.55,204.92 L296.65,205.74 L298.74,206.54 L300.84,207.33 L302.94,208.1 L305.04,208.87 L307.14,209.62 L309.24,210.35 L311.34,211.08 L313.44,211.79 L315.54,212.49 L317.64,213.18 L319.74,213.85 L321.83,214.52 L323.93,215.17 L326.03,215.82 L328.13,216.45 L330.23,217.08 L332.33,217.69 L334.43,218.3 L336.53,218.9 L338.63,219.48 L340.73,220.06 L342.82,220.63 L344.92,221.19 L347.02,221.75 L349.12,222.29 L351.22,222.83 L353.32,223.36 L355.42,223.88 L357.52,224.39 L359.62,224.9 L361.72,225.4 L363.82,225.89 L365.91,226.38 L368.01,226.86 L370.11,227.33 L372.21,227.79 L374.31,228.25 L376.41,228.71 L378.51,229.16 L380.61,229.6 L382.71,230.03 L384.81,230.46 L386.9,230.89 L389,231.31 L391.1,231.72 L393.2,232.13 L395.3,232.53 L397.4,232.93 L399.5,233.33 L401.6,233.71 L403.7,234.1 L405.8,234.48 L407.9,234.85 L409.99,235.22 L412.09,235.59 L414.19,235.95 L416.29,236.3 L418.39,236.66 L420.49,237.01 L422.59,237.35 L424.69,237.69 L426.79,238.03 L428.89,238.36 L430.98,238.69 L433.08,239.01 L435.18,239.33 L437.28,239.65 L439.38,239.97 L441.48,240.28" fill="none" stroke="#006c68" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="53" y="117" font-size="19" font-weight="700" text-anchor="end" fill="#006c68">V₀</text>
+<text x="53" y="319" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<text x="177" y="319" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">R</text>
+<path d="M291,296 L291,203.5" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="291" cy="203.5" rx="4" ry="4" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="291" y="319" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2R</text>
+<path d="M405,296 L405,234.33" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="405" cy="234.33" rx="4" ry="4" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="405" y="319" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3R</text>
+<text x="120" y="184" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Inside</text>
+<text x="120" y="212" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">E = 0</text>
+<text x="330" y="113" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Outside</text>
+<text x="330" y="140" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">V = kQ / r</text>
+<path d="M321,151 L279.51,189.72" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276,193 L284.47,190.35 L279.23,184.73Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="346" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="371" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">The whole sphere is at the surface potential.</text>
+</g>
+</svg>

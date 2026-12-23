@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="357" viewBox="0 0 480 357" role="img" aria-labelledby="title desc">
+<title id="title">Compression and heat loss</title>
+<desc id="desc">A piston does 90 joules of work on a gas. The gas transfers 25 joules to the room by heating, so its internal energy increases by 65 joules.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="357" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Compression and heat loss</text>
+<rect x="70" y="140" width="178" height="137" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<path d="M70,98 L70,277 L248,277 L248,98" fill="none" stroke="#172128" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80" y="128" width="158" height="12" fill="#f1f5f6" stroke="#475b63" stroke-width="1.9" rx="0"/>
+<rect x="152" y="87" width="14" height="41" fill="#d5e0e4" stroke="#475b63" stroke-width="1.8" rx="0"/>
+<rect x="125" y="83" width="68" height="9" fill="#d5e0e4" stroke="#475b63" stroke-width="1.8" rx="3"/>
+<path d="M159,47 L159,74.8" fill="none" stroke="#006c68" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159,82 L164.76,70 L153.24,70Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195" y="67" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">90 J of work in</text>
+<ellipse cx="93" cy="161" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="254" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="126" cy="161" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="131" cy="254" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="159" cy="161" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="164" cy="254" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="192" cy="161" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="197" cy="254" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="225" cy="161" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="230" cy="254" rx="3" ry="3" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="159" y="201" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Gas</text>
+<text x="159" y="226" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">ΔU = +65 J</text>
+<text x="289" y="136" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Compression</text>
+<text x="289" y="161" font-size="18" font-weight="400" text-anchor="start" fill="#172128">W = −90 J</text>
+<path d="M224,190 L353.2,190" fill="none" stroke="#a6431e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361,190 L348,183.76 L348,196.24Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="289" y="223" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">25 J of heat out</text>
+<text x="289" y="249" font-size="18" font-weight="400" text-anchor="start" fill="#a6431e">Q = −25 J</text>
+<rect x="12" y="311" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">ΔU = Q − W = −25 J − (−90 J) = +65 J</text>
+</g>
+</svg>

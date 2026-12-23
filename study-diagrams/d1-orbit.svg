@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="358" viewBox="0 0 480 358" role="img" aria-labelledby="title desc">
+<title id="title">Which way does a satellite move?</title>
+<desc id="desc">A satellite on the right of a circular orbit has an upward tangential velocity. The gravitational force and acceleration both point toward the centre of the planet.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="358" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Which way does a satellite move?</text>
+<ellipse cx="185" cy="179" rx="119" ry="119" fill="none" stroke="#94a8ae" stroke-width="1.9" stroke-dasharray="6 6"/>
+<ellipse cx="185" cy="179" rx="54" ry="54" fill="#dff3f0" stroke="#006c68" stroke-width="2.2"/>
+<ellipse cx="185" cy="179" rx="3.3" ry="3.3" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M185,183 L185,262" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,182 L239,236" fill="none" stroke="#475b63" stroke-width="1.2" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,187 L304,262" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.8,216 L234.2,216" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,216 L231,212.16 L231,219.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185,216 L193,219.84 L193,212.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M243.8,216 L299.2,216" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,216 L296,212.16 L296,219.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,216 L247,219.84 L247,212.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="212" y="223" font-size="18" font-weight="700" text-anchor="middle" fill="#172128" stroke="#dff3f0" stroke-width="5" stroke-linejoin="round">R</text>
+<text x="212" y="223" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">R</text>
+<text x="271.5" y="223" font-size="18" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">h</text>
+<text x="271.5" y="223" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">h</text>
+<path d="M189.8,255 L299.2,255" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,255 L296,251.16 L296,258.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185,255 L193,258.84 L193,251.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="244.5" y="261" font-size="18" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">r</text>
+<text x="244.5" y="261" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">r</text>
+<path d="M304,179 L304,79.8" fill="none" stroke="#594d8a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,72 L297.76,85 L310.24,85Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304,179 L207.8,179" fill="none" stroke="#a6431e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200,179 L213,185.24 L213,172.76Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="304" cy="179" rx="7" ry="7" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M287,179 L287,162 L304,162" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="319" y="99" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Velocity</text>
+<text x="319" y="183" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Satellite</text>
+<text x="242" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Gravity</text>
+<text x="242" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Gravity</text>
+<path d="M247,156 L247,173" fill="none" stroke="#a6431e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="91" y="95" font-size="18" font-weight="700" text-anchor="end" fill="#475b63">Orbit</text>
+<rect x="12" y="312" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="337" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Radius r = R + h    ·    GMm / r² = mv² / r</text>
+</g>
+</svg>

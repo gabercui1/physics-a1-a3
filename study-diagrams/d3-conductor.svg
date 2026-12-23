@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="337" viewBox="0 0 480 337" role="img" aria-labelledby="title desc">
+<title id="title">Force on a wire in a magnetic field</title>
+<desc id="desc">A wire carries conventional current to the right. A magnetic field into the page acts over a length L of wire and produces an upward force. The parts outside the shaded region experience no magnetic force.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="337" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Force on a wire in a magnetic field</text>
+<rect x="102" y="76" width="281" height="166" fill="#f1f5f6" stroke="none" stroke-width="1" rx="0"/>
+<path d="M118.4,92.4 L125.6,99.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,99.6 L125.6,92.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,135.07 L125.6,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,142.27 L125.6,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,177.73 L125.6,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,184.93 L125.6,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,220.4 L125.6,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118.4,227.6 L125.6,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,92.4 L173.8,99.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,99.6 L173.8,92.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,135.07 L173.8,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,142.27 L173.8,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,177.73 L173.8,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,184.93 L173.8,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,220.4 L173.8,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.6,227.6 L173.8,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,135.07 L222,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,142.27 L222,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,177.73 L222,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,184.93 L222,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,220.4 L222,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.8,227.6 L222,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,92.4 L270.2,99.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,99.6 L270.2,92.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,135.07 L270.2,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,142.27 L270.2,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,177.73 L270.2,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,184.93 L270.2,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,220.4 L270.2,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263,227.6 L270.2,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,92.4 L318.4,99.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,99.6 L318.4,92.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,135.07 L318.4,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,142.27 L318.4,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,177.73 L318.4,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,184.93 L318.4,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,220.4 L318.4,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311.2,227.6 L318.4,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,92.4 L366.6,99.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,99.6 L366.6,92.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,135.07 L366.6,142.27" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,142.27 L366.6,135.07" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,177.73 L366.6,184.93" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,184.93 L366.6,177.73" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,220.4 L366.6,227.6" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.4,227.6 L366.6,220.4" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="19" y="58" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Crosses show B into the page.</text>
+<path d="M24,173 L456,173" fill="none" stroke="#94a8ae" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24,173 L456,173" fill="none" stroke="#172128" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38,148 L85.4,148" fill="none" stroke="#172128" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92,148 L81,142.72 L81,153.28Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="136" font-size="20" font-weight="700" text-anchor="middle" fill="#172128">I</text>
+<path d="M242,168 L242,97.4" fill="none" stroke="#a6431e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M242,89 L235.28,103 L248.72,103Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="228" y="112" font-size="20" font-weight="700" text-anchor="end" fill="#a6431e" stroke="#f1f5f6" stroke-width="5" stroke-linejoin="round">F</text>
+<text x="228" y="112" font-size="20" font-weight="700" text-anchor="end" fill="#a6431e">F</text>
+<path d="M102,78 L102,270" fill="none" stroke="#006c68" stroke-width="1.6" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383,78 L383,270" fill="none" stroke="#006c68" stroke-width="1.6" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107.4,264 L377.6,264" fill="none" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383,264 L374,259.68 L374,268.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102,264 L111,268.32 L111,259.68Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="243" y="271" font-size="20" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">L</text>
+<text x="243" y="271" font-size="20" font-weight="700" text-anchor="middle" fill="#006c68">L</text>
+<rect x="12" y="291" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="316" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Perpendicular wire   ·   F = B I L</text>
+</g>
+</svg>

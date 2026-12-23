@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="362" viewBox="0 0 480 362" role="img" aria-labelledby="title desc">
+<title id="title">Which way does the rotor accelerate?</title>
+<desc id="desc">A rotor experiences a 12 N m anticlockwise motor torque and a 4 N m clockwise resisting torque. The net torque is anticlockwise, giving an angular acceleration of 4 rad s⁻² for a 2 kg m² rotor.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="362" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Which way does the rotor accelerate?</text>
+<ellipse cx="147" cy="184" rx="77" ry="77" fill="#f1f5f6" stroke="#475b63" stroke-width="2.3"/>
+<path d="M147,184 L223,184" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L200.74,237.74" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L147,260" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L93.26,237.74" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L71,184" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L93.26,130.26" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L147,108" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,184 L200.74,130.26" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="147" cy="184" rx="15" ry="15" fill="#ffffff" stroke="#172128" stroke-width="2"/>
+<ellipse cx="147" cy="184" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M238.54,141.32 L236.18,136.58 L233.57,131.98 L230.73,127.52 L227.66,123.22 L224.37,119.08 L220.87,115.12 L217.16,111.35 L213.26,107.77 L209.18,104.41 L204.93,101.27 L200.52,98.35 L195.97,95.66 L191.28,93.22 L186.46,91.03 L181.54,89.09 L176.53,87.41 L171.43,86 L166.27,84.86 L161.06,83.98 L155.8,83.38 L150.52,83.06 L145.24,83.02 L139.95,83.25 L134.69,83.75 L129.46,84.53 L124.28,85.59 L119.16,86.91 L114.12,88.5 L109.16,90.35 L104.32,92.46 L99.58,94.82 L94.98,97.43 L90.52,100.27 L86.22,103.34 L82.08,106.63 L78.12,110.13 L74.35,113.84 L70.77,117.74 L67.41,121.82 L64.27,126.07 L61.35,130.48 L58.66,135.03 L56.22,139.72 L54.03,144.54 L52.09,149.46 L50.41,154.47 L49,159.57 L47.86,164.73 L46.98,169.94 L46.38,175.2 L46.06,180.48 L46.02,185.76 L46.25,191.05 L46.75,196.31 L47.53,201.54 L48.59,206.72 L49.91,211.84 L51.5,216.88 L53.35,221.84 L55.46,226.68 L57.82,231.42 L60.43,236.02 L63.27,240.48 L66.34,244.78 L69.63,248.92 L73.13,252.88 L76.84,256.65 L80.74,260.23 L84.82,263.59 L89.07,266.73 L93.48,269.65 L98.03,272.34 L102.72,274.78 L107.54,276.97 L112.46,278.91 L117.47,280.59 L122.57,282" fill="none" stroke="#006c68" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127.73,283.14 L114.64,272.87 L111.53,286.93Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199.93,181.23 L200,184 L199.93,186.77 L199.71,189.54 L199.35,192.29 L198.84,195.02 L198.19,197.72 L197.41,200.38 L196.48,202.99 L195.42,205.56 L194.22,208.06 L192.9,210.5 L191.45,212.87 L189.88,215.15 L188.19,217.35 L186.39,219.46 L184.48,221.48 L182.46,223.39 L180.35,225.19 L178.15,226.88 L175.87,228.45 L173.5,229.9 L171.06,231.22 L168.56,232.42 L165.99,233.48 L163.38,234.41" fill="none" stroke="#a6431e" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160.72,235.19 L174.95,237.48 L171.41,225.52Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="97" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">Motor</text>
+<text x="272" y="126" font-size="19" font-weight="700" text-anchor="start" fill="#006c68">+12 N m</text>
+<path d="M255,113 L233,113 L220,120" fill="none" stroke="#006c68" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="272" y="202" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Bearings</text>
+<text x="272" y="230" font-size="19" font-weight="700" text-anchor="start" fill="#a6431e">−4 N m</text>
+<path d="M255,216 L232,216 L194,216" fill="none" stroke="#a6431e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="273" y="278" font-size="18" font-weight="400" text-anchor="start" fill="#172128">I = 2.0 kg m²</text>
+<rect x="12" y="316" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="341" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Net torque = +8.0 N m   ·   α = +4.0 rad s⁻²</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="339" viewBox="0 0 480 339" role="img" aria-labelledby="title desc">
+<title id="title">Only the perpendicular component bends</title>
+<desc id="desc">A velocity vector slopes up and right through a field pointing right. Its horizontal component is v cos θ, parallel to the field. The vertical component v sin θ is perpendicular. The force on a positive charge is into the page.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="339" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Only the perpendicular component bends</text>
+<path d="M29,76 L443.4,76" fill="none" stroke="#d5e0e4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,76 L439,70.72 L439,81.28Z" fill="#d5e0e4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29,146 L443.4,146" fill="none" stroke="#d5e0e4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,146 L439,140.72 L439,151.28Z" fill="#d5e0e4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M29,216 L443.4,216" fill="none" stroke="#d5e0e4" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,216 L439,210.72 L439,221.28Z" fill="#d5e0e4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="445" y="62" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">B</text>
+<path d="M343,76 L443.4,76" fill="none" stroke="#006c68" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450,76 L439,70.72 L439,81.28Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,216 L309.8,216" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317,216 L305,210.24 L305,221.76Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317,216 L317,80.2" fill="none" stroke="#a6431e" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317,73 L311.24,85 L322.76,85Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,216 L310.87,76.78" fill="none" stroke="#172128" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317,73 L303.76,74.39 L309.81,84.2Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302,216 L302,201 L317,201" fill="none" stroke="#475b63" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148,216 L147.93,213.1 L147.73,210.21 L147.4,207.33 L146.94,204.47 L146.34,201.63 L145.61,198.82 L144.76,196.05 L143.78,193.32 L142.67,190.64 L141.44,188.01 L140.09,185.45 L138.63,182.94" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="168" y="201" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">θ</text>
+<text x="190" y="134" font-size="21" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">v</text>
+<text x="190" y="134" font-size="21" font-weight="700" text-anchor="middle" fill="#172128">v</text>
+<text x="203" y="247" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">v cos θ</text>
+<text x="334" y="137" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">v sin θ</text>
+<text x="334" y="137" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">v sin θ</text>
+<ellipse cx="85" cy="216" rx="13" ry="13" fill="#ffffff" stroke="#594d8a" stroke-width="2.4"/>
+<path d="M79.28,210.28 L90.72,221.72" fill="none" stroke="#594d8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.28,221.72 L90.72,210.28" fill="none" stroke="#594d8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="278" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">For positive charge, F points into the page.</text>
+<rect x="12" y="293" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="318" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Force magnitude = |q| v B sin θ</text>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390" role="img" aria-labelledby="title desc">
+<title id="title">One muon, two frames</title>
+<desc id="desc">The ground frame sees a muon travel 1.50 km at 0.80c from creation to detection. In the muon frame the moving ground covers only 0.90 km. The elapsed times are 6.25 and 3.75 microseconds.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="390" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">One muon, two frames</text>
+<text x="122" y="69" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Ground frame</text>
+<path d="M31,97 L213,97" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,287 L213,287" fill="none" stroke="#172128" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38,289 L31,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52,289 L45,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M66,289 L59,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80,289 L73,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94,289 L87,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108,289 L101,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122,289 L115,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136,289 L129,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150,289 L143,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164,289 L157,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,289 L171,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192,289 L185,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M206,289 L199,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="82" cy="97" rx="7" ry="7" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M82,109 L82,271.8" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,279 L87.76,267 L76.24,267Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="97" y="124" font-size="21" font-weight="700" text-anchor="start" fill="#006c68">μ</text>
+<text x="73" y="273" font-size="17" font-weight="400" text-anchor="end" fill="#006c68">0.8c</text>
+<path d="M199,105.8 L199,278.2" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199,283 L202.84,275 L195.16,275Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199,101 L195.16,109 L202.84,109Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144" y="198" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">1.50 km</text>
+<text x="122" y="326" font-size="20" font-weight="700" text-anchor="middle" fill="#006c68">6.25 μs</text>
+<text x="357" y="69" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Muon frame</text>
+<path d="M266,173 L448,173" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266,287 L448,287" fill="none" stroke="#172128" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273,289 L266,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M287,289 L280,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M301,289 L294,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315,289 L308,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329,289 L322,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M343,289 L336,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357,289 L350,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371,289 L364,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385,289 L378,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399,289 L392,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413,289 L406,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427,289 L420,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M441,289 L434,297" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="317" cy="173" rx="7" ry="7" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="316" y="158" font-size="18" font-weight="400" text-anchor="middle" fill="#a6431e">μ at rest</text>
+<path d="M317,282 L317,192.2" fill="none" stroke="#a6431e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317,185 L311.24,197 L322.76,197Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="308" y="273" font-size="17" font-weight="400" text-anchor="end" fill="#a6431e">0.8c</text>
+<path d="M434,181.8 L434,278.2" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M434,283 L437.84,275 L430.16,275Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M434,177 L430.16,185 L437.84,185Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="379" y="236" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">0.90 km</text>
+<text x="357" y="326" font-size="20" font-weight="700" text-anchor="middle" fill="#a6431e">3.75 μs</text>
+<path d="M240,51 L240,326" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="344" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="369" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">γ = 5/3   ·   6.25 μs = γ × 3.75 μs</text>
+</g>
+</svg>

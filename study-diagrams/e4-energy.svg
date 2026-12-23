@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="347" viewBox="0 0 480 347" role="img" aria-labelledby="title desc">
+<title id="title">From one split to thermal power</title>
+<desc id="desc">An example energy of 200 MeV per fission is approximately 3.2 × 10⁻¹¹ J. A rate of 10¹⁵ fissions each second would release about 32 kW if all of that energy became heat.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="347" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">From one split to thermal power</text>
+<rect x="16" y="47" width="448" height="44" fill="#eeeaf7" stroke="none" stroke-width="0" rx="4"/>
+<text x="29" y="75" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Energy per fission</text>
+<text x="446" y="75" font-size="19" font-weight="700" text-anchor="end" fill="#594d8a">200 MeV</text>
+<path d="M56,94 L56,127.6" fill="none" stroke="#172128" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,133 L60.32,124 L51.68,124Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="120" font-size="17" font-weight="400" text-anchor="start" fill="#172128">× 1.60 × 10⁻¹³ J per MeV</text>
+<rect x="16" y="137" width="448" height="44" fill="#dff3f0" stroke="none" stroke-width="0" rx="4"/>
+<text x="29" y="165" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">In joules</text>
+<text x="446" y="165" font-size="19" font-weight="700" text-anchor="end" fill="#006c68">3.2 × 10⁻¹¹ J</text>
+<path d="M56,184 L56,217.6" fill="none" stroke="#172128" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,223 L60.32,214 L51.68,214Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="210" font-size="17" font-weight="400" text-anchor="start" fill="#172128">× 10¹⁵ fissions per second</text>
+<rect x="16" y="227" width="448" height="44" fill="#faeade" stroke="none" stroke-width="0" rx="4"/>
+<text x="29" y="255" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Thermal power</text>
+<text x="446" y="255" font-size="19" font-weight="700" text-anchor="end" fill="#a6431e">32 kW</text>
+<rect x="12" y="301" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="326" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Power = energy per event × event rate</text>
+</g>
+</svg>

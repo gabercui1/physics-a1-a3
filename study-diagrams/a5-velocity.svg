@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="349" viewBox="0 0 480 349" role="img" aria-labelledby="title desc">
+<title id="title">Two ships travelling in the same direction</title>
+<desc id="desc">An Earth observer measures ship X at 0.80c and ship Y at 0.50c. In the frame of ship Y, Y is at rest and X travels at 0.50c. All positive velocities point right.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="349" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Two ships travelling in the same direction</text>
+<rect x="15" y="50" width="450" height="111" fill="#dff3f0" stroke="none" stroke-width="1" rx="7"/>
+<text x="28" y="74" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">Seen from Earth</text>
+<text x="32" y="110" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">X</text>
+<ellipse cx="67" cy="104" rx="4" ry="4" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M67,104 L335.8,104" fill="none" stroke="#006c68" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M343,104 L331,98.24 L331,109.76Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358" y="110" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">+0.80c</text>
+<text x="32" y="144" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Y</text>
+<ellipse cx="67" cy="138" rx="4" ry="4" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M67,138 L232.3,138" fill="none" stroke="#594d8a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239.5,138 L227.5,132.24 L227.5,143.76Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254.5" y="144" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">+0.50c</text>
+<rect x="15" y="176" width="450" height="111" fill="#eeeaf7" stroke="none" stroke-width="1" rx="7"/>
+<text x="28" y="200" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Seen from Y</text>
+<text x="32" y="236" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">X</text>
+<ellipse cx="67" cy="230" rx="4" ry="4" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M67,230 L232.3,230" fill="none" stroke="#006c68" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239.5,230 L227.5,224.24 L227.5,235.76Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="254.5" y="236" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">+0.50c</text>
+<text x="32" y="270" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Y</text>
+<ellipse cx="67" cy="264" rx="4" ry="4" fill="#594d8a" stroke="none" stroke-width="1"/>
+<text x="82" y="270" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">At rest</text>
+<rect x="12" y="303" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="328" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">u′ = (u − v) / (1 − uv/c²) = +0.50c</text>
+</g>
+</svg>

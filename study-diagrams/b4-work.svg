@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="391" viewBox="0 0 480 391" role="img" aria-labelledby="title desc">
+<title id="title">Work from the area under a gas path</title>
+<desc id="desc">Pressure drops linearly from 300 kilopascals at 2 litres to 100 kilopascals at 5 litres. A shaded rectangle and triangle under the line each have an area of 300 joules.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="391" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Work from the area under a gas path</text>
+<text x="20" y="58" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Pressure / kPa</text>
+<rect x="190" y="232" width="198" height="66" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<path d="M190,232 L190,100 L388,232Z" fill="#faeade" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="304" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<path d="M58,232 L388,232" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="238" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">100</text>
+<path d="M58,166 L388,166" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="172" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">200</text>
+<path d="M58,100 L388,100" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="106" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">300</text>
+<text x="58" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0</text>
+<text x="124" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<text x="190" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2</text>
+<path d="M190,298 L190,100" fill="none" stroke="#475b63" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3</text>
+<text x="322" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">4</text>
+<text x="388" y="322" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">5</text>
+<path d="M388,298 L388,232" fill="none" stroke="#475b63" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58,298 L449.6,298" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M455,298 L446,293.68 L446,302.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58,298 L58,77.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58,72 L53.68,81 L62.32,81Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="455" y="322" font-size="17" font-weight="400" text-anchor="end" fill="#172128">V / L</text>
+<path d="M190,100 L388,232" fill="none" stroke="#172128" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322,188 L314.08,174.64 L306.62,185.83Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="190" cy="100" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="388" cy="232" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="289" y="271" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#dff3f0" stroke-width="5" stroke-linejoin="round">300 J</text>
+<text x="289" y="271" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">300 J</text>
+<text x="235.54" y="195.1" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#faeade" stroke-width="5" stroke-linejoin="round">300 J</text>
+<text x="235.54" y="195.1" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">300 J</text>
+<text x="352" y="119" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Expansion</text>
+<rect x="12" y="345" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="370" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Work by the gas = 300 J + 300 J = 600 J</text>
+</g>
+</svg>

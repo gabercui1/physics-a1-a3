@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="356" viewBox="0 0 480 356" role="img" aria-labelledby="title desc">
+<title id="title">A charge between parallel plates</title>
+<desc id="desc">A positive particle enters a uniform downward electric field with a horizontal velocity. It follows a downward parabola, then a straight tangent after leaving the field.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="356" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">A charge between parallel plates</text>
+<rect x="85" y="71" width="268" height="18" fill="#a6431e" stroke="none" stroke-width="0" rx="1"/>
+<path d="M100.14,80 L108.14,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104.14,76 L104.14,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138.43,80 L146.43,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142.43,76 L142.43,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.71,80 L184.71,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180.71,76 L180.71,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215,80 L223,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219,76 L219,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253.29,80 L261.29,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.29,76 L257.29,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.57,80 L299.57,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M295.57,76 L295.57,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329.86,80 L337.86,80" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M333.86,76 L333.86,84" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="85" y="262" width="268" height="18" fill="#594d8a" stroke="none" stroke-width="0" rx="1"/>
+<path d="M100.14,271 L108.14,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138.43,271 L146.43,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.71,271 L184.71,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215,271 L223,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253.29,271 L261.29,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.57,271 L299.57,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M329.86,271 L337.86,271" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113,91 L113,252.6" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M113,258 L117.32,249 L108.68,249Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175,91 L175,252.6" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175,258 L179.32,249 L170.68,249Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237,91 L237,252.6" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237,258 L241.32,249 L232.68,249Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M299,91 L299,252.6" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M299,258 L303.32,249 L294.68,249Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="70" y="206" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">E</text>
+<path d="M21,132 L66.4,132" fill="none" stroke="#172128" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73,132 L62,126.72 L62,137.28Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">v</text>
+<path d="M85,132 L88.44,132.01 L91.87,132.05 L95.31,132.11 L98.74,132.19 L102.18,132.3 L105.62,132.43 L109.05,132.58 L112.49,132.76 L115.92,132.96 L119.36,133.18 L122.79,133.43 L126.23,133.7 L129.67,134 L133.1,134.32 L136.54,134.66 L139.97,135.03 L143.41,135.42 L146.85,135.83 L150.28,136.27 L153.72,136.73 L157.15,137.22 L160.59,137.73 L164.03,138.26 L167.46,138.82 L170.9,139.4 L174.33,140 L177.77,140.63 L181.21,141.28 L184.64,141.95 L188.08,142.65 L191.51,143.37 L194.95,144.12 L198.38,144.89 L201.82,145.68 L205.26,146.5 L208.69,147.34 L212.13,148.2 L215.56,149.09 L219,150 L222.44,150.93 L225.87,151.89 L229.31,152.88 L232.74,153.88 L236.18,154.91 L239.62,155.96 L243.05,157.04 L246.49,158.14 L249.92,159.27 L253.36,160.41 L256.79,161.59 L260.23,162.78 L263.67,164 L267.1,165.24 L270.54,166.51 L273.97,167.8 L277.41,169.11 L280.85,170.45 L284.28,171.81 L287.72,173.2 L291.15,174.6 L294.59,176.04 L298.03,177.49 L301.46,178.97 L304.9,180.47 L308.33,182 L311.77,183.55 L315.21,185.12 L318.64,186.72 L322.08,188.34 L325.51,189.99 L328.95,191.66 L332.38,193.35 L335.82,195.07 L339.26,196.8 L342.69,198.57 L346.13,200.36 L349.56,202.17 L353,204" fill="none" stroke="#a6431e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="85" cy="132" rx="10" ry="10" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M80.3,132 L89.7,132" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,127.3 L85,136.7" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353,204 L451.66,257.01" fill="none" stroke="#a6431e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458,260.42 L450.16,249.66 L444.7,259.81Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353,92 L353,260" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="353" cy="204" rx="4.5" ry="4.5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="408" y="188" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Exit</text>
+<text x="224" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">Positive charge</text>
+<rect x="12" y="310" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="335" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Uniform field   ·   Constant acceleration</text>
+</g>
+</svg>

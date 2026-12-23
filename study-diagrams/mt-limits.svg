@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="412" viewBox="0 0 480 412" role="img" aria-labelledby="title desc">
+<title id="title">Bounding the gradient</title>
+<desc id="desc">The best fit has gradient 1.25 cm per newton. The steepest and shallowest lines consistent with the vertical error bars have gradients of 1.50 and 1.00 cm per newton. Their intercepts are 0.5 and 2.0 cm.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="412" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Bounding the gradient</text>
+<path d="M16,52 L42,52" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="58" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Best fit</text>
+<path d="M139,52 L165,52" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="173" y="58" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">Steepest</text>
+<path d="M298,52 L324,52" fill="none" stroke="#594d8a" stroke-width="3.3" stroke-dasharray="3 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="332" y="58" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">Shallowest</text>
+<text x="50" y="308" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<path d="M61,256 L424,256" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="261" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">2</text>
+<path d="M61,209 L424,209" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="214" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">4</text>
+<path d="M61,162 L424,162" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="167" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">6</text>
+<path d="M61,115 L424,115" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="120" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">8</text>
+<path d="M127,110.3 L127,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="127" y="328" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<path d="M193,110.3 L193,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="193" y="328" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2</text>
+<path d="M259,110.3 L259,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="259" y="328" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3</text>
+<path d="M325,110.3 L325,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="328" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">4</text>
+<path d="M391,110.3 L391,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="391" y="328" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">5</text>
+<path d="M61,303 L452.6,303" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458,303 L449,298.68 L449,307.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,303 L61,107.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,102 L56.68,111 L65.32,111Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="458" y="327" font-size="17" font-weight="400" text-anchor="end" fill="#172128">F / N</text>
+<text x="17" y="90" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Pointer reading / cm</text>
+<path d="M61,273.62 L410.8,117.94" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,291.25 L410.8,104.43" fill="none" stroke="#a6431e" stroke-width="2.8" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,256 L410.8,131.45" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-dasharray="3 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127,256 L127,232.5" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,256 L133,256" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,232.5 L133,232.5" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="127" cy="244.25" rx="4.4" ry="4.4" fill="#172128" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M193,224.27 L193,200.78" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187,224.27 L199,224.27" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187,200.78 L199,200.78" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="193" cy="212.52" rx="4.4" ry="4.4" fill="#172128" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M259,201.95 L259,178.45" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253,201.95 L265,201.95" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253,178.45 L265,178.45" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="259" cy="190.2" rx="4.4" ry="4.4" fill="#172128" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M325,165.53 L325,142.03" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319,165.53 L331,165.53" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319,142.03 L331,142.03" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="325" cy="153.78" rx="4.4" ry="4.4" fill="#172128" stroke="#ffffff" stroke-width="1.4"/>
+<path d="M391,138.5 L391,115" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385,138.5 L397,138.5" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M385,115 L397,115" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="391" cy="126.75" rx="4.4" ry="4.4" fill="#172128" stroke="#ffffff" stroke-width="1.4"/>
+<text x="239" y="355" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Each reading has uncertainty ±0.5 cm.</text>
+<rect x="12" y="366" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="391" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Δm = (1.50 − 1.00) / 2 = 0.25 cm N⁻¹</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="405" viewBox="0 0 480 405" role="img" aria-labelledby="title desc">
+<title id="title">Two identical conducting spheres touch</title>
+<desc id="desc">The left sphere initially has +10 nC and the right sphere −4 nC. On contact electrons carrying −7 nC move to the left. When separated, each sphere has +3 nC.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="405" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Two identical conducting spheres touch</text>
+<text x="18" y="91" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Before</text>
+<ellipse cx="211" cy="85" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<text x="211" y="84" font-size="21" font-weight="700" text-anchor="middle" fill="#a6431e">+10</text>
+<text x="211" y="105" font-size="16" font-weight="400" text-anchor="middle" fill="#475b63">nC</text>
+<ellipse cx="390" cy="85" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<text x="390" y="84" font-size="21" font-weight="700" text-anchor="middle" fill="#594d8a">−4</text>
+<text x="390" y="105" font-size="16" font-weight="400" text-anchor="middle" fill="#475b63">nC</text>
+<text x="18" y="194" font-size="18" font-weight="700" text-anchor="start" fill="#172128">In contact</text>
+<ellipse cx="266" cy="188" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<ellipse cx="266" cy="188" rx="10" ry="10" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M261.3,188 L270.7,188" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="334" cy="188" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<ellipse cx="334" cy="188" rx="10" ry="10" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M329.3,188 L338.7,188" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M321,188 L286,188" fill="none" stroke="#594d8a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280,188 L290,192.8 L290,183.2Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="302" y="245" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">Electrons carry −7 nC left</text>
+<text x="18" y="297" font-size="18" font-weight="700" text-anchor="start" fill="#172128">After</text>
+<ellipse cx="211" cy="291" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<text x="211" y="290" font-size="21" font-weight="700" text-anchor="middle" fill="#a6431e">+3</text>
+<text x="211" y="311" font-size="16" font-weight="400" text-anchor="middle" fill="#475b63">nC</text>
+<ellipse cx="390" cy="291" rx="34" ry="34" fill="#f1f5f6" stroke="#475b63" stroke-width="2.1"/>
+<text x="390" y="290" font-size="21" font-weight="700" text-anchor="middle" fill="#a6431e">+3</text>
+<text x="390" y="311" font-size="16" font-weight="400" text-anchor="middle" fill="#475b63">nC</text>
+<rect x="12" y="359" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="384" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Total charge = +10 nC − 4 nC = +6 nC</text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="349" viewBox="0 0 480 349" role="img" aria-labelledby="title desc">
+<title id="title">How a +2e ion gains energy</title>
+<desc id="desc">A doubly positive ion starts at the 2500 V side of a uniform electric field and moves towards 0 V. Its potential energy falls by 5000 electronvolts. With no other forces, its kinetic energy rises by 5000 electronvolts.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="349" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">How a +2e ion gains energy</text>
+<rect x="52" y="81" width="16" height="146" fill="#a6431e" stroke="none" stroke-width="0" rx="2"/>
+<path d="M56,94 L64,94" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,90 L60,98" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,118 L64,118" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,114 L60,122" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,142 L64,142" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,138 L60,146" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,166 L64,166" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,162 L60,170" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,190 L64,190" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,186 L60,194" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56,214 L64,214" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60,210 L60,218" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">2500 V</text>
+<rect x="412" y="81" width="16" height="146" fill="#594d8a" stroke="none" stroke-width="0" rx="2"/>
+<path d="M416,94 L424,94" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,118 L424,118" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,142 L424,142" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,166 L424,166" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,190 L424,190" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M416,214 L424,214" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="420" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">0 V</text>
+<path d="M73,99 L401.6,99" fill="none" stroke="#006c68" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407,99 L398,94.68 L398,103.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73,211 L401.6,211" fill="none" stroke="#006c68" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407,211 L398,206.68 L398,215.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="81" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Electric field</text>
+<ellipse cx="83" cy="155" rx="15" ry="15" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M75.95,155 L90.05,155" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83,147.95 L83,162.05" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116" y="140" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">+2e</text>
+<path d="M107,155 L389.8,155" fill="none" stroke="#a6431e" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M397,155 L385,149.24 L385,160.76Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="249" y="185" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Ion motion</text>
+<text x="240" y="260" font-size="18" font-weight="400" text-anchor="middle" fill="#172128">ΔV = −2500 V   ·   ΔU = −5000 eV</text>
+<rect x="12" y="303" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="328" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Gain in kinetic energy = 5.0 keV = 8.0 × 10⁻¹⁶ J</text>
+</g>
+</svg>

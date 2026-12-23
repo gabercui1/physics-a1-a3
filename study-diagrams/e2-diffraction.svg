@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="374" viewBox="0 0 480 374" role="img" aria-labelledby="title desc">
+<title id="title">Matter waves through a narrow slit</title>
+<desc id="desc">Electrons pass through a slit of width b towards a detector. The first minimum is a transverse distance y from the centre on a detector a distance D away. The central maximum is twice that width.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="374" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Matter waves through a narrow slit</text>
+<text x="20" y="59" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Electrons</text>
+<text x="321" y="59" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Detector</text>
+<rect x="100" y="73" width="8" height="86" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<path d="M104,176 L340,120" fill="none" stroke="#a6431e" stroke-width="1.9" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="100" y="193" width="8" height="86" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<path d="M104,176 L340,232" fill="none" stroke="#a6431e" stroke-width="1.9" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M19,133 L79,133" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,133 L75,128.2 L75,137.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M19,176 L79,176" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,176 L75,171.2 L75,180.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M19,219 L79,219" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85,219 L75,214.2 L75,223.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91,163.8 L91,188.2" fill="none" stroke="#594d8a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91,193 L94.84,185 L87.16,185Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91,159 L87.16,167 L94.84,167Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="76" y="163" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">b</text>
+<path d="M104,176 L340,176" fill="none" stroke="#475b63" stroke-width="1.5" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178.92,158.22 L179.25,159.68 L179.55,161.14 L179.83,162.61 L180.07,164.09 L180.29,165.57 L180.48,167.05 L180.64,168.54 L180.77,170.03 L180.87,171.52 L180.94,173.01 L180.99,174.51 L181,176" fill="none" stroke="#172128" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="169" font-size="17" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">θ</text>
+<text x="208" y="169" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">θ</text>
+<path d="M340,73 L340,280" fill="none" stroke="#172128" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M307,124.8 L307,171.2" fill="none" stroke="#a6431e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M307,176 L310.84,168 L303.16,168Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M307,120 L303.16,128 L310.84,128Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="296" y="156" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">y</text>
+<path d="M304,120 L369,120" fill="none" stroke="#a6431e" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="340" cy="120" rx="4.3" ry="4.3" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M304,232 L369,232" fill="none" stroke="#a6431e" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="340" cy="232" rx="4.3" ry="4.3" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M345.04,75.2 L345.23,76.21 L345.43,77.22 L345.64,78.22 L345.85,79.23 L346.08,80.24 L346.3,81.25 L346.53,82.26 L346.76,83.26 L346.99,84.27 L347.2,85.28 L347.41,86.29 L347.61,87.3 L347.8,88.3 L347.97,89.31 L348.12,90.32 L348.25,91.33 L348.36,92.34 L348.44,93.34 L348.5,94.35 L348.53,95.36 L348.53,96.37 L348.5,97.38 L348.44,98.38 L348.35,99.39 L348.24,100.4 L348.09,101.41 L347.92,102.42 L347.72,103.42 L347.5,104.43 L347.26,105.44 L346.99,106.45 L346.72,107.46 L346.43,108.46 L346.14,109.47 L345.84,110.48 L345.55,111.49 L345.26,112.5 L344.99,113.5 L344.74,114.51 L344.52,115.52 L344.32,116.53 L344.17,117.54 L344.06,118.54 L344.01,119.55 L344.01,120.56 L344.08,121.57 L344.22,122.58 L344.44,123.58 L344.75,124.59 L345.15,125.6 L345.64,126.61 L346.24,127.62 L346.94,128.62 L347.75,129.63 L348.68,130.64 L349.73,131.65 L350.9,132.66 L352.19,133.66 L353.6,134.67 L355.14,135.68 L356.8,136.69 L358.58,137.7 L360.49,138.7 L362.51,139.71 L364.64,140.72 L366.89,141.73 L369.23,142.74 L371.68,143.74 L374.21,144.75 L376.83,145.76 L379.53,146.77 L382.29,147.78 L385.1,148.78 L387.96,149.79 L390.86,150.8 L393.78,151.81 L396.71,152.82 L399.64,153.82 L402.56,154.83 L405.45,155.84 L408.3,156.85 L411.1,157.86 L413.84,158.86 L416.5,159.87 L419.07,160.88 L421.55,161.89 L423.91,162.9 L426.14,163.9 L428.24,164.91 L430.19,165.92 L431.99,166.93 L433.63,167.94 L435.09,168.94 L436.37,169.95 L437.47,170.96 L438.37,171.97 L439.08,172.98 L439.59,173.98 L439.9,174.99 L440,176 L439.9,177.01 L439.59,178.02 L439.08,179.02 L438.37,180.03 L437.47,181.04 L436.37,182.05 L435.09,183.06 L433.63,184.06 L431.99,185.07 L430.19,186.08 L428.24,187.09 L426.14,188.1 L423.91,189.1 L421.55,190.11 L419.07,191.12 L416.5,192.13 L413.84,193.14 L411.1,194.14 L408.3,195.15 L405.45,196.16 L402.56,197.17 L399.64,198.18 L396.71,199.18 L393.78,200.19 L390.86,201.2 L387.96,202.21 L385.1,203.22 L382.29,204.22 L379.53,205.23 L376.83,206.24 L374.21,207.25 L371.68,208.26 L369.23,209.26 L366.89,210.27 L364.64,211.28 L362.51,212.29 L360.49,213.3 L358.58,214.3 L356.8,215.31 L355.14,216.32 L353.6,217.33 L352.19,218.34 L350.9,219.34 L349.73,220.35 L348.68,221.36 L347.75,222.37 L346.94,223.38 L346.24,224.38 L345.64,225.39 L345.15,226.4 L344.75,227.41 L344.44,228.42 L344.22,229.42 L344.08,230.43 L344.01,231.44 L344.01,232.45 L344.06,233.46 L344.17,234.46 L344.32,235.47 L344.52,236.48 L344.74,237.49 L344.99,238.5 L345.26,239.5 L345.55,240.51 L345.84,241.52 L346.14,242.53 L346.43,243.54 L346.72,244.54 L346.99,245.55 L347.26,246.56 L347.5,247.57 L347.72,248.58 L347.92,249.58 L348.09,250.59 L348.24,251.6 L348.35,252.61 L348.44,253.62 L348.5,254.62 L348.53,255.63 L348.53,256.64 L348.5,257.65 L348.44,258.66 L348.36,259.66 L348.25,260.67 L348.12,261.68 L347.97,262.69 L347.8,263.7 L347.61,264.7 L347.41,265.71 L347.2,266.72 L346.99,267.73 L346.76,268.74 L346.53,269.74 L346.3,270.75 L346.08,271.76 L345.85,272.77 L345.64,273.78 L345.43,274.78 L345.23,275.79 L345.04,276.8 L344,276.8 L344,75.2Z" fill="#dff3f0" stroke="#006c68" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="410" y="92" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">Counts</text>
+<path d="M367,103 L437.2,103" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M442,103 L434,99.16 L434,106.84Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.8,299 L335.2,299" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340,299 L332,295.16 L332,302.84Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,299 L112,302.84 L112,295.16Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="222" y="306" font-size="18" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">D</text>
+<text x="222" y="306" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">D</text>
+<rect x="12" y="328" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="353" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">First minimum   ·   y ≈ D h / (pb)</text>
+</g>
+</svg>

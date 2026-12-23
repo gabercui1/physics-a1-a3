@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="398" viewBox="0 0 480 398" role="img" aria-labelledby="title desc">
+<title id="title">Which mass goes into E = Δmc²?</title>
+<desc id="desc">A model star fuses 1.00 × 10¹¹ kilograms of hydrogen each second. Helium products account for 99.3 percent of this mass. The 0.7 percent difference is 7.0 × 10⁸ kilograms per second, equivalent to 6.3 × 10²⁵ watts.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="398" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Which mass goes into E = Δmc²?</text>
+<text x="240" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Model star   ·   Hydrogen fused in 1 s</text>
+<text x="240" y="97" font-size="21" font-weight="700" text-anchor="middle" fill="#172128">1.00 × 10¹¹ kg</text>
+<rect x="31" y="119" width="418" height="34" fill="#dff3f0" stroke="#006c68" stroke-width="1.7" rx="2"/>
+<rect x="446.07" y="119" width="2.93" height="34" fill="#a6431e" stroke="#a6431e" stroke-width="1.2" rx="0"/>
+<text x="197" y="142" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">99.3% in helium</text>
+<path d="M447.07,155 L447.07,189 L333,189" fill="none" stroke="#a6431e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="319" y="195" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e">0.7% mass difference</text>
+<path d="M240,210 L240,226.6" fill="none" stroke="#a6431e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,232 L244.32,223 L235.68,223Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="258" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Δm = 0.007 × 10¹¹ kg = 7.0 × 10⁸ kg</text>
+<text x="240" y="290" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Multiply by c² to find the energy in 1 s.</text>
+<text x="240" y="324" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">E = 7.0 × 10⁸ × (3.0 × 10⁸)² J</text>
+<rect x="12" y="352" width="456" height="37" fill="#faeade" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="377" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Fusion power = 6.3 × 10²⁵ W</text>
+</g>
+</svg>

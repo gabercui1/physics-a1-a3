@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="363" viewBox="0 0 480 363" role="img" aria-labelledby="title desc">
+<title id="title">Equal forces, different accelerations</title>
+<desc id="desc">A charge +2q with mass 2m attracts a charge −q with mass m. The force arrows are equal in size and opposite in direction. The lighter particle has twice the acceleration.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="363" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Equal forces, different accelerations</text>
+<ellipse cx="94" cy="109" rx="25" ry="25" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M82.25,109 L105.75,109" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94,97.25 L94,120.75" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="94" y="67" font-size="20" font-weight="700" text-anchor="middle" fill="#a6431e">+2q</text>
+<text x="94" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Mass 2m</text>
+<path d="M123,109 L212.2,109" fill="none" stroke="#172128" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220,109 L207,102.76 L207,115.24Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="180" y="95" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">F</text>
+<path d="M94,181 L94,276" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94,230 L146.2,230" fill="none" stroke="#a6431e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M154,230 L141,223.76 L141,236.24Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="133" y="263" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">F / (2m)</text>
+<text x="133" y="263" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">F / (2m)</text>
+<ellipse cx="386" cy="109" rx="20" ry="20" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M376.6,109 L395.4,109" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="386" y="67" font-size="20" font-weight="700" text-anchor="middle" fill="#594d8a">−q</text>
+<text x="386" y="160" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Mass m</text>
+<path d="M357,109 L267.8,109" fill="none" stroke="#172128" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260,109 L273,115.24 L273,102.76Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="95" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">F</text>
+<path d="M386,181 L386,276" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386,230 L273.8,230" fill="none" stroke="#594d8a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266,230 L279,236.24 L279,223.76Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="308" y="263" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">F / m</text>
+<text x="308" y="263" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">F / m</text>
+<text x="240" y="203" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Acceleration</text>
+<rect x="12" y="317" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="342" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">The lighter particle has twice the acceleration.</text>
+</g>
+</svg>

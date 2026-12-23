@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="401" viewBox="0 0 480 401" role="img" aria-labelledby="title desc">
+<title id="title">Bringing unlike charges together</title>
+<desc id="desc">A graph of potential energy against separation shows a negative curve for unlike charges. At 0.30 m the energy is −0.060 J. Increasing the separation to infinity raises the energy towards zero.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="401" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Bringing unlike charges together</text>
+<text x="23" y="65" font-size="17" font-weight="400" text-anchor="start" fill="#172128">U / J</text>
+<path d="M90,328 L90,91.4" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90,86 L85.68,95 L94.32,95Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90,125 L453.6,125" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M459,125 L450,120.68 L450,129.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="461" y="114" font-size="17" font-weight="400" text-anchor="end" fill="#172128">r / m</text>
+<text x="78" y="130" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<text x="181.5" y="115" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.30</text>
+<path d="M181.5,125 L181.5,216.8" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="222.8" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">−0.060</text>
+<path d="M90,216.8 L181.5,216.8" fill="none" stroke="#94a8ae" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="181.5" cy="216.8" rx="4.5" ry="4.5" fill="#594d8a" stroke="none" stroke-width="1"/>
+<text x="273" y="115" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.60</text>
+<path d="M273,125 L273,170.9" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="176.9" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">−0.030</text>
+<path d="M90,170.9 L273,170.9" fill="none" stroke="#94a8ae" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="273" cy="170.9" rx="4.5" ry="4.5" fill="#594d8a" stroke="none" stroke-width="1"/>
+<text x="364.5" y="115" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.90</text>
+<path d="M364.5,125 L364.5,155.6" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="364.5" cy="155.6" rx="4.5" ry="4.5" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M132.7,321.71 L134.44,314.02 L136.18,306.91 L137.91,300.31 L139.65,294.17 L141.39,288.45 L143.13,283.11 L144.86,278.1 L146.6,273.4 L148.34,268.98 L150.08,264.81 L151.82,260.88 L153.55,257.17 L155.29,253.65 L157.03,250.31 L158.77,247.15 L160.5,244.14 L162.24,241.27 L163.98,238.54 L165.72,235.93 L167.46,233.45 L169.19,231.07 L170.93,228.79 L172.67,226.61 L174.41,224.51 L176.14,222.51 L177.88,220.58 L179.62,218.73 L181.36,216.94 L183.1,215.23 L184.83,213.57 L186.57,211.98 L188.31,210.44 L190.05,208.96 L191.78,207.52 L193.52,206.14 L195.26,204.8 L197,203.5 L198.74,202.25 L200.47,201.03 L202.21,199.86 L203.95,198.71 L205.69,197.61 L207.43,196.53 L209.16,195.49 L210.9,194.48 L212.64,193.49 L214.38,192.53 L216.11,191.6 L217.85,190.7 L219.59,189.82 L221.33,188.96 L223.07,188.12 L224.8,187.31 L226.54,186.52 L228.28,185.74 L230.02,184.99 L231.75,184.26 L233.49,183.54 L235.23,182.84 L236.97,182.15 L238.71,181.49 L240.44,180.83 L242.18,180.2 L243.92,179.57 L245.66,178.96 L247.39,178.37 L249.13,177.78 L250.87,177.21 L252.61,176.66 L254.35,176.11 L256.08,175.58 L257.82,175.05 L259.56,174.54 L261.3,174.04 L263.03,173.54 L264.77,173.06 L266.51,172.59 L268.25,172.12 L269.99,171.67 L271.72,171.22 L273.46,170.78 L275.2,170.36 L276.94,169.93 L278.67,169.52 L280.41,169.11 L282.15,168.71 L283.89,168.32 L285.63,167.94 L287.36,167.56 L289.1,167.19 L290.84,166.82 L292.58,166.46 L294.31,166.11 L296.05,165.76 L297.79,165.42 L299.53,165.09 L301.27,164.76 L303,164.43 L304.74,164.12 L306.48,163.8 L308.22,163.49 L309.95,163.19 L311.69,162.89 L313.43,162.59 L315.17,162.3 L316.91,162.02 L318.64,161.74 L320.38,161.46 L322.12,161.19 L323.86,160.92 L325.59,160.65 L327.33,160.39 L329.07,160.13 L330.81,159.88 L332.55,159.63 L334.28,159.39 L336.02,159.14 L337.76,158.9 L339.5,158.67 L341.23,158.43 L342.97,158.2 L344.71,157.98 L346.45,157.75 L348.19,157.53 L349.92,157.32 L351.66,157.1 L353.4,156.89 L355.14,156.68 L356.88,156.47 L358.61,156.27 L360.35,156.07 L362.09,155.87 L363.83,155.68 L365.56,155.48 L367.3,155.29 L369.04,155.1 L370.78,154.92 L372.52,154.73 L374.25,154.55 L375.99,154.37 L377.73,154.19 L379.47,154.02 L381.2,153.84 L382.94,153.67 L384.68,153.5 L386.42,153.34 L388.16,153.17 L389.89,153.01 L391.63,152.85 L393.37,152.69 L395.11,152.53 L396.84,152.37 L398.58,152.22 L400.32,152.07 L402.06,151.92 L403.8,151.77 L405.53,151.62 L407.27,151.47 L409.01,151.33 L410.75,151.19 L412.48,151.05 L414.22,150.91 L415.96,150.77 L417.7,150.63 L419.44,150.5 L421.17,150.36 L422.91,150.23 L424.65,150.1 L426.39,149.97 L428.12,149.84 L429.86,149.72 L431.6,149.59" fill="none" stroke="#594d8a" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="184" cy="59" rx="13" ry="13" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M177.89,59 L190.11,59" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184,52.89 L184,65.11" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="332" cy="59" rx="13" ry="13" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M325.89,59 L338.11,59" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="206" y="65" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">2.0 μC</text>
+<text x="354" y="65" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">1.0 μC</text>
+<text x="225" y="257" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">At 0.30 m</text>
+<text x="225" y="285" font-size="19" font-weight="700" text-anchor="start" fill="#594d8a">U = −0.060 J</text>
+<path d="M215,248 L189.61,226.31" fill="none" stroke="#594d8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185.5,222.8 L189.54,231.93 L195.15,225.36Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="355" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="380" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Slow separation to infinity requires +0.060 J.</text>
+</g>
+</svg>

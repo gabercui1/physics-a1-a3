@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390" role="img" aria-labelledby="title desc">
+<title id="title">A coil resists changes in its own current</title>
+<desc id="desc">Two loops carry clockwise current, producing magnetic fields into the page. In the first loop the current increases and the induced emf acts anticlockwise. In the second the current decreases and the induced emf acts clockwise.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="390" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">A coil resists changes in its own current</text>
+<path d="M24,56 L50,56" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="62" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Current</text>
+<path d="M244,56 L270,56" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="278" y="62" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">Induced emf</text>
+<path d="M240,84 L240,303" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="119" y="102" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Current rises</text>
+<ellipse cx="119" cy="196" rx="77" ry="77" fill="none" stroke="#006c68" stroke-width="3"/>
+<path d="M51.01,159.85 L52.98,156.37 L55.13,152.99 L57.45,149.74 L59.93,146.6 L62.58,143.6 L65.38,140.74 L68.32,138.03 L71.4,135.48 L74.6,133.09 L77.93,130.87 L81.37,128.82 L84.91,126.96 L88.54,125.28 L92.25,123.79 L96.04,122.5 L99.89,121.41 L103.79,120.52 L107.73,119.83 L111.7,119.35 L115.69,119.07 L119.69,119 L123.69,119.14 L127.67,119.49 L131.63,120.04 L135.56,120.8 L139.44,121.76 L143.27,122.92 L147.03,124.28 L150.72,125.84 L154.32,127.58 L157.82,129.5 L161.23,131.61 L164.51,133.89 L167.68,136.34 L170.71,138.95 L173.6,141.71 L176.35,144.62 L178.94,147.66 L181.37,150.84 L183.63,154.14 L185.72,157.55 L187.62,161.07" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.34,164.68 L189.38,149.15 L177.25,154.94Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164.48,170.79 L163.11,168.46 L161.62,166.21 L160.02,164.04 L158.3,161.95 L156.48,159.96 L154.56,158.06 L152.54,156.27 L150.44,154.58 L148.24,153 L145.97,151.54 L143.63,150.2 L141.22,148.98 L138.75,147.89 L136.22,146.93 L133.65,146.11 L131.04,145.41 L128.4,144.86 L125.73,144.44 L123.05,144.16 L120.35,144.02 L117.65,144.02 L114.95,144.16 L112.27,144.44 L109.6,144.86 L106.96,145.41 L104.35,146.11 L101.78,146.93 L99.25,147.89 L96.78,148.98 L94.37,150.2 L92.03,151.54 L89.76,153 L87.56,154.58 L85.46,156.27 L83.44,158.06 L81.52,159.96 L79.7,161.95 L77.98,164.04 L76.38,166.21 L74.89,168.46" fill="none" stroke="#a6431e" stroke-width="3.2" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.52,170.79 L86.41,162.14 L74.83,155.32Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97,191 L107,201" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M97,201 L107,191" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131,191 L141,201" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131,201 L141,191" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114,220 L124,230" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114,230 L124,220" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="119" y="302" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Anticlockwise</text>
+<text x="360" y="102" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Current falls</text>
+<ellipse cx="360" cy="196" rx="77" ry="77" fill="none" stroke="#006c68" stroke-width="3"/>
+<path d="M292.01,159.85 L293.98,156.37 L296.13,152.99 L298.45,149.74 L300.93,146.6 L303.58,143.6 L306.38,140.74 L309.32,138.03 L312.4,135.48 L315.6,133.09 L318.93,130.87 L322.37,128.82 L325.91,126.96 L329.54,125.28 L333.25,123.79 L337.04,122.5 L340.89,121.41 L344.79,120.52 L348.73,119.83 L352.7,119.35 L356.69,119.07 L360.69,119 L364.69,119.14 L368.67,119.49 L372.63,120.04 L376.56,120.8 L380.44,121.76 L384.27,122.92 L388.03,124.28 L391.72,125.84 L395.32,127.58 L398.82,129.5 L402.23,131.61 L405.51,133.89 L408.68,136.34 L411.71,138.95 L414.6,141.71 L417.35,144.62 L419.94,147.66 L422.37,150.84 L424.63,154.14 L426.72,157.55 L428.62,161.07" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.34,164.68 L430.38,149.15 L418.25,154.94Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M314.52,170.79 L315.89,168.46 L317.38,166.21 L318.98,164.04 L320.7,161.95 L322.52,159.96 L324.44,158.06 L326.46,156.27 L328.56,154.58 L330.76,153 L333.03,151.54 L335.37,150.2 L337.78,148.98 L340.25,147.89 L342.78,146.93 L345.35,146.11 L347.96,145.41 L350.6,144.86 L353.27,144.44 L355.95,144.16 L358.65,144.02 L361.35,144.02 L364.05,144.16 L366.73,144.44 L369.4,144.86 L372.04,145.41 L374.65,146.11 L377.22,146.93 L379.75,147.89 L382.22,148.98 L384.63,150.2 L386.97,151.54 L389.24,153 L391.44,154.58 L393.54,156.27 L395.56,158.06 L397.48,159.96 L399.3,161.95 L401.02,164.04 L402.62,166.21 L404.11,168.46" fill="none" stroke="#a6431e" stroke-width="3.2" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M405.48,170.79 L404.17,155.32 L392.59,162.14Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338,191 L348,201" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338,201 L348,191" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,191 L382,201" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,201 L382,191" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355,220 L365,230" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355,230 L365,220" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="302" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Clockwise</text>
+<text x="240" y="331" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Crosses show the field into the page.</text>
+<rect x="12" y="344" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="369" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Steady current produces no self-induced emf.</text>
+</g>
+</svg>

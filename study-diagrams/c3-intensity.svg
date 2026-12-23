@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="392" viewBox="0 0 480 392" role="img" aria-labelledby="title desc">
+<title id="title">Interference of equal waves</title>
+<desc id="desc">An intensity curve has peaks of 12 watts per square metre at phase differences 0 and 2π, and reaches zero at π. Each wave alone gives 3 watts per square metre. The average over one phase cycle is 6 watts per square metre.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="392" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Interference of equal waves</text>
+<text x="18" y="61" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Intensity / W m⁻²</text>
+<path d="M55,281 L456.6,281" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M462,281 L453,276.68 L453,285.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,281 L55,90.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,85 L50.68,94 L59.32,94Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="287" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<path d="M55,239 L422,239" fill="none" stroke="#594d8a" stroke-width="1.9" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="245" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">3</text>
+<path d="M55,197 L422,197" fill="none" stroke="#a6431e" stroke-width="1.9" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="203" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">6</text>
+<path d="M55,155 L422,155" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="161" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">9</text>
+<path d="M55,113 L422,113" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="119" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">12</text>
+<text x="55" y="306" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">0</text>
+<text x="146.75" y="306" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">π/2</text>
+<path d="M146.75,113 L146.75,281" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.5" y="306" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">π</text>
+<path d="M238.5,113 L238.5,281" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330.25" y="306" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">3π/2</text>
+<path d="M330.25,113 L330.25,281" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="422" y="306" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">2π</text>
+<path d="M422,113 L422,281" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,113 L57.04,113.05 L59.08,113.2 L61.12,113.46 L63.16,113.82 L65.19,114.28 L67.23,114.84 L69.27,115.5 L71.31,116.25 L73.35,117.11 L75.39,118.07 L77.43,119.12 L79.47,120.26 L81.51,121.5 L83.54,122.83 L85.58,124.25 L87.62,125.76 L89.66,127.36 L91.7,129.04 L93.74,130.81 L95.78,132.65 L97.82,134.58 L99.86,136.58 L101.89,138.65 L103.93,140.79 L105.97,143.01 L108.01,145.28 L110.05,147.63 L112.09,150.03 L114.13,152.49 L116.17,155 L118.21,157.56 L120.24,160.18 L122.28,162.83 L124.32,165.53 L126.36,168.27 L128.4,171.04 L130.44,173.85 L132.48,176.68 L134.52,179.54 L136.56,182.41 L138.59,185.31 L140.63,188.22 L142.67,191.14 L144.71,194.07 L146.75,197 L148.79,199.93 L150.83,202.86 L152.87,205.78 L154.91,208.69 L156.94,211.59 L158.98,214.46 L161.02,217.32 L163.06,220.15 L165.1,222.96 L167.14,225.73 L169.18,228.47 L171.22,231.17 L173.26,233.82 L175.29,236.44 L177.33,239 L179.37,241.51 L181.41,243.97 L183.45,246.37 L185.49,248.72 L187.53,250.99 L189.57,253.21 L191.61,255.35 L193.64,257.42 L195.68,259.42 L197.72,261.35 L199.76,263.19 L201.8,264.96 L203.84,266.64 L205.88,268.24 L207.92,269.75 L209.96,271.17 L211.99,272.5 L214.03,273.74 L216.07,274.88 L218.11,275.93 L220.15,276.89 L222.19,277.75 L224.23,278.5 L226.27,279.16 L228.31,279.72 L230.34,280.18 L232.38,280.54 L234.42,280.8 L236.46,280.95 L238.5,281 L240.54,280.95 L242.58,280.8 L244.62,280.54 L246.66,280.18 L248.69,279.72 L250.73,279.16 L252.77,278.5 L254.81,277.75 L256.85,276.89 L258.89,275.93 L260.93,274.88 L262.97,273.74 L265.01,272.5 L267.04,271.17 L269.08,269.75 L271.12,268.24 L273.16,266.64 L275.2,264.96 L277.24,263.19 L279.28,261.35 L281.32,259.42 L283.36,257.42 L285.39,255.35 L287.43,253.21 L289.47,250.99 L291.51,248.72 L293.55,246.37 L295.59,243.97 L297.63,241.51 L299.67,239 L301.71,236.44 L303.74,233.82 L305.78,231.17 L307.82,228.47 L309.86,225.73 L311.9,222.96 L313.94,220.15 L315.98,217.32 L318.02,214.46 L320.06,211.59 L322.09,208.69 L324.13,205.78 L326.17,202.86 L328.21,199.93 L330.25,197 L332.29,194.07 L334.33,191.14 L336.37,188.22 L338.41,185.31 L340.44,182.41 L342.48,179.54 L344.52,176.68 L346.56,173.85 L348.6,171.04 L350.64,168.27 L352.68,165.53 L354.72,162.83 L356.76,160.18 L358.79,157.56 L360.83,155 L362.87,152.49 L364.91,150.03 L366.95,147.63 L368.99,145.28 L371.03,143.01 L373.07,140.79 L375.11,138.65 L377.14,136.58 L379.18,134.58 L381.22,132.65 L383.26,130.81 L385.3,129.04 L387.34,127.36 L389.38,125.76 L391.42,124.25 L393.46,122.83 L395.49,121.5 L397.53,120.26 L399.57,119.12 L401.61,118.07 L403.65,117.11 L405.69,116.25 L407.73,115.5 L409.77,114.84 L411.81,114.28 L413.84,113.82 L415.88,113.46 L417.92,113.2 L419.96,113.05 L422,113" fill="none" stroke="#006c68" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.5" y="203" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Mean = 6</text>
+<text x="238.5" y="203" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Mean = 6</text>
+<text x="238.5" y="245" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">One wave</text>
+<text x="238.5" y="245" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">One wave</text>
+<text x="238.5" y="139" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Two waves</text>
+<text x="238.5" y="139" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Two waves</text>
+<path d="M183,131 L99.8,131" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95,131 L103,134.84 L103,127.16Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="238.5" cy="281" rx="4.8" ry="4.8" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="239" y="333" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Phase difference / rad</text>
+<rect x="12" y="346" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="371" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">At a peak, 2A gives 4 × 3 = 12 W m⁻².</text>
+</g>
+</svg>

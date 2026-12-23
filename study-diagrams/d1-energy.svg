@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="398" viewBox="0 0 480 398" role="img" aria-labelledby="title desc">
+<title id="title">A less negative energy is an increase</title>
+<desc id="desc">Gravitational potential energy rises from −600 MJ at separation R to −200 MJ at separation 3R. The curve approaches zero from below as separation grows.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="398" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">A less negative energy is an increase</text>
+<text x="17" y="58" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Potential energy / MJ</text>
+<path d="M76,326 L76,78.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76,73 L71.68,82 L80.32,82Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76,105 L453.6,105" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M459,105 L450,100.68 L450,109.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="461" y="90" font-size="17" font-weight="400" text-anchor="end" fill="#172128">r / R</text>
+<text x="132" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<text x="188" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2</text>
+<text x="244" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3</text>
+<text x="300" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">4</text>
+<text x="356" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">5</text>
+<text x="412" y="92" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">6</text>
+<text x="64" y="111" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<path d="M132,105 L132,300.6" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76,300.6 L132,300.6" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="67" y="306.6" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">−600</text>
+<ellipse cx="132" cy="300.6" rx="4.5" ry="4.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M244,105 L244,170.2" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76,170.2 L244,170.2" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="67" y="176.2" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">−200</text>
+<ellipse cx="244" cy="170.2" rx="4.5" ry="4.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M132,300.6 L133.7,294.85 L135.39,289.43 L137.09,284.31 L138.78,279.47 L140.48,274.88 L142.17,270.53 L143.87,266.39 L145.56,262.46 L147.26,258.71 L148.96,255.14 L150.65,251.73 L152.35,248.47 L154.04,245.35 L155.74,242.37 L157.43,239.51 L159.13,236.77 L160.82,234.13 L162.52,231.6 L164.22,229.17 L165.91,226.83 L167.61,224.57 L169.3,222.4 L171,220.3 L172.69,218.28 L174.39,216.33 L176.08,214.44 L177.78,212.62 L179.48,210.86 L181.17,209.15 L182.87,207.5 L184.56,205.9 L186.26,204.35 L187.95,202.84 L189.65,201.38 L191.34,199.96 L193.04,198.59 L194.74,197.25 L196.43,195.95 L198.13,194.69 L199.82,193.46 L201.52,192.27 L203.21,191.1 L204.91,189.97 L206.6,188.87 L208.3,187.79 L210,186.75 L211.69,185.72 L213.39,184.73 L215.08,183.76 L216.78,182.81 L218.47,181.88 L220.17,180.98 L221.86,180.09 L223.56,179.23 L225.26,178.39 L226.95,177.56 L228.65,176.76 L230.34,175.97 L232.04,175.2 L233.73,174.44 L235.43,173.71 L237.12,172.98 L238.82,172.27 L240.52,171.58 L242.21,170.9 L243.91,170.24 L245.6,169.58 L247.3,168.94 L248.99,168.32 L250.69,167.7 L252.38,167.1 L254.08,166.51 L255.78,165.93 L257.47,165.36 L259.17,164.8 L260.86,164.25 L262.56,163.71 L264.25,163.19 L265.95,162.67 L267.64,162.16 L269.34,161.65 L271.04,161.16 L272.73,160.68 L274.43,160.2 L276.12,159.73 L277.82,159.27 L279.51,158.82 L281.21,158.38 L282.9,157.94 L284.6,157.51 L286.3,157.09 L287.99,156.67 L289.69,156.26 L291.38,155.86 L293.08,155.46 L294.77,155.07 L296.47,154.68 L298.16,154.3 L299.86,153.93 L301.56,153.56 L303.25,153.2 L304.95,152.84 L306.64,152.49 L308.34,152.15 L310.03,151.8 L311.73,151.47 L313.42,151.14 L315.12,150.81 L316.82,150.49 L318.51,150.17 L320.21,149.85 L321.9,149.54 L323.6,149.24 L325.29,148.94 L326.99,148.64 L328.68,148.35 L330.38,148.06 L332.08,147.77 L333.77,147.49 L335.47,147.22 L337.16,146.94 L338.86,146.67 L340.55,146.4 L342.25,146.14 L343.94,145.88 L345.64,145.62 L347.34,145.37 L349.03,145.12 L350.73,144.87 L352.42,144.63 L354.12,144.38 L355.81,144.15 L357.51,143.91 L359.2,143.68 L360.9,143.45 L362.6,143.22 L364.29,142.99 L365.99,142.77 L367.68,142.55 L369.38,142.34 L371.07,142.12 L372.77,141.91 L374.46,141.7 L376.16,141.49 L377.86,141.29 L379.55,141.08 L381.25,140.88 L382.94,140.69 L384.64,140.49 L386.33,140.3 L388.03,140.1 L389.72,139.91 L391.42,139.73 L393.12,139.54 L394.81,139.36 L396.51,139.18 L398.2,139 L399.9,138.82 L401.59,138.64 L403.29,138.47 L404.98,138.3 L406.68,138.12 L408.38,137.96 L410.07,137.79 L411.77,137.62 L413.46,137.46 L415.16,137.3 L416.85,137.14 L418.55,136.98 L420.24,136.82 L421.94,136.66 L423.64,136.51 L425.33,136.36 L427.03,136.2 L428.72,136.05 L430.42,135.91 L432.11,135.76 L433.81,135.61 L435.5,135.47 L437.2,135.33" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132,300.6 L244,300.6" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244,300.6 L244,177" fill="none" stroke="#a6431e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244,169.2 L237.76,182.2 L250.24,182.2Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="262" y="229" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">+400 MJ</text>
+<text x="262" y="258" font-size="17" font-weight="400" text-anchor="start" fill="#a6431e">Energy gained</text>
+<rect x="12" y="352" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="377" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">U = −GMm / r   ·   U goes to zero as r grows.</text>
+</g>
+</svg>

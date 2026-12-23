@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="374" viewBox="0 0 480 374" role="img" aria-labelledby="title desc">
+<title id="title">Take moments about the left support</title>
+<desc id="desc">A uniform 4 m beam is supported at both ends. Its 120 N weight acts 2 m from the left support. A 60 N load is 3 m from that support. The upward reactions are 75 N on the left and 105 N on the right.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="374" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Take moments about the left support</text>
+<rect x="45" y="168" width="388" height="16" fill="#f1f5f6" stroke="#172128" stroke-width="1.8" rx="2"/>
+<path d="M55,168 L55,175" fill="none" stroke="#172128" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,186 L55,279" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="305" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0 m</text>
+<path d="M147,168 L147,175" fill="none" stroke="#172128" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147,186 L147,279" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="147" y="305" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1 m</text>
+<path d="M239,168 L239,175" fill="none" stroke="#172128" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,186 L239,279" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="239" y="305" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2 m</text>
+<path d="M331,168 L331,175" fill="none" stroke="#172128" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331,186 L331,279" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="331" y="305" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3 m</text>
+<path d="M423,168 L423,175" fill="none" stroke="#172128" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,186 L423,279" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="423" y="305" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">4 m</text>
+<path d="M55,176 L55,133.55" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,125.75 L48.76,138.75 L61.24,138.75Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="55" cy="176" rx="3.4" ry="3.4" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="55" y="114.75" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">75 N</text>
+<text x="55" y="114.75" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">75 N</text>
+<path d="M239,176 L239,248.6" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,256.4 L245.24,243.4 L232.76,243.4Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="239" cy="176" rx="3.4" ry="3.4" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="239" y="280.4" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">120 N</text>
+<text x="239" y="280.4" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">120 N</text>
+<path d="M331,176 L331,208.4" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331,216.2 L337.24,203.2 L324.76,203.2Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="331" cy="176" rx="3.4" ry="3.4" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="331" y="240.2" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">60 N</text>
+<text x="331" y="240.2" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">60 N</text>
+<path d="M423,176 L423,113.45" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,105.65 L416.76,118.65 L429.24,118.65Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="423" cy="176" rx="3.4" ry="3.4" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="423" y="94.65" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">105 N</text>
+<text x="423" y="94.65" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">105 N</text>
+<path d="M55,185 L72,206 L38,206Z" fill="#f1f5f6" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32,207 L78,207" fill="none" stroke="#172128" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,185 L440,206 L406,206Z" fill="#f1f5f6" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400,207 L446,207" fill="none" stroke="#172128" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="244" font-size="17" font-weight="700" text-anchor="start" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Pivot</text>
+<text x="35" y="244" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Pivot</text>
+<text x="239" y="126" font-size="17" font-weight="400" text-anchor="middle" fill="#a6431e">Beam weight</text>
+<path d="M239,134 L239,165" fill="none" stroke="#a6431e" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="331" y="157" font-size="17" font-weight="400" text-anchor="middle" fill="#a6431e">Load</text>
+<rect x="12" y="328" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="353" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">105 × 4 = (120 × 2) + (60 × 3)   in N m</text>
+</g>
+</svg>

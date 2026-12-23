@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="363" viewBox="0 0 480 363" role="img" aria-labelledby="title desc">
+<title id="title">Which angle goes into BA cos θ?</title>
+<desc id="desc">An edge-on coil slopes down to the right. Its normal makes a 60 degree angle with a field pointing right. The plane makes a 30 degree angle with that field.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="363" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Which angle goes into BA cos θ?</text>
+<path d="M31,89 L440,89" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,89 L436,84.2 L436,93.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,140 L440,140" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,140 L436,135.2 L436,144.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,192 L440,192" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,192 L436,187.2 L436,196.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,244 L440,244" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,244 L436,239.2 L436,248.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,295 L440,295" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,295 L436,290.2 L436,299.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415" y="74" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Field B</text>
+<path d="M88.63,115 L355.37,269" fill="none" stroke="#172128" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222,192 L295.1,65.39" fill="none" stroke="#a6431e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M299,58.63 L287.1,66.77 L297.9,73.01Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="309" y="63" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Normal</text>
+<text x="309" y="63" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Normal</text>
+<text x="24" y="99" font-size="18" font-weight="700" text-anchor="start" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Coil</text>
+<text x="24" y="99" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Coil</text>
+<path d="M64,97 L88,97 L98,117" fill="none" stroke="#172128" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.5,135.71 L257.4,137.49 L260.21,139.41 L262.91,141.49 L265.49,143.7 L267.96,146.04 L270.3,148.51 L272.51,151.09 L274.59,153.79 L276.51,156.6 L278.29,159.5 L279.92,162.49 L281.38,165.56 L282.68,168.71 L283.82,171.91 L284.79,175.18 L285.58,178.49 L286.2,181.83 L286.64,185.21 L286.91,188.6 L287,192" fill="none" stroke="#a6431e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="307" y="149" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">60°</text>
+<text x="307" y="149" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e">60°</text>
+<path d="M326,192 L325.9,196.54 L325.6,201.06 L325.11,205.57 L324.42,210.06 L323.53,214.51 L322.46,218.92 L321.19,223.27 L319.73,227.57 L318.08,231.8 L316.26,235.95 L314.25,240.02 L312.07,244" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="350" y="229" font-size="17" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">30°</text>
+<text x="350" y="229" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">30°</text>
+<path d="M230,178.14 L216.14,170.14 L208.14,184" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="317" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="342" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Φ = BA cos 60° = ½BA</text>
+</g>
+</svg>

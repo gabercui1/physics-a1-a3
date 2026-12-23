@@ -1,15 +1,28 @@
-# IB Physics HL: A.1–A.3 study course
+# IB Physics SL and HL revision
 
-Open the course at https://gabercui1.github.io/physics-a1-a3/ . No account or password is needed.
+[Study the course](https://gabercui1.github.io/physics-a1-a3/) · [Paper 1 by topic](https://gabercui1.github.io/physics-a1-a3/past-papers/#paper-1/topics) · [Paper 2 by topic](https://gabercui1.github.io/physics-a1-a3/past-papers/#paper-2/topics) · [Formula guide](https://gabercui1.github.io/physics-a1-a3/formulas/)
 
-The course follows the supplied teacher checklists for A.1 Kinematics, A.2 Forces and momentum, and A.3 Work, energy and power. It includes explanations, examples, embedded video segments, practice, and progress saved in the visitor's own browser.
+The course covers 24 syllabus topics across themes A–E and a separate unit on measurements, mathematics and investigations. The 308 lessons include worked examples, diagrams, 631 practice checks and links to class materials. A further 85 questions connect the slide decks to their teaching objectives. Progress, selected answers, Paper 2 working and bookmarks are stored in the current browser.
 
-Past papers opens a choice of Paper 1 or Paper 2. The reader shows one original-layout PDF question at a time, followed by a worked solution that opens only when selected. The IB-only bank contains 142 Paper 1 and 21 Paper 2 questions from the 37 distinct complete exam papers supplied for this project. Whole mixed-topic questions are excluded. TrIBe Physics packs remain separate.
+## Choosing questions
 
-Worked solutions were independently prepared for this study group; they are not official IB markschemes. Source references and original question numbers are retained alongside the new sequential bank numbers. A few ambiguous questions or approximate graph readings are explained in the relevant solutions.
+Choose a paper and then a topic. Use **By lesson** to focus on a specific skill. Where a paper has no direct match, the lesson link opens the corresponding explanation and exercises. The [single-slit diffraction set](https://gabercui1.github.io/physics-a1-a3/past-papers/#topic-C3/paper-1/skill/C3-10) is an example. Original exam sessions, levels, numbers and diagrams appear with the questions.
+
+- Paper 1 has 501 multiple-choice questions, including 186 from Paper 1A.
+- Paper 2 has 199 structured questions or selections of related parts.
+- The bank draws on 36 exam files. A selection counts once in its main topic even when several lessons use it. Different parts of a longer question can be studied separately.
+- This collection has no standalone Paper 1B exam file. Classroom packs, older Paper 3 practice and supplementary tutorials are identified separately.
+
+Worked solutions and guidance were prepared independently for study. They are not official IB markschemes. The notes identify ambiguous questions and approximate graph readings where relevant.
+
+## Course sources
+
+The lessons follow the supplied class checklists and course materials. A.5, B.4 and E.2 are marked as guide and coursebook supplements. E.3 follows earlier class notes and the guide. A.4 and C.4 use the class practice packs together with the guide. Additional material is identified within lessons.
+
+The study pages are open. Sign in to the school Moodle to access the linked originals. A downloaded class recording and optional local captions can be selected in the corresponding player. These files stay in the browser tab.
 
 ## Credits and permitted use
 
 IB examination material belongs to its respective copyright owners. TrIBe Physics recordings and packs belong to their creators. They are included for the study group with permission reported by the account owner. This repository does not grant a further licence to redistribute those materials. Supplementary YouTube tutorials play through their creators' embedded players. This is an independent study resource and is not endorsed by the IB.
 
-PDF rendering uses Mozilla PDF.js; video streaming uses hls.js. Their licences are included with the site. The original-quality TrIBe recordings are divided into streaming segments to support direct seeking.
+PDF rendering uses Mozilla PDF.js. Streaming uses hls.js. Their licences are included with the site.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="448" viewBox="0 0 480 448" role="img" aria-labelledby="title desc">
+<title id="title">Energy transfers in a power station</title>
+<desc id="desc">Inside shielding, fuel releases heat. A moderator slows neutrons and control rods absorb neutrons. Coolant carries energy to a heat exchanger. Steam spins a turbine coupled to an electrical generator.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="448" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Energy transfers in a power station</text>
+<rect x="24" y="61" width="432" height="173" fill="#f1f5f6" stroke="#475b63" stroke-width="7" rx="7"/>
+<text x="42" y="90" font-size="17" font-weight="700" text-anchor="start" fill="#475b63">Shielding</text>
+<rect x="54" y="118" width="123" height="96" fill="#dff3f0" stroke="#006c68" stroke-width="1.5" rx="3"/>
+<rect x="69" y="136" width="14" height="64" fill="#a6431e" stroke="none" stroke-width="0" rx="2"/>
+<rect x="106" y="136" width="14" height="64" fill="#a6431e" stroke="none" stroke-width="0" rx="2"/>
+<rect x="143" y="136" width="14" height="64" fill="#a6431e" stroke="none" stroke-width="0" rx="2"/>
+<rect x="88" y="98" width="12" height="80" fill="#172128" stroke="none" stroke-width="0" rx="2"/>
+<rect x="126" y="98" width="12" height="80" fill="#172128" stroke="none" stroke-width="0" rx="2"/>
+<text x="208" y="97" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Control rods</text>
+<text x="208" y="118" font-size="16" font-weight="400" text-anchor="start" fill="#475b63">Absorb neutrons</text>
+<path d="M140,104 L196,104" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="147" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Moderator</text>
+<text x="208" y="168" font-size="16" font-weight="400" text-anchor="start" fill="#475b63">Slows neutrons</text>
+<path d="M166,148 L196,148" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="208" y="197" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">Fuel</text>
+<text x="208" y="217" font-size="16" font-weight="400" text-anchor="start" fill="#475b63">Releases heat</text>
+<path d="M154,192 L196,192" fill="none" stroke="#a6431e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,238 L82,274" fill="none" stroke="#a6431e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,280 L86.8,270 L77.2,270Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M119,281 L119,245" fill="none" stroke="#006c68" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M119,239 L114.2,249 L123.8,249Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143" y="265" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Coolant loop</text>
+<rect x="19" y="286" width="165" height="64" fill="#faeade" stroke="#a6431e" stroke-width="1.8" rx="4"/>
+<text x="101" y="311" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Heat</text>
+<text x="101" y="333" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">exchanger</text>
+<path d="M188,318 L292,318" fill="none" stroke="#a6431e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298,318 L288,313.2 L288,322.8Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="241" y="308" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Steam</text>
+<rect x="302" y="286" width="157" height="64" fill="#f1f5f6" stroke="#172128" stroke-width="1.8" rx="4"/>
+<text x="380" y="311" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Turbine and</text>
+<text x="380" y="333" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">generator</text>
+<path d="M380,353 L380,377.4" fill="none" stroke="#006c68" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380,384 L385.28,373 L374.72,373Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="414" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Electricity</text>
+<text x="24" y="385" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Steam condenses</text>
+<text x="24" y="407" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">and water returns.</text>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="393" viewBox="0 0 480 393" role="img" aria-labelledby="title desc">
+<title id="title">Moving along an equipotential</title>
+<desc id="desc">Concentric equipotential circles surround a spherical body. Moving between points A and B along one circle changes no potential. A radial path from A to C reaches a higher potential further out.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="393" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Moving along an equipotential</text>
+<ellipse cx="178" cy="190" rx="47" ry="47" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="5 4"/>
+<ellipse cx="178" cy="190" rx="63" ry="63" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="5 4"/>
+<ellipse cx="178" cy="190" rx="94" ry="94" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="5 4"/>
+<ellipse cx="178" cy="190" rx="144" ry="144" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="5 4"/>
+<path d="M325,190 L219.8,190" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215,190 L223,193.84 L223,186.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M281.94,293.94 L207.56,219.56" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204.16,216.16 L207.1,224.54 L212.54,219.1Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,337 L178,231.8" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,227 L174.16,235 L181.84,235Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.06,293.94 L148.44,219.56" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M151.84,216.16 L143.46,219.1 L148.9,224.54Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31,190 L136.2,190" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141,190 L133,186.16 L133,193.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.06,86.06 L148.44,160.44" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M151.84,163.84 L148.9,155.46 L143.46,160.9Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,43 L178,148.2" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,153 L181.84,145 L174.16,145Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M281.94,86.06 L207.56,160.44" fill="none" stroke="#475b63" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204.16,163.84 L212.54,160.9 L207.1,155.46Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="178" cy="190" rx="32" ry="32" fill="#dff3f0" stroke="#006c68" stroke-width="2.1"/>
+<text x="178" y="197" font-size="20" font-weight="700" text-anchor="middle" fill="#006c68">M</text>
+<path d="M272,190 L271.87,185.08 L271.49,180.17 L270.84,175.3 L269.95,170.46 L268.8,165.67 L267.4,160.95 L265.76,156.31 L263.87,151.77 L261.75,147.32 L259.41,143 L256.84,138.8 L254.05,134.75 L251.05,130.84 L247.86,127.1 L244.47,123.53 L240.9,120.14 L237.16,116.95 L233.25,113.95 L229.2,111.16 L225,108.59 L220.68,106.25 L216.23,104.13 L211.69,102.24 L207.05,100.6 L202.33,99.2 L197.54,98.05 L192.7,97.16 L187.83,96.51 L182.92,96.13" fill="none" stroke="#006c68" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178,96 L189.85,102.07 L190.15,90.56Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272,190 L315.4,190" fill="none" stroke="#a6431e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322,190 L311,184.72 L311,195.28Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="272" cy="190" rx="5" ry="5" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="259" y="214" font-size="19" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">A</text>
+<text x="259" y="214" font-size="19" font-weight="700" text-anchor="middle" fill="#172128">A</text>
+<ellipse cx="178" cy="96" rx="5" ry="5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="192" y="88" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">B</text>
+<text x="192" y="88" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">B</text>
+<ellipse cx="322" cy="190" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="340" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">C</text>
+<text x="340" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e">C</text>
+<text x="367" y="115" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">A to B</text>
+<text x="367" y="141" font-size="17" font-weight="400" text-anchor="start" fill="#006c68">ΔV = 0</text>
+<text x="367" y="241" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">A to C</text>
+<text x="367" y="267" font-size="17" font-weight="400" text-anchor="start" fill="#a6431e">ΔV &gt; 0</text>
+<rect x="12" y="347" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="372" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">External work at constant speed = mΔV</text>
+</g>
+</svg>

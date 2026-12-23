@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="350" viewBox="0 0 480 350" role="img" aria-labelledby="title desc">
+<title id="title">Crossing into shallow water</title>
+<desc id="desc">Parallel crest lines travel straight from deeper to shallower water. Their spacing decreases from 8 cm to 5 cm as the wave speed falls from 0.40 to 0.25 metres per second. Both sides oscillate at 5 hertz.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="350" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Crossing into shallow water</text>
+<rect x="22" y="91" width="218" height="133" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<rect x="240" y="91" width="218" height="133" fill="#f1f5f6" stroke="none" stroke-width="1" rx="0"/>
+<text x="131" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Deep water</text>
+<text x="349" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Shallow water</text>
+<path d="M224,93 L224,222" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164,93 L164,222" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,93 L104,222" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44,93 L44,222" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M267.5,93 L267.5,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305,93 L305,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342.5,93 L342.5,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380,93 L380,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M417.5,93 L417.5,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M455,93 L455,222" fill="none" stroke="#594d8a" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,81 L240,233" fill="none" stroke="#475b63" stroke-width="2" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.8,161 L99.2,161" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,161 L96,157.16 L96,164.84Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44,161 L52,164.84 L52,157.16Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#172128" stroke="#dff3f0" stroke-width="5" stroke-linejoin="round">8 cm</text>
+<text x="74" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">8 cm</text>
+<path d="M309.8,161 L337.7,161" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342.5,161 L334.5,157.16 L334.5,164.84Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305,161 L313,164.84 L313,157.16Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="323.75" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#172128" stroke="#f1f5f6" stroke-width="5" stroke-linejoin="round">5 cm</text>
+<text x="323.75" y="146" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">5 cm</text>
+<path d="M67,245 L188.4,245" fill="none" stroke="#006c68" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195,245 L184,239.72 L184,250.28Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="131" y="276" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">0.40 m s⁻¹</text>
+<path d="M309,245 L382.4,245" fill="none" stroke="#594d8a" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389,245 L378,239.72 L378,250.28Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="349" y="276" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">0.25 m s⁻¹</text>
+<rect x="12" y="304" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="329" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">λ = v/f   ·   f stays at 5.0 Hz on both sides.</text>
+</g>
+</svg>

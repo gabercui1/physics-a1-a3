@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="391" viewBox="0 0 480 391" role="img" aria-labelledby="title desc">
+<title id="title">Energy across the oscillation</title>
+<desc id="desc">Two parabolas show kinetic and potential energy against displacement. Kinetic energy peaks at x = 0 and is zero at ±A. Potential energy rises to the total at both ends. Their sum is constant.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="391" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Energy across the oscillation</text>
+<path d="M23,56 L49,56" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="62" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Kinetic</text>
+<path d="M172,56 L198,56" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="206" y="62" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">Potential</text>
+<path d="M346,56 L372,56" fill="none" stroke="#172128" stroke-width="3.3" stroke-dasharray="3 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380" y="62" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Total</text>
+<path d="M61,296 L454.6,296" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460,296 L451,291.68 L451,300.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,296 L61,113.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61,108 L56.68,117 L65.32,117Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="463" y="285" font-size="18" font-weight="700" text-anchor="end" fill="#172128">x</text>
+<text x="16" y="100" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Fraction of total energy</text>
+<path d="M61,251.75 L435,251.75" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="257.75" font-size="18" font-weight="400" text-anchor="end" fill="#172128">¼</text>
+<path d="M61,207.5 L435,207.5" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="213.5" font-size="18" font-weight="400" text-anchor="end" fill="#172128">½</text>
+<path d="M61,163.25 L435,163.25" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="169.25" font-size="18" font-weight="400" text-anchor="end" fill="#172128">¾</text>
+<path d="M61,119 L435,119" fill="none" stroke="#172128" stroke-width="2.2" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="125" font-size="18" font-weight="400" text-anchor="end" fill="#172128">1</text>
+<text x="61" y="320" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">−A</text>
+<path d="M248,119 L248,296" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="248" y="320" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">0</text>
+<path d="M341.5,119 L341.5,296" fill="none" stroke="#a6431e" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341.5" y="320" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">A/2</text>
+<path d="M435,119 L435,296" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="435" y="320" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">A</text>
+<path d="M61,296 L63.92,290.51 L66.84,285.11 L69.77,279.8 L72.69,274.57 L75.61,269.42 L78.53,264.37 L81.45,259.4 L84.38,254.52 L87.3,249.72 L90.22,245.01 L93.14,240.39 L96.06,235.85 L98.98,231.4 L101.91,227.03 L104.83,222.75 L107.75,218.56 L110.67,214.46 L113.59,210.44 L116.52,206.51 L119.44,202.66 L122.36,198.9 L125.28,195.23 L128.2,191.64 L131.12,188.14 L134.05,184.73 L136.97,181.4 L139.89,178.16 L142.81,175 L145.73,171.94 L148.66,168.95 L151.58,166.06 L154.5,163.25 L157.42,160.53 L160.34,157.89 L163.27,155.34 L166.19,152.88 L169.11,150.5 L172.03,148.21 L174.95,146.01 L177.88,143.89 L180.8,141.86 L183.72,139.92 L186.64,138.06 L189.56,136.29 L192.48,134.6 L195.41,133 L198.33,131.49 L201.25,130.06 L204.17,128.72 L207.09,127.47 L210.02,126.3 L212.94,125.22 L215.86,124.23 L218.78,123.32 L221.7,122.5 L224.62,121.77 L227.55,121.12 L230.47,120.56 L233.39,120.08 L236.31,119.69 L239.23,119.39 L242.16,119.17 L245.08,119.04 L248,119 L250.92,119.04 L253.84,119.17 L256.77,119.39 L259.69,119.69 L262.61,120.08 L265.53,120.56 L268.45,121.12 L271.38,121.77 L274.3,122.5 L277.22,123.32 L280.14,124.23 L283.06,125.22 L285.98,126.3 L288.91,127.47 L291.83,128.72 L294.75,130.06 L297.67,131.49 L300.59,133 L303.52,134.6 L306.44,136.29 L309.36,138.06 L312.28,139.92 L315.2,141.86 L318.12,143.89 L321.05,146.01 L323.97,148.21 L326.89,150.5 L329.81,152.88 L332.73,155.34 L335.66,157.89 L338.58,160.53 L341.5,163.25 L344.42,166.06 L347.34,168.95 L350.27,171.94 L353.19,175 L356.11,178.16 L359.03,181.4 L361.95,184.73 L364.88,188.14 L367.8,191.64 L370.72,195.23 L373.64,198.9 L376.56,202.66 L379.48,206.51 L382.41,210.44 L385.33,214.46 L388.25,218.56 L391.17,222.75 L394.09,227.03 L397.02,231.4 L399.94,235.85 L402.86,240.39 L405.78,245.01 L408.7,249.72 L411.62,254.52 L414.55,259.4 L417.47,264.37 L420.39,269.42 L423.31,274.57 L426.23,279.8 L429.16,285.11 L432.08,290.51 L435,296" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="341.5" cy="163.25" rx="5" ry="5" fill="#006c68" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M61,119 L63.92,124.49 L66.84,129.89 L69.77,135.2 L72.69,140.43 L75.61,145.58 L78.53,150.63 L81.45,155.6 L84.38,160.48 L87.3,165.28 L90.22,169.99 L93.14,174.61 L96.06,179.15 L98.98,183.6 L101.91,187.97 L104.83,192.25 L107.75,196.44 L110.67,200.54 L113.59,204.56 L116.52,208.49 L119.44,212.34 L122.36,216.1 L125.28,219.77 L128.2,223.36 L131.12,226.86 L134.05,230.27 L136.97,233.6 L139.89,236.84 L142.81,240 L145.73,243.06 L148.66,246.05 L151.58,248.94 L154.5,251.75 L157.42,254.47 L160.34,257.11 L163.27,259.66 L166.19,262.12 L169.11,264.5 L172.03,266.79 L174.95,268.99 L177.88,271.11 L180.8,273.14 L183.72,275.08 L186.64,276.94 L189.56,278.71 L192.48,280.4 L195.41,282 L198.33,283.51 L201.25,284.94 L204.17,286.28 L207.09,287.53 L210.02,288.7 L212.94,289.78 L215.86,290.77 L218.78,291.68 L221.7,292.5 L224.62,293.23 L227.55,293.88 L230.47,294.44 L233.39,294.92 L236.31,295.31 L239.23,295.61 L242.16,295.83 L245.08,295.96 L248,296 L250.92,295.96 L253.84,295.83 L256.77,295.61 L259.69,295.31 L262.61,294.92 L265.53,294.44 L268.45,293.88 L271.38,293.23 L274.3,292.5 L277.22,291.68 L280.14,290.77 L283.06,289.78 L285.98,288.7 L288.91,287.53 L291.83,286.28 L294.75,284.94 L297.67,283.51 L300.59,282 L303.52,280.4 L306.44,278.71 L309.36,276.94 L312.28,275.08 L315.2,273.14 L318.12,271.11 L321.05,268.99 L323.97,266.79 L326.89,264.5 L329.81,262.12 L332.73,259.66 L335.66,257.11 L338.58,254.47 L341.5,251.75 L344.42,248.94 L347.34,246.05 L350.27,243.06 L353.19,240 L356.11,236.84 L359.03,233.6 L361.95,230.27 L364.88,226.86 L367.8,223.36 L370.72,219.77 L373.64,216.1 L376.56,212.34 L379.48,208.49 L382.41,204.56 L385.33,200.54 L388.25,196.44 L391.17,192.25 L394.09,187.97 L397.02,183.6 L399.94,179.15 L402.86,174.61 L405.78,169.99 L408.7,165.28 L411.62,160.48 L414.55,155.6 L417.47,150.63 L420.39,145.58 L423.31,140.43 L426.23,135.2 L429.16,129.89 L432.08,124.49 L435,119" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="341.5" cy="251.75" rx="5" ry="5" fill="#a6431e" stroke="#ffffff" stroke-width="1.3"/>
+<rect x="12" y="345" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="370" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">At x = A/2,  ¾ is kinetic and ¼ is potential.</text>
+</g>
+</svg>

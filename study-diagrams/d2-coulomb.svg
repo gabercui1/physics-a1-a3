@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="365" viewBox="0 0 480 365" role="img" aria-labelledby="title desc">
+<title id="title">How a material changes the force</title>
+<desc id="desc">Two charges of +2 and −3 microcoulombs are 0.30 m apart. Their attraction is 0.60 N in a vacuum. In a uniform material of relative permittivity 2 the force arrows have half the length, representing 0.30 N.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="365" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">How a material changes the force</text>
+<text x="240" y="77" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Vacuum</text>
+<ellipse cx="72" cy="128" rx="16" ry="16" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M64.48,128 L79.52,128" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72,120.48 L72,135.52" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="101" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">+2.0 μC</text>
+<path d="M92,128 L194.4,128" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M201,128 L190,122.72 L190,133.28Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="408" cy="128" rx="16" ry="16" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M400.48,128 L415.52,128" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="408" y="101" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">−3.0 μC</text>
+<path d="M388,128 L285.6,128" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279,128 L290,133.28 L290,122.72Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="134" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">0.60 N</text>
+<path d="M77.4,162 L402.6,162" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M408,162 L399,157.68 L399,166.32Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72,162 L81,166.32 L81,157.68Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="168" font-size="17" font-weight="700" text-anchor="middle" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">0.30 m</text>
+<text x="240" y="168" font-size="17" font-weight="700" text-anchor="middle" fill="#475b63">0.30 m</text>
+<rect x="16" y="184" width="448" height="117" fill="#eeeaf7" stroke="none" stroke-width="0" rx="6"/>
+<text x="240" y="206" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Material with εᵣ = 2.0</text>
+<ellipse cx="72" cy="257" rx="16" ry="16" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M64.48,257 L79.52,257" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72,249.48 L72,264.52" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="230" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">+2.0 μC</text>
+<path d="M92,257 L139.9,257" fill="none" stroke="#594d8a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146.5,257 L135.5,251.72 L135.5,262.28Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="408" cy="257" rx="16" ry="16" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M400.48,257 L415.52,257" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="408" y="230" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">−3.0 μC</text>
+<path d="M388,257 L340.1,257" fill="none" stroke="#594d8a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M333.5,257 L344.5,262.28 L344.5,251.72Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="263" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">0.30 N</text>
+<rect x="12" y="319" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="344" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Same charges and distance   ·   F = F₀ / εᵣ</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="383" viewBox="0 0 480 383" role="img" aria-labelledby="title desc">
+<title id="title">Between unlike charges, the fields add</title>
+<desc id="desc">A point P lies between a positive charge on the left and a negative charge on the right. Both electric field vectors at P point right. Their magnitudes are 300 and 500 newtons per coulomb.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="383" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Between unlike charges, the fields add</text>
+<ellipse cx="52" cy="80" rx="20" ry="20" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M42.6,80 L61.4,80" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52,70.6 L52,89.4" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="425" cy="80" rx="20" ry="20" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M415.6,80 L434.4,80" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73,80 L402,80" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="239" cy="80" rx="5" ry="5" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="239" y="68" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">P</text>
+<text x="240" y="128" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Electric field at P / N C⁻¹</text>
+<text x="20" y="180" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">From +</text>
+<ellipse cx="119" cy="174" rx="3.8" ry="3.8" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M119,174 L216.2,174" fill="none" stroke="#a6431e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224,174 L211,167.76 L211,180.24Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="235" y="180" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">300</text>
+<text x="20" y="238" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">From −</text>
+<ellipse cx="119" cy="232" rx="3.8" ry="3.8" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M119,232 L286.2,232" fill="none" stroke="#594d8a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294,232 L281,225.76 L281,238.24Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305" y="238" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">500</text>
+<text x="20" y="296" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Net field</text>
+<ellipse cx="119" cy="290" rx="3.8" ry="3.8" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M119,290 L391.2,290" fill="none" stroke="#006c68" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399,290 L386,283.76 L386,296.24Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="410" y="296" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">800</text>
+<rect x="12" y="337" width="456" height="37" fill="#dff3f0" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="362" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Resultant field = 800 N C⁻¹ to the right</text>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="title desc">
+<title id="title">Rolling without slipping</title>
+<desc id="desc">A wheel rolls to the right. Relative to the ground, the top point moves at twice the centre speed, the centre moves at speed v, and the bottom point is instantaneously stationary.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="380" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Rolling without slipping</text>
+<path d="M34,294 L445,294" fill="none" stroke="#172128" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40,297 L32,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54,297 L46,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68,297 L60,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82,297 L74,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96,297 L88,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110,297 L102,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124,297 L116,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M138,297 L130,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152,297 L144,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166,297 L158,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180,297 L172,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194,297 L186,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208,297 L200,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M222,297 L214,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236,297 L228,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250,297 L242,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M264,297 L256,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278,297 L270,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M292,297 L284,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M306,297 L298,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320,297 L312,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334,297 L326,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M348,297 L340,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362,297 L354,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M376,297 L368,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390,297 L382,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M404,297 L396,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M418,297 L410,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432,297 L424,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446,297 L438,306" fill="none" stroke="#94a8ae" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="165" cy="184" rx="110" ry="110" fill="#f1f5f6" stroke="#172128" stroke-width="2.8"/>
+<path d="M165,184 L270,184" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L217.5,274.93" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L112.5,274.93" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L60,184" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L112.5,93.07" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L217.5,93.07" fill="none" stroke="#d5e0e4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165,184 L80.74,113.29" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="170" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">R</text>
+<path d="M121.34,147.36 L123.31,145.13 L125.4,143 L127.6,140.98 L129.91,139.08 L132.31,137.31 L134.79,135.66 L137.37,134.15 L140.01,132.77 L142.73,131.53 L145.5,130.44 L148.33,129.49 L151.21,128.69 L154.12,128.05 L157.07,127.55 L160.03,127.22 L163.01,127.03 L165.99,127.01 L168.98,127.14 L171.95,127.42 L174.9,127.87 L177.82,128.46 L180.71,129.21 L183.56,130.11 L186.35,131.15 L189.09,132.34 L191.76,133.67 L194.36,135.14 L196.87,136.74 L199.3,138.48 L201.64,140.34 L203.87,142.31 L206,144.4 L208.02,146.6 L209.92,148.91 L211.69,151.31 L213.34,153.79" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.85,156.37 L213.91,145.31 L205.64,150.19Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="119" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">ω</text>
+<path d="M165,74 L371.6,74" fill="none" stroke="#a6431e" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380,74 L366,67.28 L366,80.72Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="165" cy="74" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="392" y="81" font-size="21" font-weight="700" text-anchor="start" fill="#a6431e">2v</text>
+<path d="M165,184 L264.1,184" fill="none" stroke="#a6431e" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.5,184 L258.5,177.28 L258.5,190.72Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="165" cy="184" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="284.5" y="191" font-size="21" font-weight="700" text-anchor="start" fill="#a6431e">v</text>
+<ellipse cx="165" cy="294" rx="6" ry="6" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M175,288 L258,267" fill="none" stroke="#475b63" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="268" y="273" font-size="18" font-weight="700" text-anchor="start" fill="#172128">v = 0 at contact</text>
+<rect x="12" y="334" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="359" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Ground frame   ·   v = ωR</text>
+</g>
+</svg>

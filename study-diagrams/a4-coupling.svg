@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="title desc">
+<title id="title">Two rotors lock together</title>
+<desc id="desc">Before contact, a rotor of inertia 0.30 kg m² spins at 8 rad s⁻¹, while a rotor of inertia 0.10 kg m² is at rest. They lock and turn together at 6 rad s⁻¹.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="380" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Two rotors lock together</text>
+<path d="M238,53 L238,308" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="117" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Before contact</text>
+<path d="M117,99 L117,261" fill="none" stroke="#94a8ae" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47,137 V151 A70,16 0 0 0 187,151 V137" fill="#dff3f0" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="117" cy="137" rx="70" ry="16" fill="#dff3f0" stroke="#006c68" stroke-width="1.8"/>
+<ellipse cx="117" cy="137" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M47,224 V238 A70,16 0 0 0 187,238 V224" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="117" cy="224" rx="70" ry="16" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.8"/>
+<ellipse cx="117" cy="224" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="117" y="281" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">At rest</text>
+<text x="117" y="281" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">At rest</text>
+<path d="M58,102 Q117,69 176,102" fill="none" stroke="#006c68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176,102 L169.47,93.03 L164.92,101.49Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="117" y="189" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">8 rad s⁻¹</text>
+<text x="117" y="189" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">8 rad s⁻¹</text>
+<text x="355" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Locked together</text>
+<path d="M355,99 L355,261" fill="none" stroke="#94a8ae" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285,165 V179 A70,16 0 0 0 425,179 V165" fill="#dff3f0" stroke="#006c68" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="355" cy="165" rx="70" ry="16" fill="#dff3f0" stroke="#006c68" stroke-width="1.8"/>
+<ellipse cx="355" cy="165" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M285,191 V205 A70,16 0 0 0 425,205 V191" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="355" cy="191" rx="70" ry="16" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.8"/>
+<ellipse cx="355" cy="191" rx="4" ry="4" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M296,125 Q355,92 414,125" fill="none" stroke="#006c68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M414,125 L407.47,116.03 L402.92,124.49Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="355" y="269" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">6 rad s⁻¹</text>
+<text x="355" y="269" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">6 rad s⁻¹</text>
+<text x="240" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Moments of inertia are 0.30 and 0.10 kg m².</text>
+<rect x="12" y="334" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="359" font-size="16" font-weight="700" text-anchor="middle" fill="#172128">Angular momentum stays fixed as kinetic energy falls.</text>
+</g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="515" viewBox="0 0 480 515" role="img" aria-labelledby="title desc">
+<title id="title">A coil and a bar magnet</title>
+<desc id="desc">The north pole is on the right in both views. Outside the bar magnet and solenoid, arrows point from north to south. Inside the coil the field lines are almost straight and point to the right.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="515" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">A coil and a bar magnet</text>
+<text x="240" y="63" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Bar magnet</text>
+<rect x="121" y="130" width="119" height="58" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.6" rx="0"/>
+<rect x="240" y="130" width="119" height="58" fill="#faeade" stroke="#a6431e" stroke-width="1.6" rx="0"/>
+<text x="155" y="165" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">S</text>
+<text x="325" y="165" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">N</text>
+<path d="M121,138 H359 C410,138 410,96 240,96 C70,96 70,138 121,138" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,96 L242,100.8 L242,91.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,138 L248,133.68 L248,142.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,146 H359 C444,146 444,79 240,79 C36,79 36,146 121,146" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,79 L242,83.8 L242,74.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,146 L248,141.68 L248,150.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,180 H359 C410,180 410,222 240,222 C70,222 70,180 121,180" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,222 L242,226.8 L242,217.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,180 L248,175.68 L248,184.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,172 H359 C444,172 444,239 240,239 C36,239 36,172 121,172" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,239 L242,243.8 L242,234.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,172 L248,167.68 L248,176.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15,253 L465,253" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="282" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Solenoid in cross-section</text>
+<ellipse cx="125" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="125" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="125" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M121.48,407.48 L128.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121.48,414.52 L128.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="148" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="148" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="148" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M144.48,407.48 L151.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M144.48,414.52 L151.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="171" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="171" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M167.48,407.48 L174.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.48,414.52 L174.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="194" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="194" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="194" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M190.48,407.48 L197.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190.48,414.52 L197.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="217" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="217" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="217" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M213.48,407.48 L220.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.48,414.52 L220.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="240" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="240" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="240" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M236.48,407.48 L243.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.48,414.52 L243.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="263" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="263" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="263" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M259.48,407.48 L266.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259.48,414.52 L266.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="286" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="286" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="286" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M282.48,407.48 L289.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M282.48,414.52 L289.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="309" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="309" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="309" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M305.48,407.48 L312.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305.48,414.52 L312.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="332" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="332" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="332" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M328.48,407.48 L335.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328.48,414.52 L335.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="355" cy="345" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="355" cy="345" rx="2.64" ry="2.64" fill="#172128" stroke="none" stroke-width="1"/>
+<ellipse cx="355" cy="411" rx="8" ry="8" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M351.48,407.48 L358.52,414.52" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M351.48,414.52 L358.52,407.48" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="384" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">S</text>
+<text x="447" y="384" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">N</text>
+<path d="M121,357 H359 C410,357 410,315 240,315 C70,315 70,357 121,357" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,315 L242,319.8 L242,310.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,357 L248,352.68 L248,361.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,365 H359 C444,365 444,298 240,298 C36,298 36,365 121,365" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,298 L242,302.8 L242,293.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,365 L248,360.68 L248,369.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,399 H359 C410,399 410,441 240,441 C70,441 70,399 121,399" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,441 L242,445.8 L242,436.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,399 L248,394.68 L248,403.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,391 H359 C444,391 444,458 240,458 C36,458 36,391 121,391" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232,458 L242,462.8 L242,453.2Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257,391 L248,386.68 L248,395.32Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="469" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="494" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Outside the magnet, the field runs from N to S.</text>
+</g>
+</svg>

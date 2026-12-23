@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="title desc">
+<title id="title">What is in the stellar atmosphere?</title>
+<desc id="desc">A sample star shows dark absorption lines at the same positions as three bright emission lines of reference element X. Only one of four lines for element Y lines up. The pattern supports the presence of X.</desc>
+<defs><linearGradient id="gradient0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5143a6"/><stop offset="20%" stop-color="#407ab1"/><stop offset="42%" stop-color="#259776"/><stop offset="58%" stop-color="#d3cc40"/><stop offset="76%" stop-color="#dc8037"/><stop offset="100%" stop-color="#b53425"/></linearGradient></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="380" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">What is in the stellar atmosphere?</text>
+<text x="35" y="75" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Stellar absorption</text>
+<rect x="36" y="86" width="405" height="36" fill="url(#gradient0)" stroke="none" stroke-width="1" rx="0"/>
+<rect x="91.05" y="86" width="6" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="178.8" y="86" width="6" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="251.7" y="86" width="6" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="361.05" y="86" width="6" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="402.9" y="86" width="6" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<text x="35" y="162" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Element X emission</text>
+<rect x="36" y="173" width="405" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="91.05" y="173" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="92.05" y="173" width="4" height="36" fill="#407ab1" stroke="none" stroke-width="1" rx="0"/>
+<rect x="251.7" y="173" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="252.7" y="173" width="4" height="36" fill="#d3cc40" stroke="none" stroke-width="1" rx="0"/>
+<rect x="361.05" y="173" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="362.05" y="173" width="4" height="36" fill="#dc8037" stroke="none" stroke-width="1" rx="0"/>
+<text x="35" y="249" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Element Y emission</text>
+<rect x="36" y="260" width="405" height="36" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="130.2" y="260" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="131.2" y="260" width="4" height="36" fill="#407ab1" stroke="none" stroke-width="1" rx="0"/>
+<rect x="209.85" y="260" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="210.85" y="260" width="4" height="36" fill="#259776" stroke="none" stroke-width="1" rx="0"/>
+<rect x="251.7" y="260" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="252.7" y="260" width="4" height="36" fill="#d3cc40" stroke="none" stroke-width="1" rx="0"/>
+<rect x="323.25" y="260" width="6" height="36" fill="#f7f7dc" stroke="none" stroke-width="1" rx="0"/>
+<rect x="324.25" y="260" width="4" height="36" fill="#dc8037" stroke="none" stroke-width="1" rx="0"/>
+<path d="M94.05,123 L94.05,137" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.7,123 L254.7,137" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.7,142 L254.7,172" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.05,123 L364.05,137" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.05,142 L364.05,172" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36,323 L441,323" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447,323 L437,318.2 L437,327.8Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="351" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Increasing wavelength</text>
+</g>
+</svg>

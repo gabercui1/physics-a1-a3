@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="488" viewBox="0 0 480 488" role="img" aria-labelledby="title desc">
+<title id="title">Stellar evolution depends on initial mass</title>
+<desc id="desc">Both stars begin in a collapsing cloud and enter the main sequence. A Sun-like star becomes a red giant and sheds its outer layers, leaving a white dwarf. A massive star may become a red supergiant and undergo a core-collapse supernova, leaving a neutron star or a black hole.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="488" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Stellar evolution depends on initial mass</text>
+<text x="240" y="66" font-size="18" font-weight="400" text-anchor="middle" fill="#475b63">Collapsing gas cloud and protostar</text>
+<path d="M240,77 L240,97.6" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,103 L244.32,94 L235.68,94Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="126" font-size="20" font-weight="700" text-anchor="middle" fill="#172128">Main sequence</text>
+<path d="M240,135 L240,153 L121,153" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,153 L357,153" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,153 L121,165" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="121" y="188" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">Sun-like star</text>
+<rect x="17" y="203" width="208" height="54" fill="#dff3f0" stroke="none" stroke-width="0" rx="4"/>
+<text x="121" y="236" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">Red giant</text>
+<path d="M121,260 L121,279" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,285 L125.8,275 L116.2,275Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="17" y="289" width="208" height="54" fill="#dff3f0" stroke="none" stroke-width="0" rx="4"/>
+<text x="121" y="312" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">Outer layers form</text>
+<text x="121" y="332" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">a planetary nebula</text>
+<path d="M121,346 L121,365" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121,371 L125.8,361 L116.2,361Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="17" y="375" width="208" height="54" fill="#dff3f0" stroke="none" stroke-width="0" rx="4"/>
+<text x="121" y="408" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">White dwarf</text>
+<path d="M357,153 L357,165" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="357" y="188" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e">Massive star</text>
+<rect x="253" y="203" width="208" height="54" fill="#faeade" stroke="none" stroke-width="0" rx="4"/>
+<text x="357" y="236" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Red supergiant</text>
+<path d="M357,260 L357,279" fill="none" stroke="#a6431e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357,285 L361.8,275 L352.2,275Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="253" y="289" width="208" height="54" fill="#faeade" stroke="none" stroke-width="0" rx="4"/>
+<text x="357" y="312" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Core collapse</text>
+<text x="357" y="332" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">and supernova</text>
+<path d="M357,346 L357,365" fill="none" stroke="#a6431e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M357,371 L361.8,361 L352.2,361Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="253" y="375" width="208" height="54" fill="#faeade" stroke="none" stroke-width="0" rx="4"/>
+<text x="357" y="398" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Neutron star</text>
+<text x="357" y="418" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">or black hole</text>
+<rect x="12" y="442" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="467" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Massive stars use their nuclear fuel faster.</text>
+</g>
+</svg>

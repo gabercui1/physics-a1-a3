@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="378" viewBox="0 0 480 378" role="img" aria-labelledby="title desc">
+<title id="title">Radar measures radial speed</title>
+<desc id="desc">Two cars approach radar with the same speed u. One heads straight towards the radar. The other travels at 60 degrees to the line of sight. Its velocity component along the beam is u/2.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="378" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Radar measures radial speed</text>
+<ellipse cx="43" cy="111" rx="9" ry="9" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M53,111 L353,111" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="140" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Radar</text>
+<text x="136" y="99" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Beam</text>
+<ellipse cx="353" cy="111" rx="6" ry="6" fill="#ffffff" stroke="#594d8a" stroke-width="2.6"/>
+<text x="367" y="117" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Car A</text>
+<path d="M346,111 L232.8,111" fill="none" stroke="#594d8a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225,111 L238,117.24 L238,104.76Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="289" y="96" font-size="21" font-weight="700" text-anchor="middle" fill="#594d8a">u</text>
+<text x="19" y="65" font-size="18" font-weight="700" text-anchor="start" fill="#172128">A moves along the beam.</text>
+<ellipse cx="43" cy="290" rx="9" ry="9" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M53,290 L353,290" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="43" y="319" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Radar</text>
+<text x="136" y="278" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Beam</text>
+<ellipse cx="353" cy="290" rx="6" ry="6" fill="#ffffff" stroke="#594d8a" stroke-width="2.6"/>
+<text x="367" y="296" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Car B</text>
+<path d="M289,179.15 L289,290" fill="none" stroke="#475b63" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M289,279 L300,279 L300,290" fill="none" stroke="#475b63" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.5,283.94 L292.9,185.9" fill="none" stroke="#594d8a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M289,179.15 L290.1,193.53 L300.9,187.29Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="333" y="224.57" font-size="21" font-weight="700" text-anchor="middle" fill="#594d8a">u</text>
+<path d="M319,290 L319.05,288.22 L319.19,286.45 L319.42,284.68 L319.74,282.93 L320.16,281.2 L320.66,279.49 L321.26,277.82 L321.94,276.17 L322.71,274.56 L323.56,273 L324.49,271.48 L325.49,270.02 L326.58,268.6 L327.73,267.25 L328.96,265.96 L330.25,264.73 L331.6,263.58 L333.02,262.49 L334.48,261.49 L336,260.56" fill="none" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="309" y="266" font-size="17" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">60°</text>
+<text x="309" y="266" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">60°</text>
+<path d="M346,290 L295.6,290" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M289,290 L300,295.28 L300,284.72Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="321" y="316" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">u/2</text>
+<text x="19" y="184" font-size="18" font-weight="700" text-anchor="start" fill="#172128">B moves at an angle.</text>
+<text x="19" y="214" font-size="17" font-weight="400" text-anchor="start" fill="#006c68">Radial speed</text>
+<text x="19" y="241" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">u cos 60° = u/2</text>
+<rect x="12" y="332" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="357" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Car B produces half the frequency shift.</text>
+</g>
+</svg>

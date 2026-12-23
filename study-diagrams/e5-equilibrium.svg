@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="369" viewBox="0 0 480 369" role="img" aria-labelledby="title desc">
+<title id="title">A star in hydrostatic equilibrium</title>
+<desc id="desc">A small parcel inside a star experiences gravity toward the centre and a net outward force from the pressure difference across the parcel. The two arrows have equal length.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="369" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">A star in hydrostatic equilibrium</text>
+<ellipse cx="171" cy="184" rx="125" ry="125" fill="#fff4de" stroke="none" stroke-width="0"/>
+<ellipse cx="171" cy="184" rx="96" ry="96" fill="#ffe3b6" stroke="none" stroke-width="0"/>
+<ellipse cx="171" cy="184" rx="61" ry="61" fill="#ffca79" stroke="none" stroke-width="0"/>
+<ellipse cx="171" cy="184" rx="32" ry="32" fill="#f39f53" stroke="none" stroke-width="0"/>
+<ellipse cx="171" cy="184" rx="125" ry="125" fill="none" stroke="#a6431e" stroke-width="1.8"/>
+<text x="154" y="189" font-size="17" font-weight="700" text-anchor="end" fill="#172128">Core</text>
+<path d="M248.88,152.53 L250.39,156.56 L251.69,160.66 L252.78,164.82 L253.66,169.03 L254.31,173.28 L254.75,177.56 L254.97,181.85 L254.97,186.15 L254.75,190.44 L254.31,194.72 L253.66,198.97 L252.78,203.18 L251.69,207.34 L250.39,211.44 L248.88,215.47 L233.12,209.1 L234.32,205.89 L235.36,202.62 L236.23,199.3 L236.93,195.94 L237.45,192.55 L237.8,189.14 L237.98,185.71 L237.98,182.29 L237.8,178.86 L237.45,175.45 L236.93,172.06 L236.23,168.7 L235.36,165.38 L234.32,162.11 L233.12,158.9Z" fill="#ffffff" stroke="#172128" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236,184 L174.8,184" fill="none" stroke="#a6431e" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167,184 L180,190.24 L180,177.76Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M258,184 L319.2,184" fill="none" stroke="#006c68" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M327,184 L314,177.76 L314,190.24Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="200" y="163" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">Gravity</text>
+<text x="340" y="164" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Net pressure</text>
+<text x="340" y="187" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">force</text>
+<path d="M253,219 L293,254 L314,254" fill="none" stroke="#172128" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="322" y="260" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Thin layer</text>
+<rect x="12" y="323" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="348" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Higher pressure near the centre supports the star.</text>
+</g>
+</svg>

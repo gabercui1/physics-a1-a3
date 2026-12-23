@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="351" viewBox="0 0 480 351" role="img" aria-labelledby="title desc">
+<title id="title">Adding gravitational potentials</title>
+<desc id="desc">Two masses create potentials of −8 and −3 megajoules per kilogram at P. The gravitational field vectors point in opposite directions there, while the two negative scalar potentials add to −11 megajoules per kilogram.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="351" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Adding gravitational potentials</text>
+<ellipse cx="70" cy="126" rx="44" ry="44" fill="#dff3f0" stroke="#006c68" stroke-width="2.1"/>
+<ellipse cx="404" cy="126" rx="29" ry="29" fill="#eeeaf7" stroke="#594d8a" stroke-width="2"/>
+<text x="70" y="132" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">A</text>
+<text x="404" y="132" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">B</text>
+<text x="237" y="77" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Point P</text>
+<path d="M115,126 L375,126" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237,126 L140.2,126" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M133,126 L145,131.76 L145,120.24Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237,126 L269.4,126" fill="none" stroke="#594d8a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276,126 L265,120.72 L265,131.28Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="237" cy="126" rx="5" ry="5" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="173" y="114" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">From A</text>
+<text x="306" y="114" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">From B</text>
+<text x="237" y="193" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Potential at P / MJ kg⁻¹</text>
+<rect x="47" y="210" width="280" height="39" fill="#dff3f0" stroke="#006c68" stroke-width="1.6" rx="2"/>
+<text x="187" y="235" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">A gives −8</text>
+<rect x="327" y="210" width="105" height="39" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.6" rx="2"/>
+<text x="379.5" y="235" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">B gives −3</text>
+<text x="240" y="281" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Total potential = −11 MJ kg⁻¹</text>
+<rect x="12" y="305" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="330" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">For a 2.0 kg probe,   U = mV = −22 MJ</text>
+</g>
+</svg>

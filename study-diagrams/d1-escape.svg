@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="391" viewBox="0 0 480 391" role="img" aria-labelledby="title desc">
+<title id="title">Reaching orbit and escaping</title>
+<desc id="desc">Specific total energy is −64 megajoules per kilogram at rest on the surface, −16 in a circular orbit at two planetary radii and zero at rest at infinity. A first increase of 48 and a further increase of 16 reach those levels.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="391" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Reaching orbit and escaping</text>
+<text x="19" y="58" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Total energy per unit mass / MJ kg⁻¹</text>
+<path d="M64,87 L451,87" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="93" font-size="17" font-weight="700" text-anchor="end" fill="#172128">0</text>
+<text x="440" y="110" font-size="17" font-weight="700" text-anchor="end" fill="#172128">At rest at infinity</text>
+<path d="M64,139.96 L451,139.96" fill="none" stroke="#594d8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="145.96" font-size="17" font-weight="700" text-anchor="end" fill="#594d8a">−16</text>
+<text x="440" y="162.96" font-size="17" font-weight="700" text-anchor="end" fill="#594d8a">Circular orbit at 2R</text>
+<path d="M64,298.84 L451,298.84" fill="none" stroke="#006c68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="304.84" font-size="17" font-weight="700" text-anchor="end" fill="#006c68">−64</text>
+<text x="440" y="321.84" font-size="17" font-weight="700" text-anchor="end" fill="#006c68">At rest on the surface</text>
+<path d="M110,298.84 L110,147.16" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110,139.96 L104.24,151.96 L115.76,151.96Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="125" y="226" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">+48 MJ kg⁻¹</text>
+<path d="M110,139.96 L110,94.2" fill="none" stroke="#594d8a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110,87 L104.24,99 L115.76,99Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="125" y="120" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">+16 MJ kg⁻¹</text>
+<rect x="12" y="345" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="370" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Escape threshold   ·   Total energy = 0</text>
+</g>
+</svg>

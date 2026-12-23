@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="364" viewBox="0 0 480 364" role="img" aria-labelledby="title desc">
+<title id="title">Potential at the centre of a square</title>
+<desc id="desc">Four corner charges are equally far from a central point P. Three charges of +1 nC each contribute approximately +45 V. The charge of −1 nC contributes −45 V, leaving +90 V in total.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="364" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Potential at the centre of a square</text>
+<rect x="39" y="78" width="182" height="182" fill="#f1f5f6" stroke="#d5e0e4" stroke-width="1.7" rx="0"/>
+<path d="M130,169 L221,260" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="221" cy="260" rx="17" ry="17" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M213.01,260 L228.99,260" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,169 L39,78" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="39" cy="78" rx="17" ry="17" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M31.01,78 L46.99,78" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M39,70.01 L39,85.99" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,169 L39,260" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="39" cy="260" rx="17" ry="17" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M31.01,260 L46.99,260" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M39,252.01 L39,267.99" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,169 L221,78" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="221" cy="78" rx="17" ry="17" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M213.01,78 L228.99,78" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221,70.01 L221,85.99" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="130" cy="169" rx="5" ry="5" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="130" y="151" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">P</text>
+<text x="132" y="302" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.20 m to P from each corner</text>
+<text x="266" y="87" font-size="18" font-weight="700" text-anchor="start" fill="#172128">At P</text>
+<text x="265" y="132" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Three +1 nC</text>
+<text x="265" y="157" font-size="17" font-weight="400" text-anchor="start" fill="#a6431e">3 × (+45 V)</text>
+<text x="265" y="200" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">One −1 nC</text>
+<text x="265" y="225" font-size="17" font-weight="400" text-anchor="start" fill="#594d8a">1 × (−45 V)</text>
+<path d="M265,247 L436,247" fill="none" stroke="#172128" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="265" y="278" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Sum ≈ +90 V</text>
+<rect x="12" y="318" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="343" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Add the signed contributions,   V = Σ(kq / r).</text>
+</g>
+</svg>

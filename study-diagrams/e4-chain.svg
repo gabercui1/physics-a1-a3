@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="396" viewBox="0 0 480 396" role="img" aria-labelledby="title desc">
+<title id="title">Where the neutrons go</title>
+<desc id="desc">A fission event emits three neutrons in this example. One is absorbed without causing fission, one triggers another fission, and one escapes the core.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="396" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Where the neutrons go</text>
+<ellipse cx="94" cy="192" rx="50" ry="50" fill="#f1f5f6" stroke="#172128" stroke-width="2"/>
+<ellipse cx="78" cy="192" rx="17" ry="17" fill="#dff3f0" stroke="#006c68" stroke-width="1.7"/>
+<ellipse cx="113" cy="192" rx="12" ry="12" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.7"/>
+<text x="94" y="268" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Fission</text>
+<path d="M136.33,156.88 L224.38,83.83" fill="none" stroke="#594d8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M229,80 L218.24,82.69 L224.37,90.08Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="199" cy="104.89" rx="6" ry="6" fill="#594d8a" stroke="#ffffff" stroke-width="1"/>
+<text x="251" y="77" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Absorbed</text>
+<text x="251" y="101" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">No new fission</text>
+<path d="M149,192 L223,192" fill="none" stroke="#006c68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M229,192 L219,187.2 L219,196.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="199" cy="192" rx="6" ry="6" fill="#006c68" stroke="#ffffff" stroke-width="1"/>
+<text x="251" y="189" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">Another fission</text>
+<text x="251" y="213" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Chain continues</text>
+<path d="M136.33,227.12 L224.38,300.17" fill="none" stroke="#475b63" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M229,304 L224.37,293.92 L218.24,301.31Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="199" cy="279.11" rx="6" ry="6" fill="#475b63" stroke="#ffffff" stroke-width="1"/>
+<text x="251" y="301" font-size="18" font-weight="700" text-anchor="start" fill="#475b63">Escapes</text>
+<text x="251" y="325" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Leaves the core</text>
+<rect x="12" y="350" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="375" font-size="16" font-weight="700" text-anchor="middle" fill="#172128">Steady power   ·   One new split per split on average</text>
+</g>
+</svg>

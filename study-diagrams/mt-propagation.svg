@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="376" viewBox="0 0 480 376" role="img" aria-labelledby="title desc">
+<title id="title">Uncertainty in the area of a disc</title>
+<desc id="desc">A radius of 10.0 cm varies by 0.2 cm. Two thin shells around a circular disc show how the area changes when the radius increases or decreases. The fractional uncertainty doubles when the radius is squared.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="376" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Uncertainty in the area of a disc</text>
+<ellipse cx="133" cy="181" rx="99" ry="99" fill="#faeade" stroke="#a6431e" stroke-width="1.9"/>
+<ellipse cx="133" cy="181" rx="84" ry="84" fill="#dff3f0" stroke="#006c68" stroke-width="1.8"/>
+<ellipse cx="133" cy="181" rx="69" ry="69" fill="#ffffff" stroke="#594d8a" stroke-width="1.6" stroke-dasharray="5 4"/>
+<ellipse cx="133" cy="181" rx="3.5" ry="3.5" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M133,181 L211,181" fill="none" stroke="#006c68" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217,181 L207,176.2 L207,185.8Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166" y="169" font-size="21" font-weight="700" text-anchor="middle" fill="#006c68">r</text>
+<text x="133" y="308" font-size="16" font-weight="400" text-anchor="middle" fill="#475b63">Band exaggerated</text>
+<text x="251" y="82" font-size="18" font-weight="700" text-anchor="start" fill="#172128">r = (10.0 ± 0.2) cm</text>
+<text x="251" y="141" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">Radius</text>
+<text x="251" y="171" font-size="18" font-weight="400" text-anchor="start" fill="#172128">0.2 / 10.0 = 2%</text>
+<rect x="251" y="186" width="75" height="11" fill="#006c68" stroke="none" stroke-width="0" rx="2"/>
+<text x="251" y="236" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Area</text>
+<text x="251" y="266" font-size="18" font-weight="400" text-anchor="start" fill="#172128">2 × 2% ≈ 4%</text>
+<rect x="251" y="281" width="150" height="11" fill="#a6431e" stroke="none" stroke-width="0" rx="2"/>
+<rect x="12" y="330" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="355" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">For small uncertainties, ΔA / A ≈ 2 Δr / r.</text>
+</g>
+</svg>

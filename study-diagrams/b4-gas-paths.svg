@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="400" viewBox="0 0 480 400" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to expand the same gas</title>
+<desc id="desc">The paths start at 1 L and 240 kPa. At 3 L the isothermal pressure is 80 kPa, while the reversible adiabatic pressure is about 38 kPa.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="400" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Two ways to expand the same gas</text>
+<path d="M68,238 L407,238" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="244" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">80</text>
+<path d="M68,166 L407,166" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="172" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">160</text>
+<path d="M68,94 L407,94" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="100" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">240</text>
+<path d="M181,94 L181,310" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="181" y="334" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<path d="M294,94 L294,310" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="294" y="334" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2</text>
+<path d="M407,94 L407,310" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="407" y="334" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3</text>
+<path d="M68,310 L454.6,310" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460,310 L451,305.68 L451,314.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68,310 L68,79.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68,74 L63.68,83 L72.32,83Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="334" font-size="17" font-weight="400" text-anchor="end" fill="#172128">V / L</text>
+<text x="18" y="59" font-size="17" font-weight="400" text-anchor="start" fill="#172128">p / kPa</text>
+<text x="58" y="333" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<path d="M181,94 L183.82,99.27 L186.65,104.29 L189.47,109.07 L192.3,113.64 L195.12,118 L197.95,122.17 L200.78,126.17 L203.6,130 L206.43,133.67 L209.25,137.2 L212.07,140.59 L214.9,143.85 L217.72,146.98 L220.55,150 L223.38,152.91 L226.2,155.71 L229.03,158.42 L231.85,161.03 L234.68,163.56 L237.5,166 L240.32,168.36 L243.15,170.65 L245.97,172.86 L248.8,175 L251.62,177.08 L254.45,179.09 L257.27,181.04 L260.1,182.94 L262.93,184.78 L265.75,186.57 L268.57,188.31 L271.4,190 L274.23,191.64 L277.05,193.24 L279.88,194.8 L282.7,196.32 L285.52,197.79 L288.35,199.23 L291.18,200.63 L294,202 L296.82,203.33 L299.65,204.63 L302.48,205.9 L305.3,207.14 L308.12,208.35 L310.95,209.53 L313.77,210.69 L316.6,211.82 L319.43,212.92 L322.25,214 L325.07,215.05 L327.9,216.09 L330.73,217.1 L333.55,218.09 L336.38,219.05 L339.2,220 L342.02,220.93 L344.85,221.84 L347.68,222.73 L350.5,223.6 L353.32,224.46 L356.15,225.29 L358.98,226.12 L361.8,226.92 L364.62,227.71 L367.45,228.49 L370.27,229.25 L373.1,230 L375.93,230.73 L378.75,231.45 L381.57,232.16 L384.4,232.86 L387.23,233.54 L390.05,234.21 L392.88,234.87 L395.7,235.52 L398.52,236.15 L401.35,236.78 L404.18,237.39 L407,238" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="407" cy="238" rx="4.5" ry="4.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M181,94 L183.82,102.71 L186.65,110.87 L189.47,118.53 L192.3,125.73 L195.12,132.5 L197.95,138.88 L200.78,144.91 L203.6,150.6 L206.43,155.99 L209.25,161.09 L212.07,165.92 L214.9,170.51 L217.72,174.87 L220.55,179.01 L223.38,182.96 L226.2,186.72 L229.03,190.3 L231.85,193.72 L234.68,196.99 L237.5,200.11 L240.32,203.09 L243.15,205.95 L245.97,208.69 L248.8,211.31 L251.62,213.83 L254.45,216.25 L257.27,218.57 L260.1,220.8 L262.93,222.94 L265.75,225.01 L268.57,226.99 L271.4,228.9 L274.23,230.75 L277.05,232.52 L279.88,234.24 L282.7,235.89 L285.52,237.49 L288.35,239.03 L291.18,240.52 L294,241.96 L296.82,243.36 L299.65,244.71 L302.48,246.01 L305.3,247.28 L308.12,248.5 L310.95,249.69 L313.77,250.84 L316.6,251.96 L319.43,253.04 L322.25,254.09 L325.07,255.11 L327.9,256.1 L330.73,257.06 L333.55,258 L336.38,258.91 L339.2,259.79 L342.02,260.65 L344.85,261.49 L347.68,262.3 L350.5,263.09 L353.32,263.87 L356.15,264.62 L358.98,265.35 L361.8,266.06 L364.62,266.76 L367.45,267.44 L370.27,268.1 L373.1,268.74 L375.93,269.37 L378.75,269.98 L381.57,270.58 L384.4,271.17 L387.23,271.74 L390.05,272.3 L392.88,272.84 L395.7,273.37 L398.52,273.89 L401.35,274.4 L404.18,274.9 L407,275.39" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="8 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="407" cy="275.39" rx="4.5" ry="4.5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<ellipse cx="181" cy="94" rx="6" ry="6" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="168" y="80" font-size="18" font-weight="700" text-anchor="end" fill="#172128">Start</text>
+<text x="316" y="133" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Isothermal</text>
+<text x="316" y="133" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Isothermal</text>
+<text x="316" y="156" font-size="17" font-weight="400" text-anchor="middle" fill="#006c68" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">T fixed</text>
+<text x="316" y="156" font-size="17" font-weight="400" text-anchor="middle" fill="#006c68">T fixed</text>
+<path d="M314,165 L322.25,209" fill="none" stroke="#006c68" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="92" y="264" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Adiabatic</text>
+<text x="92" y="264" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Adiabatic</text>
+<text x="92" y="287" font-size="17" font-weight="400" text-anchor="start" fill="#a6431e">Q = 0</text>
+<path d="M186,258 L254.97,222.92" fill="none" stroke="#a6431e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="419" y="243" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">80</text>
+<text x="419" y="280.39" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">38</text>
+<rect x="12" y="354" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="379" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">At the same final volume, lower p means lower T.</text>
+</g>
+</svg>

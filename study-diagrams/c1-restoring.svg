@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="367" viewBox="0 0 480 367" role="img" aria-labelledby="title desc">
+<title id="title">The test for simple harmonic motion</title>
+<desc id="desc">Acceleration versus displacement is a straight line through zero. At −0.20 m the acceleration is +5.0 m s⁻², while at +0.20 m it is −5.0 m s⁻².</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="367" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">The test for simple harmonic motion</text>
+<path d="M34,172 L441.6,172" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447,172 L438,167.68 L438,176.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,287 L238,58.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,53 L233.68,62 L242.32,62Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="251" y="65" font-size="17" font-weight="700" text-anchor="start" fill="#172128">a / m s⁻²</text>
+<text x="463" y="160" font-size="17" font-weight="700" text-anchor="end" fill="#172128">x / m</text>
+<path d="M95,78 L95,172" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,78 L95,78" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="144" width="50" height="20" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<rect x="188" y="68" width="43" height="20" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="95" y="160" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">−0.20</text>
+<text x="95" y="160" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">−0.20</text>
+<text x="228" y="84" font-size="17" font-weight="400" text-anchor="end" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">+5.0</text>
+<text x="228" y="84" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">+5.0</text>
+<path d="M381,266 L381,172" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,266 L381,266" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="356" y="180" width="50" height="20" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<rect x="245" y="256" width="43" height="20" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="381" y="195" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">+0.20</text>
+<text x="381" y="195" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">+0.20</text>
+<text x="248" y="272" font-size="17" font-weight="400" text-anchor="start" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">−5.0</text>
+<text x="248" y="272" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">−5.0</text>
+<path d="M95,78 L381,266" fill="none" stroke="#006c68" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="95" cy="78" rx="5" ry="5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="238" cy="172" rx="5" ry="5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="381" cy="266" rx="5" ry="5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="228" y="196" font-size="17" font-weight="400" text-anchor="end" fill="#172128">0</text>
+<text x="36" y="246" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Gradient</text>
+<text x="36" y="270" font-size="20" font-weight="700" text-anchor="start" fill="#a6431e">−25 s⁻²</text>
+<path d="M132,239 L165,222 L173,136" fill="none" stroke="#a6431e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="321" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="346" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">a = −ω²x   ·   gradient = −ω²</text>
+</g>
+</svg>

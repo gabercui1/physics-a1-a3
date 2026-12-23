@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="355" viewBox="0 0 480 355" role="img" aria-labelledby="title desc">
+<title id="title">Measure angles from the normal</title>
+<desc id="desc">An incident ray slopes down to a mirror at 25 degrees to its surface. The incident and reflected rays each make an angle of 65 degrees with the perpendicular normal.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="355" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Measure angles from the normal</text>
+<rect x="17" y="216" width="446" height="13" fill="#f1f5f6" stroke="#475b63" stroke-width="1.6" rx="0"/>
+<path d="M19,228 L30,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M39,228 L50,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59,228 L70,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79,228 L90,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99,228 L110,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M119,228 L130,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139,228 L150,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159,228 L170,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179,228 L190,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199,228 L210,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M219,228 L230,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M239,228 L250,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259,228 L270,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279,228 L290,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M299,228 L310,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M319,228 L330,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339,228 L350,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359,228 L370,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M379,228 L390,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M399,228 L410,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M419,228 L430,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M439,228 L450,217" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M17,216 L463,216" fill="none" stroke="#172128" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,80 L240,216" fill="none" stroke="#475b63" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Normal</text>
+<path d="M240,216 L29.74,117.95" fill="none" stroke="#006c68" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96.8,149.23 L86.96,137.22 L81.28,149.4Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.28,187.68 L180.82,184.59 L182.52,181.58 L184.37,178.67 L186.36,175.85 L188.5,173.14 L190.78,170.54 L193.19,168.06 L195.72,165.71 L198.37,163.5 L201.14,161.42 L204,159.49 L206.96,157.71 L210.01,156.09 L213.14,154.62 L216.34,153.32 L219.6,152.18 L222.92,151.21 L226.28,150.42 L229.68,149.8 L233.1,149.36 L236.55,149.09 L240,149" fill="none" stroke="#006c68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="104" y="100" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Incident</text>
+<text x="182.96" y="136.44" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">65°</text>
+<path d="M240,216 L450.26,117.95" fill="none" stroke="#a6431e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.2,149.23 L367.67,149.05 L373.35,161.23Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,149 L243.45,149.09 L246.9,149.36 L250.32,149.8 L253.72,150.42 L257.08,151.21 L260.4,152.18 L263.66,153.32 L266.86,154.62 L269.99,156.09 L273.04,157.71 L276,159.49 L278.86,161.42 L281.63,163.5 L284.28,165.71 L286.81,168.06 L289.22,170.54 L291.5,173.14 L293.64,175.85 L295.63,178.67 L297.48,181.58 L299.18,184.59 L300.72,187.68" fill="none" stroke="#a6431e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="376" y="100" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Reflected</text>
+<text x="297.04" y="136.44" font-size="19" font-weight="700" text-anchor="middle" fill="#a6431e">65°</text>
+<path d="M122,216 L122.08,211.71 L122.31,207.43 L122.7,203.15 L123.25,198.9 L123.94,194.66 L124.8,190.46 L125.8,186.29 L126.96,182.16 L128.26,178.07 L129.71,174.03 L131.31,170.05 L133.06,166.13" fill="none" stroke="#594d8a" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="86" y="191" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">25°</text>
+<text x="240" y="259" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Plane mirror</text>
+<text x="240" y="287" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">The normal is perpendicular to the mirror.</text>
+<rect x="12" y="309" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="334" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Angle of incidence = angle of reflection = 65°</text>
+</g>
+</svg>

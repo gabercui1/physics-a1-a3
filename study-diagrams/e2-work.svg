@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="347" viewBox="0 0 480 347" role="img" aria-labelledby="title desc">
+<title id="title">How much energy can an electron gain?</title>
+<desc id="desc">For a metal with work function 2 eV, a 1.5 eV photon releases no electron. A 2 eV photon reaches the threshold. A 3.5 eV photon can release an electron with kinetic energy up to 1.5 eV.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="347" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">How much energy can an electron gain?</text>
+<path d="M17,54 L43,54" fill="none" stroke="#594d8a" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="51" y="60" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">Escape cost</text>
+<path d="M225,54 L251,54" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="259" y="60" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Maximum KE</text>
+<path d="M290,74 L290,279" fill="none" stroke="#475b63" stroke-width="1.3" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="119" font-size="18" font-weight="700" text-anchor="end" fill="#172128">1.5 eV</text>
+<rect x="110" y="96" width="135" height="34" fill="#eeeaf7" stroke="#594d8a" stroke-width="1.6" rx="2"/>
+<text x="177.5" y="119" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Too little</text>
+<text x="306" y="119" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">No emission</text>
+<text x="100" y="185" font-size="18" font-weight="700" text-anchor="end" fill="#172128">2 eV</text>
+<rect x="110" y="162" width="180" height="34" fill="#594d8a" stroke="#594d8a" stroke-width="1.6" rx="2"/>
+<text x="200" y="185" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">2 eV</text>
+<text x="306" y="185" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Threshold</text>
+<text x="100" y="251" font-size="18" font-weight="700" text-anchor="end" fill="#172128">3.5 eV</text>
+<rect x="110" y="228" width="180" height="34" fill="#594d8a" stroke="#594d8a" stroke-width="1.6" rx="2"/>
+<rect x="290" y="228" width="135" height="34" fill="#006c68" stroke="#006c68" stroke-width="1.6" rx="2"/>
+<text x="200" y="251" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">2 eV</text>
+<text x="357.5" y="251" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">1.5 eV</text>
+<rect x="12" y="301" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="326" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">At threshold, hf₀ = Φ and maximum KE is zero.</text>
+</g>
+</svg>

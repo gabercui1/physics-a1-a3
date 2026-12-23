@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="368" viewBox="0 0 480 368" role="img" aria-labelledby="title desc">
+<title id="title">Precision and accuracy</title>
+<desc id="desc">Three sets of repeated readings are plotted on the same scale. One is tightly clustered around the reference. One is tightly clustered above it. The third is widely scattered around it.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="368" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Precision and accuracy</text>
+<path d="M255,80 L255,286" fill="none" stroke="#a6431e" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="255" y="64" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Reference</text>
+<path d="M64,110 L447,110" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87,105 L87,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129,105 L129,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171,105 L171,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213,105 L213,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255,105 L255,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M297,105 L297,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339,105 L339,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,105 L381,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,105 L423,115" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="241" cy="103" rx="5.7" ry="5.7" fill="#006c68" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="249" cy="119" rx="5.7" ry="5.7" fill="#006c68" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="255" cy="103" rx="5.7" ry="5.7" fill="#006c68" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="262" cy="119" rx="5.7" ry="5.7" fill="#006c68" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="268" cy="103" rx="5.7" ry="5.7" fill="#006c68" stroke="#ffffff" stroke-width="1.1"/>
+<text x="35" y="85" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Precise and centred</text>
+<path d="M64,188 L447,188" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87,183 L87,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129,183 L129,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171,183 L171,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213,183 L213,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255,183 L255,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M297,183 L297,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339,183 L339,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,183 L381,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,183 L423,193" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="318" cy="181" rx="5.7" ry="5.7" fill="#594d8a" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="326" cy="197" rx="5.7" ry="5.7" fill="#594d8a" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="333" cy="181" rx="5.7" ry="5.7" fill="#594d8a" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="339" cy="197" rx="5.7" ry="5.7" fill="#594d8a" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="346" cy="181" rx="5.7" ry="5.7" fill="#594d8a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="35" y="163" font-size="17" font-weight="700" text-anchor="start" fill="#594d8a">Precise but biased</text>
+<path d="M64,266 L447,266" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87,261 L87,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129,261 L129,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171,261 L171,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213,261 L213,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255,261 L255,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M297,261 L297,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339,261 L339,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381,261 L381,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M423,261 L423,271" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="163" cy="259" rx="5.7" ry="5.7" fill="#475b63" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="212" cy="275" rx="5.7" ry="5.7" fill="#475b63" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="246" cy="259" rx="5.7" ry="5.7" fill="#475b63" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="311" cy="275" rx="5.7" ry="5.7" fill="#475b63" stroke="#ffffff" stroke-width="1.1"/>
+<ellipse cx="343" cy="259" rx="5.7" ry="5.7" fill="#475b63" stroke="#ffffff" stroke-width="1.1"/>
+<text x="35" y="241" font-size="17" font-weight="700" text-anchor="start" fill="#475b63">Large scatter</text>
+<path d="M75,304 L432.6,304" fill="none" stroke="#172128" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M438,304 L429,299.68 L429,308.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="336" font-size="18" font-weight="400" text-anchor="middle" fill="#172128">Measured value</text>
+</g>
+</svg>

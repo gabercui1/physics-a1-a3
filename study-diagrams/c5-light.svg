@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="399" viewBox="0 0 480 399" role="img" aria-labelledby="title desc">
+<title id="title">From a line shift to radial velocity</title>
+<desc id="desc">At low relative speeds, observed wavelength shift is proportional to radial velocity. For a 500 nm laboratory line, a positive shift of 0.5 nm corresponds to recession at about 300 kilometres per second. A negative shift of the same size corresponds to approach.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="399" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">From a line shift to radial velocity</text>
+<text x="18" y="61" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Δλ / nm</text>
+<text x="338" y="63" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">Receding</text>
+<text x="133" y="329" font-size="18" font-weight="700" text-anchor="middle" fill="#31678d">Approaching</text>
+<path d="M22,195 L451.6,195" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457,195 L448,190.68 L448,199.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,309 L238,75.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,70 L233.68,79 L242.32,79Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="224" y="184" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">0</text>
+<path d="M86,195 L86,281" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,281 L86,281" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,195 L49.52,301.64" fill="none" stroke="#31678d" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="86" cy="281" rx="5" ry="5" fill="#31678d" stroke="none" stroke-width="1"/>
+<text x="249" y="287" font-size="18" font-weight="700" text-anchor="start" fill="#31678d">−0.5</text>
+<text x="86" y="173" font-size="17" font-weight="700" text-anchor="middle" fill="#31678d">−300</text>
+<path d="M390,195 L390,109" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,109 L390,109" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238,195 L426.48,88.36" fill="none" stroke="#a6431e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="390" cy="109" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="227" y="115" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e">+0.5</text>
+<text x="390" y="223" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e">+300</text>
+<text x="448" y="260" font-size="17" font-weight="400" text-anchor="end" fill="#172128">v / km s⁻¹</text>
+<text x="19" y="99" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Rest wavelength</text>
+<text x="19" y="125" font-size="18" font-weight="700" text-anchor="start" fill="#172128">500.0 nm</text>
+<rect x="12" y="353" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="378" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">For |v| ≪ c,   Δλ / λ ≈ v / c</text>
+</g>
+</svg>

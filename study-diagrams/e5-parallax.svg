@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="417" viewBox="0 0 480 417" role="img" aria-labelledby="title desc">
+<title id="title">Half the six-month shift</title>
+<desc id="desc">Two Earth positions on opposite sides of the Sun form a baseline of 2 AU. From the nearby star the angle between the line to the Sun and either line to Earth is p. The full angular shift is twice that.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="417" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Half the six-month shift</text>
+<path d="M240,94 L240,305" fill="none" stroke="#94a8ae" stroke-width="1.8" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,94 L123,305" fill="none" stroke="#006c68" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,176 L236.54,175.93 L233.09,175.71 L229.65,175.34 L226.23,174.84 L222.83,174.18 L219.46,173.39 L216.13,172.45 L212.85,171.37 L209.61,170.16 L206.42,168.81 L203.3,167.33 L200.24,165.71" fill="none" stroke="#006c68" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="214" y="206" font-size="19" font-weight="700" text-anchor="middle" fill="#006c68">p</text>
+<path d="M240,305 L123,305" fill="none" stroke="#475b63" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="123" cy="305" rx="9" ry="9" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="123" y="338" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68">January</text>
+<text x="181.5" y="295" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">1 AU</text>
+<path d="M240,94 L357,305" fill="none" stroke="#594d8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M240,176 L243.46,175.93 L246.91,175.71 L250.35,175.34 L253.77,174.84 L257.17,174.18 L260.54,173.39 L263.87,172.45 L267.15,171.37 L270.39,170.16 L273.58,168.81 L276.7,167.33 L279.76,165.71" fill="none" stroke="#594d8a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="266" y="206" font-size="19" font-weight="700" text-anchor="middle" fill="#594d8a">p</text>
+<path d="M240,305 L357,305" fill="none" stroke="#475b63" stroke-width="1.6" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="357" cy="305" rx="9" ry="9" fill="#594d8a" stroke="none" stroke-width="1"/>
+<text x="357" y="338" font-size="17" font-weight="700" text-anchor="middle" fill="#594d8a">July</text>
+<text x="298.5" y="295" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">1 AU</text>
+<ellipse cx="240" cy="94" rx="10" ry="10" fill="#f9c874" stroke="#172128" stroke-width="1.4"/>
+<ellipse cx="240" cy="305" rx="11" ry="11" fill="#f9c874" stroke="#172128" stroke-width="1.4"/>
+<text x="240" y="66" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Nearby star</text>
+<text x="240" y="338" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Sun</text>
+<text x="338" y="148" font-size="18" font-weight="700" text-anchor="start" fill="#475b63">Full shift</text>
+<text x="338" y="172" font-size="18" font-weight="700" text-anchor="start" fill="#475b63">= 2p</text>
+<path d="M328,152 L303,152 L283,169" fill="none" stroke="#475b63" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="371" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="396" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Distance in parsecs = 1 / p in arcseconds</text>
+</g>
+</svg>

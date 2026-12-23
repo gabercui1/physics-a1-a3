@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="384" viewBox="0 0 480 384" role="img" aria-labelledby="title desc">
+<title id="title">How quickly does the Lorentz factor rise?</title>
+<desc id="desc">The Lorentz factor is one at zero speed. It reaches 1.67 at 0.80c and 3.20 at 0.95c, then grows without bound as the speed approaches c.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="384" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">How quickly does the Lorentz factor rise?</text>
+<path d="M55,250 L402,250" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="256" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">1</text>
+<path d="M55,210 L402,210" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="216" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">2</text>
+<path d="M55,170 L402,170" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="176" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">3</text>
+<path d="M55,130 L402,130" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="136" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">4</text>
+<path d="M55,90 L402,90" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="96" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">5</text>
+<text x="55" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0</text>
+<text x="124.4" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.2</text>
+<path d="M124.4,290 L124.4,75" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="193.8" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.4</text>
+<path d="M193.8,290 L193.8,75" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="263.2" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.6</text>
+<path d="M263.2,290 L263.2,75" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="332.6" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.8</text>
+<path d="M332.6,290 L332.6,75" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402" y="314" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<path d="M402,290 L402,75" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,290 L452.6,290" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M458,290 L449,285.68 L449,294.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,290 L55,68.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55,63 L50.68,72 L59.32,72Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="28" y="64" font-size="22" font-weight="700" text-anchor="middle" fill="#172128">γ</text>
+<text x="455" y="314" font-size="17" font-weight="700" text-anchor="end" fill="#172128">v/c</text>
+<path d="M55,250 L56.46,250 L57.92,250 L59.38,250 L60.84,249.99 L62.3,249.99 L63.76,249.99 L65.21,249.98 L66.67,249.98 L68.13,249.97 L69.59,249.96 L71.05,249.96 L72.51,249.95 L73.97,249.94 L75.43,249.93 L76.89,249.92 L78.35,249.91 L79.81,249.9 L81.27,249.88 L82.72,249.87 L84.18,249.86 L85.64,249.84 L87.1,249.83 L88.56,249.81 L90.02,249.79 L91.48,249.78 L92.94,249.76 L94.4,249.74 L95.86,249.72 L97.32,249.7 L98.78,249.68 L100.23,249.66 L101.69,249.63 L103.15,249.61 L104.61,249.58 L106.07,249.56 L107.53,249.53 L108.99,249.51 L110.45,249.48 L111.91,249.45 L113.37,249.42 L114.83,249.39 L116.29,249.36 L117.74,249.33 L119.2,249.3 L120.66,249.26 L122.12,249.23 L123.58,249.2 L125.04,249.16 L126.5,249.12 L127.96,249.09 L129.42,249.05 L130.88,249.01 L132.34,248.97 L133.8,248.93 L135.25,248.89 L136.71,248.84 L138.17,248.8 L139.63,248.75 L141.09,248.71 L142.55,248.66 L144.01,248.62 L145.47,248.57 L146.93,248.52 L148.39,248.47 L149.85,248.42 L151.31,248.36 L152.77,248.31 L154.22,248.26 L155.68,248.2 L157.14,248.15 L158.6,248.09 L160.06,248.03 L161.52,247.97 L162.98,247.91 L164.44,247.85 L165.9,247.79 L167.36,247.72 L168.82,247.66 L170.28,247.59 L171.73,247.52 L173.19,247.46 L174.65,247.39 L176.11,247.32 L177.57,247.24 L179.03,247.17 L180.49,247.1 L181.95,247.02 L183.41,246.94 L184.87,246.87 L186.33,246.79 L187.79,246.7 L189.24,246.62 L190.7,246.54 L192.16,246.45 L193.62,246.37 L195.08,246.28 L196.54,246.19 L198,246.1 L199.46,246.01 L200.92,245.91 L202.38,245.82 L203.84,245.72 L205.3,245.62 L206.75,245.52 L208.21,245.42 L209.67,245.32 L211.13,245.21 L212.59,245.1 L214.05,244.99 L215.51,244.88 L216.97,244.77 L218.43,244.66 L219.89,244.54 L221.35,244.42 L222.81,244.3 L224.26,244.18 L225.72,244.05 L227.18,243.93 L228.64,243.8 L230.1,243.67 L231.56,243.54 L233.02,243.4 L234.48,243.26 L235.94,243.12 L237.4,242.98 L238.86,242.84 L240.32,242.69 L241.77,242.54 L243.23,242.39 L244.69,242.23 L246.15,242.07 L247.61,241.91 L249.07,241.75 L250.53,241.58 L251.99,241.41 L253.45,241.24 L254.91,241.06 L256.37,240.88 L257.83,240.7 L259.29,240.52 L260.74,240.33 L262.2,240.13 L263.66,239.94 L265.12,239.74 L266.58,239.53 L268.04,239.33 L269.5,239.11 L270.96,238.9 L272.42,238.68 L273.88,238.45 L275.34,238.22 L276.8,237.99 L278.25,237.75 L279.71,237.51 L281.17,237.26 L282.63,237 L284.09,236.74 L285.55,236.48 L287.01,236.21 L288.47,235.93 L289.93,235.65 L291.39,235.36 L292.85,235.06 L294.31,234.76 L295.76,234.45 L297.22,234.14 L298.68,233.81 L300.14,233.48 L301.6,233.14 L303.06,232.8 L304.52,232.44 L305.98,232.08 L307.44,231.7 L308.9,231.32 L310.36,230.92 L311.82,230.52 L313.27,230.11 L314.73,229.68 L316.19,229.24 L317.65,228.79 L319.11,228.33 L320.57,227.85 L322.03,227.36 L323.49,226.86 L324.95,226.34 L326.41,225.8 L327.87,225.25 L329.33,224.68 L330.78,224.09 L332.24,223.48 L333.7,222.86 L335.16,222.21 L336.62,221.53 L338.08,220.84 L339.54,220.11 L341,219.36 L342.46,218.59 L343.92,217.78 L345.38,216.94 L346.84,216.06 L348.3,215.15 L349.75,214.2 L351.21,213.2 L352.67,212.16 L354.13,211.08 L355.59,209.94 L357.05,208.74 L358.51,207.48 L359.97,206.15 L361.43,204.75 L362.89,203.27 L364.35,201.71 L365.81,200.05 L367.26,198.28 L368.72,196.39 L370.18,194.38 L371.64,192.21 L373.1,189.88 L374.56,187.37 L376.02,184.64 L377.48,181.67 L378.94,178.42 L380.4,174.84 L381.86,170.87 L383.32,166.44 L384.77,161.45 L386.23,155.77 L387.69,149.25 L389.15,141.63 L390.61,132.58 L392.07,121.59 L393.53,107.85 L394.99,90.01 L396.45,65.49" fill="none" stroke="#006c68" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="332.6" cy="223.33" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M325.6,223.33 L304.6,223.33" fill="none" stroke="#a6431e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.6" y="229.33" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">γ = 1.67</text>
+<text x="297.6" y="229.33" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e">γ = 1.67</text>
+<ellipse cx="384.65" cy="161.9" rx="5" ry="5" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M377.65,161.9 L356.65,161.9" fill="none" stroke="#a6431e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="349.65" y="167.9" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">γ = 3.20</text>
+<text x="349.65" y="167.9" font-size="18" font-weight="700" text-anchor="end" fill="#a6431e">γ = 3.20</text>
+<text x="89" y="101" font-size="18" font-weight="700" text-anchor="start" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Light in vacuum</text>
+<text x="89" y="101" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Light in vacuum</text>
+<text x="89" y="126" font-size="17" font-weight="400" text-anchor="start" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">All inertial observers</text>
+<text x="89" y="126" font-size="17" font-weight="400" text-anchor="start" fill="#172128">All inertial observers</text>
+<text x="89" y="148" font-size="17" font-weight="400" text-anchor="start" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">measure speed c.</text>
+<text x="89" y="148" font-size="17" font-weight="400" text-anchor="start" fill="#172128">measure speed c.</text>
+<rect x="12" y="338" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="363" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">γ = 1 / √(1 − v²/c²)   ·   γ has no unit</text>
+</g>
+</svg>

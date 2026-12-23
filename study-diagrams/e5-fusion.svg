@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="371" viewBox="0 0 480 371" role="img" aria-labelledby="title desc">
+<title id="title">Hydrogen fusion in a main-sequence star</title>
+<desc id="desc">Four protons are transformed through a sequence of reactions into a helium-4 nucleus, two positrons and two electron neutrinos. Energy is released as the total rest mass decreases.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="371" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Hydrogen fusion in a main-sequence star</text>
+<text x="25" y="64" font-size="18" font-weight="700" text-anchor="start" fill="#172128">Start with four protons</text>
+<ellipse cx="75" cy="104" rx="14" ry="14" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M68.42,104 L81.58,104" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75,97.42 L75,110.58" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="114" cy="104" rx="14" ry="14" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M107.42,104 L120.58,104" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M114,97.42 L114,110.58" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="153" cy="104" rx="14" ry="14" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M146.42,104 L159.58,104" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M153,97.42 L153,110.58" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="192" cy="104" rx="14" ry="14" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M185.42,104 L198.58,104" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192,97.42 L192,110.58" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245" y="111" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Total charge +4e</text>
+<path d="M135,129 L135,176.4" fill="none" stroke="#006c68" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135,183 L140.28,172 L129.72,172Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="159" y="153" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Several reactions</text>
+<text x="159" y="175" font-size="17" font-weight="400" text-anchor="start" fill="#006c68">Energy released</text>
+<ellipse cx="64" cy="218" rx="15" ry="15" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M56.95,218 L71.05,218" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M64,210.95 L64,225.05" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="64" cy="248" rx="15" ry="15" fill="#475b63" stroke="none" stroke-width="1"/>
+<ellipse cx="94" cy="248" rx="15" ry="15" fill="#a6431e" stroke="none" stroke-width="1"/>
+<path d="M86.95,248 L101.05,248" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94,240.95 L94,255.05" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="94" cy="218" rx="15" ry="15" fill="#475b63" stroke="none" stroke-width="1"/>
+<ellipse cx="207" cy="235" rx="12" ry="12" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="207" y="241" font-size="20" font-weight="700" text-anchor="middle" fill="#ffffff">+</text>
+<ellipse cx="240" cy="235" rx="12" ry="12" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="240" y="241" font-size="20" font-weight="700" text-anchor="middle" fill="#ffffff">+</text>
+<text x="359" y="242" font-size="19" font-weight="700" text-anchor="middle" fill="#594d8a">νₑ</text>
+<text x="390" y="242" font-size="19" font-weight="700" text-anchor="middle" fill="#594d8a">νₑ</text>
+<text x="79" y="285" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Helium-4</text>
+<text x="79" y="309" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">+2e</text>
+<text x="223" y="285" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">2 positrons</text>
+<text x="223" y="309" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">+2e</text>
+<text x="374" y="285" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">2 neutrinos</text>
+<text x="374" y="309" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0</text>
+<text x="151" y="241" font-size="21" font-weight="700" text-anchor="middle" fill="#172128">+</text>
+<text x="298" y="241" font-size="21" font-weight="700" text-anchor="middle" fill="#172128">+</text>
+<rect x="12" y="325" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="350" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Four nucleons and +4e of charge on each side.</text>
+</g>
+</svg>

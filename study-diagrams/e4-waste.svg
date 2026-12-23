@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="title desc">
+<title id="title">Why a long half-life matters</title>
+<desc id="desc">Two isolated radionuclides begin at the same activity. After four years, the one with a 1-year half-life retains 6.25% of its initial activity, while one with a 4-year half-life retains 50%.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="380" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Why a long half-life matters</text>
+<path d="M20,55 L46,55" fill="none" stroke="#006c68" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="61" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Half-life 1 year</text>
+<path d="M235,55 L261,55" fill="none" stroke="#a6431e" stroke-width="3.3" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="269" y="61" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">Half-life 4 years</text>
+<text x="18" y="90" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Activity / % of initial value</text>
+<path d="M72,124 L392,124" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62" y="130" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">100</text>
+<path d="M72,207 L392,207" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62" y="213" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">50</text>
+<path d="M72,248.5 L392,248.5" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62" y="254.5" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">25</text>
+<text x="62" y="296" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">0</text>
+<text x="72" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0</text>
+<path d="M152,124 L152,290" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">1</text>
+<path d="M232,124 L232,290" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">2</text>
+<path d="M312,124 L312,290" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">3</text>
+<path d="M392,124 L392,290" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="392" y="312" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">4</text>
+<path d="M72,290 L454.6,290" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M460,290 L451,285.68 L451,294.32Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72,290 L72,108.4" fill="none" stroke="#172128" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72,103 L67.68,112 L76.32,112Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="314" font-size="17" font-weight="400" text-anchor="end" fill="#172128">t / yr</text>
+<path d="M72,124 L75.56,129.04 L79.11,133.92 L82.67,138.65 L86.22,143.25 L89.78,147.7 L93.33,152.01 L96.89,156.2 L100.44,160.26 L104,164.2 L107.56,168.01 L111.11,171.71 L114.67,175.3 L118.22,178.78 L121.78,182.15 L125.33,185.43 L128.89,188.6 L132.44,191.68 L136,194.66 L139.56,197.55 L143.11,200.36 L146.67,203.07 L150.22,205.71 L153.78,208.27 L157.33,210.75 L160.89,213.15 L164.44,215.48 L168,217.74 L171.56,219.94 L175.11,222.06 L178.67,224.12 L182.22,226.12 L185.78,228.06 L189.33,229.94 L192.89,231.76 L196.44,233.53 L200,235.24 L203.56,236.9 L207.11,238.51 L210.67,240.07 L214.22,241.59 L217.78,243.06 L221.33,244.48 L224.89,245.86 L228.44,247.2 L232,248.5 L235.56,249.76 L239.11,250.98 L242.67,252.16 L246.22,253.31 L249.78,254.42 L253.33,255.5 L256.89,256.55 L260.44,257.56 L264,258.55 L267.56,259.5 L271.11,260.43 L274.67,261.33 L278.22,262.2 L281.78,263.04 L285.33,263.86 L288.89,264.65 L292.44,265.42 L296,266.16 L299.56,266.89 L303.11,267.59 L306.67,268.27 L310.22,268.93 L313.78,269.57 L317.33,270.19 L320.89,270.79 L324.44,271.37 L328,271.94 L331.56,272.48 L335.11,273.02 L338.67,273.53 L342.22,274.03 L345.78,274.51 L349.33,274.98 L352.89,275.44 L356.44,275.88 L360,276.31 L363.56,276.73 L367.11,277.13 L370.67,277.52 L374.22,277.9 L377.78,278.26 L381.33,278.62 L384.89,278.97 L388.44,279.3 L392,279.62" fill="none" stroke="#006c68" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="392" cy="279.62" rx="4.7" ry="4.7" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="407" y="283.62" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">6.25</text>
+<path d="M72,124 L75.56,125.27 L79.11,126.54 L82.67,127.79 L86.22,129.04 L89.78,130.27 L93.33,131.5 L96.89,132.71 L100.44,133.92 L104,135.12 L107.56,136.3 L111.11,137.48 L114.67,138.65 L118.22,139.82 L121.78,140.97 L125.33,142.11 L128.89,143.25 L132.44,144.37 L136,145.49 L139.56,146.6 L143.11,147.7 L146.67,148.79 L150.22,149.87 L153.78,150.95 L157.33,152.01 L160.89,153.07 L164.44,154.12 L168,155.17 L171.56,156.2 L175.11,157.23 L178.67,158.25 L182.22,159.26 L185.78,160.26 L189.33,161.25 L192.89,162.24 L196.44,163.22 L200,164.2 L203.56,165.16 L207.11,166.12 L210.67,167.07 L214.22,168.01 L217.78,168.95 L221.33,169.88 L224.89,170.8 L228.44,171.71 L232,172.62 L235.56,173.52 L239.11,174.41 L242.67,175.3 L246.22,176.18 L249.78,177.05 L253.33,177.92 L256.89,178.78 L260.44,179.63 L264,180.48 L267.56,181.32 L271.11,182.15 L274.67,182.98 L278.22,183.8 L281.78,184.62 L285.33,185.43 L288.89,186.23 L292.44,187.02 L296,187.82 L299.56,188.6 L303.11,189.38 L306.67,190.15 L310.22,190.91 L313.78,191.68 L317.33,192.43 L320.89,193.18 L324.44,193.92 L328,194.66 L331.56,195.39 L335.11,196.12 L338.67,196.84 L342.22,197.55 L345.78,198.26 L349.33,198.96 L352.89,199.66 L356.44,200.36 L360,201.04 L363.56,201.73 L367.11,202.4 L370.67,203.07 L374.22,203.74 L377.78,204.4 L381.33,205.06 L384.89,205.71 L388.44,206.36 L392,207" fill="none" stroke="#a6431e" stroke-width="3.2" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="392" cy="207" rx="4.7" ry="4.7" fill="#a6431e" stroke="none" stroke-width="1"/>
+<text x="407" y="211" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">50</text>
+<rect x="12" y="334" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="359" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Each half-life halves the remaining activity.</text>
+</g>
+</svg>

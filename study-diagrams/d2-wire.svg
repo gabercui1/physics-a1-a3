@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="338" viewBox="0 0 480 338" role="img" aria-labelledby="title desc">
+<title id="title">Current and circular field lines</title>
+<desc id="desc">A dot shows current coming out of the page. Viewed from the front, its field circles anticlockwise. A cross shows current into the page, giving clockwise field lines.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="338" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Current and circular field lines</text>
+<text x="122" y="63" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Out of the page</text>
+<ellipse cx="122" cy="169" rx="34" ry="34" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M119.04,135.13 L128.99,140.02 L129.08,130.42Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124.96,202.87 L115.01,197.98 L114.92,207.58Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="122" cy="169" rx="59" ry="59" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M116.86,110.22 L126.82,115.11 L126.9,105.51Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M127.14,227.78 L117.18,222.89 L117.1,232.49Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="122" cy="169" rx="86" ry="86" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M114.5,83.33 L124.46,88.21 L124.55,78.61Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129.5,254.67 L119.54,249.79 L119.45,259.39Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="122" cy="169" rx="15" ry="15" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<ellipse cx="122" cy="169" rx="4.95" ry="4.95" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="122" y="282" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Anticlockwise</text>
+<text x="358" y="63" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Into the page</text>
+<ellipse cx="358" cy="169" rx="34" ry="34" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M360.96,135.13 L350.92,130.42 L351.01,140.02Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355.04,202.87 L365.08,207.58 L364.99,197.98Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="358" cy="169" rx="59" ry="59" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M363.14,110.22 L353.1,105.51 L353.18,115.11Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M352.86,227.78 L362.9,232.49 L362.82,222.89Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="358" cy="169" rx="86" ry="86" fill="none" stroke="#006c68" stroke-width="2.1"/>
+<path d="M365.5,83.33 L355.45,78.61 L355.54,88.21Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M350.5,254.67 L360.55,259.39 L360.46,249.79Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="358" cy="169" rx="15" ry="15" fill="#ffffff" stroke="#172128" stroke-width="2.4"/>
+<path d="M351.4,162.4 L364.6,175.6" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M351.4,175.6 L364.6,162.4" fill="none" stroke="#172128" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358" y="282" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Clockwise</text>
+<path d="M240,50 L240,284" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="292" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="317" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Right thumb = current   ·   Fingers = field</text>
+</g>
+</svg>

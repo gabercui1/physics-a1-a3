@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="382" viewBox="0 0 480 382" role="img" aria-labelledby="title desc">
+<title id="title">Balancing a charged oil drop</title>
+<desc id="desc">A positively charged upper plate and negative lower plate produce a downward electric field. A negative oil drop experiences upward electric force and downward weight of equal magnitude.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="382" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Balancing a charged oil drop</text>
+<rect x="50" y="63" width="354" height="19" fill="#a6431e" stroke="none" stroke-width="0" rx="1"/>
+<path d="M71.29,72.5 L79.29,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75.29,68.5 L75.29,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121.86,72.5 L129.86,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125.86,68.5 L125.86,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172.43,72.5 L180.43,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.43,68.5 L176.43,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223,72.5 L231,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227,68.5 L227,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273.57,72.5 L281.57,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M277.57,68.5 L277.57,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M324.14,72.5 L332.14,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328.14,68.5 L328.14,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374.71,72.5 L382.71,72.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M378.71,68.5 L378.71,76.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="298" width="354" height="19" fill="#594d8a" stroke="none" stroke-width="0" rx="1"/>
+<path d="M71.29,307.5 L79.29,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121.86,307.5 L129.86,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172.43,307.5 L180.43,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223,307.5 L231,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273.57,307.5 L281.57,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M324.14,307.5 L332.14,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374.71,307.5 L382.71,307.5" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77,84 L77,288.2" fill="none" stroke="#006c68" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77,293 L80.84,285 L73.16,285Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,84 L130,288.2" fill="none" stroke="#006c68" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130,293 L133.84,285 L126.16,285Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,84 L330,288.2" fill="none" stroke="#006c68" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,293 L333.84,285 L326.16,285Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383,84 L383,288.2" fill="none" stroke="#006c68" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383,293 L386.84,285 L379.16,285Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432,88.4 L432,291.6" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432,297 L436.32,288 L427.68,288Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432,83 L427.68,92 L436.32,92Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="453" y="198" font-size="20" font-weight="700" text-anchor="middle" fill="#172128">d</text>
+<path d="M230,175 L230,104.8" fill="none" stroke="#594d8a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,97 L223.76,110 L236.24,110Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,207 L230,277.2" fill="none" stroke="#a6431e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230,285 L236.24,272 L223.76,272Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="230" cy="191" rx="16" ry="16" fill="#594d8a" stroke="none" stroke-width="1"/>
+<path d="M222.48,191 L237.52,191" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="248" y="123" font-size="20" font-weight="700" text-anchor="start" fill="#594d8a">|q|E</text>
+<text x="248" y="268" font-size="20" font-weight="700" text-anchor="start" fill="#a6431e">mg</text>
+<text x="104" y="197" font-size="22" font-weight="700" text-anchor="middle" fill="#006c68">E</text>
+<text x="255" y="197" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Drop</text>
+<rect x="12" y="336" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="361" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Stationary drop    ·    |q| = mgd / V</text>
+</g>
+</svg>

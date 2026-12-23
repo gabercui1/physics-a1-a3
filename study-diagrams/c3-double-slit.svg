@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="394" viewBox="0 0 480 394" role="img" aria-labelledby="title desc">
+<title id="title">The two distances in Young’s experiment</title>
+<desc id="desc">Two coherent slits of separation d send waves to a screen a distance D away. Paths r₁ and r₂ reach a point on the first bright fringe above the centre. The bright-to-bright spacing on the screen is s.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="394" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">The two distances in Young’s experiment</text>
+<rect x="100" y="60" width="8" height="89" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="100" y="163" width="8" height="42" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="100" y="219" width="8" height="92" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<path d="M25,100 L25,266" fill="none" stroke="#006c68" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48,100 L48,266" fill="none" stroke="#006c68" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71,100 L71,266" fill="none" stroke="#006c68" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M15,85 L78,85" fill="none" stroke="#172128" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84,85 L74,80.2 L74,89.8Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="104" cy="156" rx="4.4" ry="4.4" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="104" cy="212" rx="4.4" ry="4.4" fill="#006c68" stroke="none" stroke-width="1"/>
+<path d="M83,160.8 L83,207.2" fill="none" stroke="#172128" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83,212 L86.84,204 L79.16,204Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83,156 L79.16,164 L86.84,164Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="69" y="191" font-size="18" font-weight="700" text-anchor="end" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">d</text>
+<text x="69" y="191" font-size="18" font-weight="700" text-anchor="end" fill="#172128">d</text>
+<path d="M110,184 L394,184" fill="none" stroke="#475b63" stroke-width="1.5" stroke-dasharray="5 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,156 L394,138" fill="none" stroke="#006c68" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,212 L394,138" fill="none" stroke="#a6431e" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231" y="136" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">r₁</text>
+<text x="231" y="198" font-size="18" font-weight="700" text-anchor="middle" fill="#a6431e">r₂</text>
+<text x="114" y="84" font-size="17" font-weight="400" text-anchor="start" fill="#172128">Slits</text>
+<text x="405" y="56" font-size="17" font-weight="400" text-anchor="middle" fill="#172128">Screen</text>
+<rect x="394" y="67" width="21" height="234" fill="#172128" stroke="none" stroke-width="1" rx="0"/>
+<rect x="394" y="86" width="21" height="12" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<rect x="394" y="132" width="21" height="12" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<rect x="394" y="178" width="21" height="12" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<rect x="394" y="224" width="21" height="12" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<rect x="394" y="270" width="21" height="12" fill="#dff3f0" stroke="none" stroke-width="1" rx="0"/>
+<ellipse cx="394" cy="138" rx="4.8" ry="4.8" fill="#006c68" stroke="#ffffff" stroke-width="1.2"/>
+<text x="381" y="126" font-size="18" font-weight="700" text-anchor="end" fill="#172128">P</text>
+<text x="376" y="208" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">Centre</text>
+<path d="M433,143.4 L433,178.6" fill="none" stroke="#594d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M433,184 L437.32,175 L428.68,175Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M433,138 L428.68,147 L437.32,147Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="451" y="167" font-size="20" font-weight="700" text-anchor="middle" fill="#594d8a">s</text>
+<path d="M419,138 L438,138" fill="none" stroke="#594d8a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M419,184 L438,184" fill="none" stroke="#594d8a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.8,318 L389.2,318" fill="none" stroke="#475b63" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394,318 L386,314.16 L386,321.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104,318 L112,321.84 L112,314.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="249" y="325" font-size="19" font-weight="700" text-anchor="middle" fill="#172128" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">D</text>
+<text x="249" y="325" font-size="19" font-weight="700" text-anchor="middle" fill="#172128">D</text>
+<rect x="12" y="348" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="373" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">At P, r₂ − r₁ = λ   ·   s ≈ λD / d</text>
+</g>
+</svg>

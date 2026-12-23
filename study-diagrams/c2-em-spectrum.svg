@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="410" viewBox="0 0 480 410" role="img" aria-labelledby="title desc">
+<title id="title">Ordering electromagnetic waves</title>
+<desc id="desc">From radio waves to gamma rays, wavelength decreases and frequency increases. Examples range from a 1 m radio wavelength to 1 picometre for gamma rays. Visible light sits between infrared and ultraviolet.</desc>
+<defs><linearGradient id="gradient0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c54232"/><stop offset="22%" stop-color="#dd8824"/><stop offset="42%" stop-color="#ecd55d"/><stop offset="60%" stop-color="#248763"/><stop offset="82%" stop-color="#2774c7"/><stop offset="100%" stop-color="#6745a0"/></linearGradient></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="410" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Ordering electromagnetic waves</text>
+<text x="18" y="66" font-size="17" font-weight="700" text-anchor="start" fill="#475b63">Region</text>
+<text x="275" y="66" font-size="17" font-weight="700" text-anchor="end" fill="#475b63">Example λ</text>
+<path d="M16,110 L278,110" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="99" font-size="18" font-weight="400" text-anchor="start" fill="#172128">Radio</text>
+<text x="275" y="99" font-size="18" font-weight="400" text-anchor="end" fill="#172128">1 m</text>
+<path d="M16,148 L278,148" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="137" font-size="18" font-weight="400" text-anchor="start" fill="#172128">Microwave</text>
+<text x="275" y="137" font-size="18" font-weight="400" text-anchor="end" fill="#172128">1 cm</text>
+<path d="M16,186 L278,186" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="175" font-size="18" font-weight="400" text-anchor="start" fill="#172128">Infrared</text>
+<text x="275" y="175" font-size="18" font-weight="400" text-anchor="end" fill="#172128">10 μm</text>
+<rect x="12" y="190" width="269" height="34" fill="#dff3f0" stroke="none" stroke-width="0" rx="4"/>
+<rect x="88" y="201" width="78" height="13" fill="url(#gradient0)" stroke="none" stroke-width="0" rx="1"/>
+<text x="18" y="213" font-size="18" font-weight="700" text-anchor="start" fill="#006c68">Visible</text>
+<text x="275" y="213" font-size="18" font-weight="700" text-anchor="end" fill="#006c68">550 nm</text>
+<path d="M16,262 L278,262" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="251" font-size="18" font-weight="400" text-anchor="start" fill="#172128">Ultraviolet</text>
+<text x="275" y="251" font-size="18" font-weight="400" text-anchor="end" fill="#172128">100 nm</text>
+<path d="M16,300 L278,300" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="289" font-size="18" font-weight="400" text-anchor="start" fill="#172128">X-ray</text>
+<text x="275" y="289" font-size="18" font-weight="400" text-anchor="end" fill="#172128">0.1 nm</text>
+<path d="M16,338 L278,338" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="327" font-size="18" font-weight="400" text-anchor="start" fill="#172128">Gamma ray</text>
+<text x="275" y="327" font-size="18" font-weight="400" text-anchor="end" fill="#172128">1 pm</text>
+<path d="M332,324 L332,88.8" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M332,81 L325.76,94 L338.24,94Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="201" font-size="17" font-weight="700" text-anchor="middle" fill="#006c68" transform="rotate(-90 320 201)">Longer wavelength</text>
+<path d="M409,81 L409,316.2" fill="none" stroke="#a6431e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409,324 L415.24,311 L402.76,311Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="424" y="201" font-size="17" font-weight="700" text-anchor="middle" fill="#a6431e" transform="rotate(90 424 201)">Higher frequency</text>
+<rect x="12" y="364" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="389" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">In a vacuum, fλ = c for every band.</text>
+</g>
+</svg>

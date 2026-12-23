@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="387" viewBox="0 0 480 387" role="img" aria-labelledby="title desc">
+<title id="title">Adding two pulses</title>
+<desc id="desc">An upward pulse of height 3 cm and a downward pulse of depth 2 cm approach. During full overlap, the resultant is an upward pulse of 1 cm. The pulses then separate and continue unchanged.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="387" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Adding two pulses</text>
+<text x="16" y="107" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Before</text>
+<path d="M101,102 L463,102" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124,102 L170,48 L216,102" fill="none" stroke="#006c68" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149,126 L198.4,126" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205,126 L194,120.72 L194,131.28Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="189" y="63" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">+3 cm</text>
+<path d="M330,102 L376,138 L422,102" fill="none" stroke="#a6431e" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M397,78 L347.6,78" fill="none" stroke="#a6431e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M341,78 L352,83.28 L352,72.72Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="395" y="141" font-size="17" font-weight="700" text-anchor="start" fill="#a6431e">−2 cm</text>
+<text x="16" y="214" font-size="17" font-weight="700" text-anchor="start" fill="#172128">Overlap</text>
+<path d="M101,209 L463,209" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226,209 L272,155 L318,209" fill="none" stroke="#006c68" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226,209 L272,245 L318,209" fill="none" stroke="#a6431e" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226,209 L272,191 L318,209" fill="none" stroke="#594d8a" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340" y="199" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">+1 cm</text>
+<path d="M306,203 L330,197" fill="none" stroke="#594d8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="16" y="310" font-size="17" font-weight="700" text-anchor="start" fill="#172128">After</text>
+<path d="M101,305 L463,305" fill="none" stroke="#94a8ae" stroke-width="1.5" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,305 L376,251 L422,305" fill="none" stroke="#006c68" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M355,329 L404.4,329" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M411,329 L400,323.72 L400,334.28Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124,305 L170,341 L216,305" fill="none" stroke="#a6431e" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191,281 L141.6,281" fill="none" stroke="#a6431e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135,281 L146,286.28 L146,275.72Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="341" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="366" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Resultant displacement = (+3) + (−2) = +1 cm</text>
+</g>
+</svg>

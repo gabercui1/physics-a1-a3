@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="title desc">
+<title id="title">Measure the photon’s scattering angle</title>
+<desc id="desc">An incident photon travels to the right and scatters 60 degrees upward. The electron recoils down and to the right. The angle is measured from the original photon direction to the scattered photon.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="380" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Measure the photon’s scattering angle</text>
+<path d="M24,193 L186.2,193" fill="none" stroke="#006c68" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194,193 L181,186.76 L181,199.24Z" fill="#006c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="169" font-size="17" font-weight="700" text-anchor="start" fill="#006c68">Incident photon</text>
+<path d="M217,193 L447,193" fill="none" stroke="#94a8ae" stroke-width="1.7" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205,193 L265.1,88.9" fill="none" stroke="#594d8a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269,82.15 L257.1,90.29 L267.9,96.53Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205,193 L309.47,283.47" fill="none" stroke="#a6431e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M315.37,288.58 L309.62,275.35 L301.45,284.79Z" fill="#a6431e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="205" cy="193" rx="8" ry="8" fill="#172128" stroke="none" stroke-width="1"/>
+<path d="M238,135.84 L240.95,137.65 L243.79,139.6 L246.54,141.71 L249.16,143.95 L251.67,146.33 L254.05,148.84 L256.29,151.46 L258.4,154.21 L260.35,157.05 L262.16,160 L263.81,163.04 L265.29,166.16 L266.62,169.35 L267.77,172.6 L268.75,175.92 L269.56,179.28 L270.19,182.68 L270.64,186.1 L270.91,189.55 L271,193" fill="none" stroke="#172128" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">60°</text>
+<text x="288" y="72" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">Scattered</text>
+<text x="288" y="96" font-size="18" font-weight="700" text-anchor="start" fill="#594d8a">photon</text>
+<text x="320" y="272" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">Recoil</text>
+<text x="326" y="294" font-size="18" font-weight="700" text-anchor="start" fill="#a6431e">electron</text>
+<text x="22" y="236" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">Electron initially</text>
+<text x="22" y="259" font-size="17" font-weight="400" text-anchor="start" fill="#475b63">at rest</text>
+<path d="M166,227 L197,202" fill="none" stroke="#475b63" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="334" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="359" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Longer wavelength means less photon energy.</text>
+</g>
+</svg>

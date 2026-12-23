@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="412" viewBox="0 0 480 412" role="img" aria-labelledby="title desc">
+<title id="title">Why an even split is likely</title>
+<desc id="desc">Four distinguishable particles can occupy the left or right half of a box. From zero to four on the left, the possible arrangements number 1, 4, 6, 4 and 1. Each row is one arrangement.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="412" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Why an even split is likely</text>
+<ellipse cx="32" cy="62" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="48" y="68" font-size="17" font-weight="400" text-anchor="start" fill="#006c68">Left half</text>
+<ellipse cx="178" cy="62" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<text x="193" y="68" font-size="17" font-weight="400" text-anchor="start" fill="#a6431e">Right half</text>
+<text x="456" y="68" font-size="16" font-weight="400" text-anchor="end" fill="#475b63">One dot per particle</text>
+<path d="M16,86 L464,86" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="196" y="92" width="88" height="261" fill="#dff3f0" stroke="none" stroke-width="0" rx="5"/>
+<text x="56" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">0 left</text>
+<ellipse cx="29" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="47" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="65" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="83" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<text x="56" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Ω = 1</text>
+<text x="148" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">1 left</text>
+<ellipse cx="121" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="139" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="157" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="175" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="121" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="139" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="157" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="175" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="121" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="139" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="157" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="175" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="121" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="139" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="157" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="175" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="148" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Ω = 4</text>
+<text x="240" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">2 left</text>
+<ellipse cx="213" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="231" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="249" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="267" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="213" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="231" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="249" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="267" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="213" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="231" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="249" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="267" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="213" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="231" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="249" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="267" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="213" cy="261" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="231" cy="261" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="249" cy="261" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="267" cy="261" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="213" cy="290" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="231" cy="290" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="249" cy="290" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="267" cy="290" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="240" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Ω = 6</text>
+<text x="332" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">3 left</text>
+<ellipse cx="305" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="323" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="341" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="359" cy="145" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="305" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="323" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="341" cy="174" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="359" cy="174" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="305" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="323" cy="203" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="341" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="359" cy="203" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="305" cy="232" rx="6.5" ry="6.5" fill="#ffffff" stroke="#a6431e" stroke-width="2"/>
+<ellipse cx="323" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="341" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="359" cy="232" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="332" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Ω = 4</text>
+<text x="424" y="117" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">4 left</text>
+<ellipse cx="397" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="415" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="433" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<ellipse cx="451" cy="145" rx="6.5" ry="6.5" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="424" y="336" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">Ω = 1</text>
+<rect x="12" y="366" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="391" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">P(two on each side) = 6 / 16 = 37.5%</text>
+</g>
+</svg>

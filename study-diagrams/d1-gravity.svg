@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="356" viewBox="0 0 480 356" role="img" aria-labelledby="title desc">
+<title id="title">Measure from centre to centre</title>
+<desc id="desc">Two uniform spheres have radii 0.20 m and 0.30 m, separated by a 0.50 m gap. Their centres are 1.00 m apart. Equal and opposite force arrows point towards one another.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="356" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">Measure from centre to centre</text>
+<ellipse cx="87" cy="154" rx="56" ry="56" fill="#dff3f0" stroke="#006c68" stroke-width="2"/>
+<ellipse cx="87" cy="154" rx="4.6" ry="4.6" fill="#006c68" stroke="none" stroke-width="1"/>
+<text x="87" y="130" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">40 kg</text>
+<ellipse cx="367" cy="154" rx="84" ry="84" fill="#eeeaf7" stroke="#594d8a" stroke-width="2"/>
+<ellipse cx="367" cy="154" rx="4.6" ry="4.6" fill="#594d8a" stroke="none" stroke-width="1"/>
+<text x="367" y="118" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">60 kg</text>
+<path d="M87,154 L192.2,154" fill="none" stroke="#172128" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200,154 L187,147.76 L187,160.24Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="187" y="141" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">F</text>
+<path d="M367,154 L261.8,154" fill="none" stroke="#172128" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254,154 L267,160.24 L267,147.76Z" fill="#172128" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="267" y="141" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">F</text>
+<path d="M87,163 L87,263" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,163 L143,263" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283,163 L283,263" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M367,163 L367,263" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91.8,255 L138.2,255" fill="none" stroke="#475b63" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,255 L135,251.16 L135,258.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87,255 L95,258.84 L95,251.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="115" y="281" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.20 m</text>
+<path d="M147.8,255 L278.2,255" fill="none" stroke="#475b63" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283,255 L275,251.16 L275,258.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143,255 L151,258.84 L151,251.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="213" y="281" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.50 m</text>
+<path d="M287.8,255 L362.2,255" fill="none" stroke="#475b63" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M367,255 L359,251.16 L359,258.84Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M283,255 L291,258.84 L291,251.16Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="325" y="281" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">0.30 m</text>
+<text x="213" y="223" font-size="17" font-weight="400" text-anchor="middle" fill="#475b63">Gap</text>
+<rect x="12" y="310" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="335" font-size="18" font-weight="700" text-anchor="middle" fill="#172128">r = 0.20 m + 0.50 m + 0.30 m = 1.00 m</text>
+</g>
+</svg>

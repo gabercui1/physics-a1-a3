@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="376" viewBox="0 0 480 376" role="img" aria-labelledby="title desc">
+<title id="title">What sets the period?</title>
+<desc id="desc">A block of mass m hangs from a vertical spring of stiffness k. A small-angle pendulum has length L measured from the pivot to the centre of its bob.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="480" height="376" fill="#ffffff" stroke="none" stroke-width="1" rx="0"/>
+<text x="16" y="30" font-size="22" font-weight="700" text-anchor="start" fill="#172128">What sets the period?</text>
+<path d="M236,50 L236,311" fill="none" stroke="#d5e0e4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="40" y="89" width="152" height="8" fill="#d5e0e4" stroke="#475b63" stroke-width="1.6" rx="0"/>
+<rect x="274" y="89" width="152" height="8" fill="#d5e0e4" stroke="#475b63" stroke-width="1.6" rx="0"/>
+<text x="116" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#006c68">Mass on a spring</text>
+<text x="350" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#594d8a">Small swing</text>
+<path d="M116,97 L116,109 L130,114 L102,122 L130,130 L102,138 L130,146 L102,154 L130,162 L102,170 L130,178 L102,186 L130,194 L102,202 L116,207 L116,218" fill="none" stroke="#006c68" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="86" y="218" width="60" height="44" fill="#dff3f0" stroke="#006c68" stroke-width="2" rx="4"/>
+<text x="116" y="246" font-size="21" font-weight="700" text-anchor="middle" fill="#006c68">m</text>
+<text x="154" y="165" font-size="21" font-weight="700" text-anchor="start" fill="#006c68">k</text>
+<path d="M171,220.4 L171,260.6" fill="none" stroke="#475b63" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171,266 L175.32,257 L166.68,257Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171,215 L166.68,224 L175.32,224Z" fill="#475b63" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M335,98 L335,265" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-dasharray="4 4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M335,98 L365.98,243.74" fill="none" stroke="#594d8a" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M376.07,241.23 L369.36,242.98 L362.58,244.43 L355.74,245.55 L348.85,246.35 L341.93,246.84 L335,247 L328.07,246.84 L321.15,246.35 L314.26,245.55 L307.42,244.43 L300.64,242.98 L293.93,241.23" fill="none" stroke="#475b63" stroke-width="1.8" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="365.98" cy="243.74" rx="16" ry="16" fill="#eeeaf7" stroke="#594d8a" stroke-width="2.1"/>
+<ellipse cx="365.98" cy="243.74" rx="3" ry="3" fill="#594d8a" stroke="none" stroke-width="1"/>
+<ellipse cx="335" cy="98" rx="4.5" ry="4.5" fill="#172128" stroke="none" stroke-width="1"/>
+<text x="325" y="126" font-size="17" font-weight="400" text-anchor="end" fill="#475b63" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Pivot</text>
+<text x="325" y="126" font-size="17" font-weight="400" text-anchor="end" fill="#475b63">Pivot</text>
+<path d="M335,98 L366.3,91.35" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M365.98,243.74 L397.28,237.09" fill="none" stroke="#94a8ae" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M367.42,96.63 L396.16,231.81" fill="none" stroke="#594d8a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M397.28,237.09 L399.63,227.39 L391.18,229.19Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M366.3,91.35 L363.95,101.05 L372.4,99.25Z" fill="#594d8a" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414" y="174" font-size="21" font-weight="700" text-anchor="middle" fill="#594d8a">L</text>
+<text x="116" y="301" font-size="20" font-weight="700" text-anchor="middle" fill="#006c68">T = 2π√(m/k)</text>
+<text x="350" y="301" font-size="20" font-weight="700" text-anchor="middle" fill="#594d8a">T = 2π√(L/g)</text>
+<rect x="12" y="330" width="456" height="37" fill="#f1f5f6" stroke="none" stroke-width="0" rx="5"/>
+<text x="240" y="355" font-size="17" font-weight="700" text-anchor="middle" fill="#172128">Measure L from the pivot to the bob’s centre.</text>
+</g>
+</svg>
